@@ -85,3 +85,13 @@ Not: Bu tablo 9 Eylül 2011 sonrasını da içerdiği için churn modelinde öze
 
 ## mart_musteri_rfm için ek not
 r_skor, f_skor ve m_skor `ntile(4)` ile hesaplanır. Eşit değerlerde sıralama müşteri numarasına göre sabitlenmiştir; böylece her `dbt run` aynı sonucu verir.
+
+## data/churn_tahminleri.csv (Bölüm 2 model çıktısı)
+
+| Sütun | Açıklama |
+|---|---|
+| musteri_id | Müşteri numarası |
+| segment | RFM segmenti (Şampiyon, Potansiyel, Risk Altında, Kaybedilmiş) |
+| churn_flag | Gerçek durum: 1 = 90 günde geri dönmedi, 0 = döndü |
+| churn_olasiligi | Modelin verdiği kayıp olasılığı (0 ile 1 arası) |
+| risk_grubu | Düşük (0.33'e kadar), Orta (0.66'ya kadar), Yüksek (üstü) |
