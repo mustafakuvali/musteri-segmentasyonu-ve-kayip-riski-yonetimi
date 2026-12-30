@@ -142,3 +142,25 @@ Proje Google Meet üzerinden ortak yürütülmüştür. Üç üye de hattın ad�
 | Mustafa Selim Kuvali | 030424021 | [mustafakuvali](https://github.com/mustafakuvali) | dbt hattı (7 model, 22 test, dbt docs), Power BI dashboard, repo yönetimi |
 | Alperen Dinç | 030424037 | [alperendinc1453-collab](https://github.com/alperendinc1453-collab) | Model çalışması (`model/model/model/churn_model.py`, Bölüm 2 başlangıcı), README ve veri sözlüğü |
 | Yunus Emre Deniz | 030424038 | [yunusedeniz3403](https://github.com/yunusedeniz3403) | Veri toplama ve hazırlama (Online Retail II, UK tatil takvimi), EDA notebook, temiz kurulum testi ve sorun giderme dokümantasyonu |
+
+## Bölüm 2: Kayıp Tahmin Modeli ve Web Ekranı
+
+Test verisindeki (1.057 müşteri) model sonuçları:
+
+| Model | ROC-AUC | PR-AUC |
+|---|---|---|
+| Lojistik Regresyon (seçilen) | 0.770 | 0.801 |
+| Random Forest | 0.758 | 0.790 |
+| Gradient Boosting | 0.750 | 0.783 |
+
+Karşılaştırma için sadece son alışverişten geçen süreye (recency) bakan basit yöntemin ROC-AUC değeri 0.747'dir.
+
+![ROC eğrileri](data/roc_egrileri.png)
+
+### Çalıştırma
+
+```
+pip install streamlit
+python model/churn_model.py
+streamlit run app.py
+```
