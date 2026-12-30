@@ -160,7 +160,39 @@ Karşılaştırma için sadece son alışverişten geçen süreye (recency) baka
 ### Çalıştırma
 
 ```
-pip install streamlit
+pip install -r requirements.txt
 python model/churn_model.py
 streamlit run app.py
 ```
+
+## Canlı Uygulama
+
+https://musteri-segmentasyonu-ve-kayip-riski-yonetimi-emb3xqxypj2s4eef.streamlit.app
+
+## Model Kartı
+
+**Amaç:** Alışverişi bırakma riski olan müşterileri bulup kampanyaları onlara yönlendirmek.
+
+**Veri:** UCI Online Retail II, 5.281 müşteri. Kayıp: 9 Eylül 2011'den sonraki 90 günde alışveriş yapmamak (yaklaşık %57).
+
+**Özellikler:** Son alışverişten geçen gün, fatura sayısı, toplam harcama (log), ortalama fatura tutarı, İngiltere'de olup olmaması.
+
+**Model:** Lojistik Regresyon. Verinin %80'i eğitim, %20'si test. Uygulamadaki model tüm müşterilerle eğitilir.
+
+**Başarı:** ROC-AUC 0.770, PR-AUC 0.801, doğruluk 0.69.
+
+| | Tahmin: Kaldı | Tahmin: Kayıp |
+|---|---|---|
+| Gerçek: Kaldı | 324 | 134 |
+| Gerçek: Kayıp | 189 | 410 |
+
+**Yorum:** Model gerçekten kaybedilen her 100 müşterinin yaklaşık 68'ini yakalıyor. "Kayıp" dediği her 100 müşterinin yaklaşık 75'i gerçekten kayıp. En etkili bilgiler son alışverişten geçen süre ve toplam harcama.
+
+**Sınırlılıklar:**
+- Veri eski (2009–2011) ve tek bir şirkete ait.
+- Model, sadece son alışveriş süresine bakan basit yöntemden (0.747) az farkla iyi.
+- Olasılıklar kesin değil, müşterileri risk sırasına dizmek için kullanılmalı.
+
+**Etik:** Müşteriler sadece numarayla tutulur, isim yoktur. Tahminler kampanya için kullanılmalı, müşteriye hizmeti kısıtlamak için kullanılmamalı.
+
+**Yardım:** Model ve uygulama kodunda yapay zekâ asistanı Claude'dan yardım alınmıştır.
