@@ -1,0 +1,5282 @@
+musteri_id,segment,churn_flag,churn_olasiligi,risk_grubu
+13721,Kaybedilmis,0,0.7756,Yüksek
+14636,Kaybedilmis,0,0.6391,Orta
+16839,Sampiyon,0,0.0576,Düşük
+12397,Potansiyel,0,0.4165,Orta
+18102,Sampiyon,0,0.0109,Düşük
+17964,Kaybedilmis,0,0.6979,Yüksek
+17219,Kaybedilmis,0,0.8195,Yüksek
+18123,Kaybedilmis,0,0.8929,Yüksek
+14667,Sampiyon,0,0.0259,Düşük
+16863,Kaybedilmis,0,0.6449,Orta
+17611,Sampiyon,0,0.1091,Düşük
+16210,Sampiyon,0,0.0614,Düşük
+16592,Sampiyon,0,0.0912,Düşük
+17865,Sampiyon,0,0.0259,Düşük
+16012,Sampiyon,0,0.2743,Düşük
+16555,Sampiyon,0,0.2538,Düşük
+17084,Kaybedilmis,0,0.725,Yüksek
+17769,Sampiyon,0,0.167,Düşük
+15555,Sampiyon,0,0.0712,Düşük
+12638,Kaybedilmis,0,0.9028,Yüksek
+15426,Risk Altinda,0,0.3801,Orta
+14517,Potansiyel,0,0.5162,Orta
+14502,Sampiyon,0,0.2937,Düşük
+13523,Sampiyon,0,0.3316,Orta
+16612,Sampiyon,0,0.2071,Düşük
+13881,Sampiyon,0,0.0456,Düşük
+15712,Sampiyon,0,0.178,Düşük
+15370,Sampiyon,0,0.2589,Düşük
+13576,Sampiyon,0,0.0869,Düşük
+12393,Sampiyon,0,0.3953,Orta
+17739,Sampiyon,0,0.1671,Düşük
+17675,Sampiyon,0,0.021,Düşük
+12842,Kaybedilmis,0,0.5228,Orta
+16923,Sampiyon,0,0.0731,Düşük
+16693,Risk Altinda,0,0.4856,Orta
+13571,Sampiyon,0,0.125,Düşük
+16667,Kaybedilmis,0,0.685,Yüksek
+15111,Risk Altinda,0,0.5675,Orta
+13552,Sampiyon,0,0.0999,Düşük
+16374,Risk Altinda,0,0.4305,Orta
+15044,Sampiyon,0,0.0714,Düşük
+12828,Potansiyel,0,0.396,Orta
+17754,Sampiyon,0,0.1952,Düşük
+12451,Sampiyon,0,0.3103,Düşük
+13709,Sampiyon,0,0.1586,Düşük
+16843,Sampiyon,0,0.0459,Düşük
+15804,Sampiyon,0,0.2221,Düşük
+13999,Sampiyon,0,0.0713,Düşük
+14538,Risk Altinda,0,0.4473,Orta
+15306,Sampiyon,0,0.1821,Düşük
+12910,Sampiyon,0,0.1942,Düşük
+12394,Potansiyel,0,0.5886,Orta
+14529,Potansiyel,0,0.5324,Orta
+16136,Kaybedilmis,0,0.5959,Orta
+18075,Sampiyon,0,0.1027,Düşük
+15024,Sampiyon,0,0.1786,Düşük
+15281,Sampiyon,0,0.1195,Düşük
+17934,Kaybedilmis,0,0.7485,Yüksek
+13487,Sampiyon,0,0.4468,Orta
+16770,Sampiyon,0,0.3318,Orta
+16042,Sampiyon,0,0.262,Düşük
+13050,Sampiyon,0,0.0694,Düşük
+14937,Potansiyel,0,0.4187,Orta
+12454,Risk Altinda,0,0.629,Orta
+17785,Kaybedilmis,0,0.7834,Yüksek
+13835,Sampiyon,0,0.3617,Orta
+14776,Sampiyon,0,0.1691,Düşük
+14447,Sampiyon,0,0.4001,Orta
+12642,Potansiyel,0,0.468,Orta
+17672,Risk Altinda,0,0.389,Orta
+16813,Sampiyon,0,0.2552,Düşük
+17940,Sampiyon,0,0.1399,Düşük
+15584,Sampiyon,0,0.4048,Orta
+16017,Risk Altinda,0,0.6105,Orta
+14001,Sampiyon,0,0.2784,Düşük
+18272,Sampiyon,0,0.2051,Düşük
+15443,Sampiyon,0,0.2005,Düşük
+16258,Sampiyon,0,0.1325,Düşük
+13510,Sampiyon,0,0.1727,Düşük
+17928,Potansiyel,0,0.6196,Orta
+18079,Sampiyon,0,0.3035,Düşük
+17449,Sampiyon,0,0.1621,Düşük
+15240,Sampiyon,0,0.2353,Düşük
+13644,Potansiyel,0,0.385,Orta
+16232,Sampiyon,0,0.2538,Düşük
+14441,Sampiyon,0,0.1729,Düşük
+18261,Potansiyel,0,0.4786,Orta
+14716,Potansiyel,0,0.445,Orta
+12705,Sampiyon,0,0.2094,Düşük
+16235,Sampiyon,0,0.2992,Düşük
+13103,Kaybedilmis,0,0.7386,Yüksek
+13186,Potansiyel,0,0.3079,Düşük
+18055,Sampiyon,0,0.1515,Düşük
+12417,Sampiyon,0,0.1037,Düşük
+13292,Risk Altinda,0,0.5256,Orta
+13726,Potansiyel,0,0.4627,Orta
+16825,Sampiyon,0,0.3598,Orta
+12830,Sampiyon,0,0.1976,Düşük
+16043,Sampiyon,0,0.3198,Düşük
+15227,Sampiyon,0,0.3188,Düşük
+17340,Sampiyon,0,0.1144,Düşük
+12844,Potansiyel,0,0.4025,Orta
+15289,Sampiyon,0,0.3131,Düşük
+16433,Kaybedilmis,0,0.7874,Yüksek
+13091,Kaybedilmis,0,0.872,Yüksek
+14904,Kaybedilmis,0,0.6918,Yüksek
+16936,Kaybedilmis,0,0.745,Yüksek
+17235,Risk Altinda,0,0.4838,Orta
+13950,Potansiyel,0,0.6686,Yüksek
+18259,Risk Altinda,0,0.4896,Orta
+14851,Kaybedilmis,0,0.5465,Orta
+17828,Sampiyon,0,0.3384,Orta
+17080,Risk Altinda,0,0.4633,Orta
+17397,Kaybedilmis,0,0.7286,Yüksek
+17555,Risk Altinda,0,0.5599,Orta
+17384,Potansiyel,0,0.5343,Orta
+12462,Kaybedilmis,0,0.6449,Orta
+14551,Sampiyon,0,0.4005,Orta
+13282,Potansiyel,0,0.381,Orta
+16532,Sampiyon,0,0.2499,Düşük
+17371,Risk Altinda,0,0.6781,Yüksek
+12920,Kaybedilmis,0,0.8427,Yüksek
+17685,Risk Altinda,0,0.2935,Düşük
+16824,Potansiyel,0,0.4643,Orta
+16005,Sampiyon,0,0.2691,Düşük
+15561,Sampiyon,0,0.278,Düşük
+17299,Sampiyon,0,0.3445,Orta
+14215,Sampiyon,0,0.2753,Düşük
+14480,Risk Altinda,0,0.6272,Orta
+13428,Kaybedilmis,0,0.8241,Yüksek
+17097,Sampiyon,0,0.2737,Düşük
+14448,Kaybedilmis,0,0.8009,Yüksek
+14258,Sampiyon,0,0.0914,Düşük
+14869,Sampiyon,0,0.224,Düşük
+14083,Sampiyon,0,0.2883,Düşük
+14594,Kaybedilmis,0,0.7002,Yüksek
+14865,Risk Altinda,0,0.7843,Yüksek
+17584,Sampiyon,0,0.2328,Düşük
+12560,Potansiyel,0,0.3253,Düşük
+15932,Sampiyon,0,0.2433,Düşük
+13507,Potansiyel,0,0.2838,Düşük
+12358,Sampiyon,0,0.2792,Düşük
+15504,Risk Altinda,0,0.8097,Yüksek
+16624,Potansiyel,0,0.5381,Orta
+16211,Kaybedilmis,0,0.707,Yüksek
+17919,Kaybedilmis,0,0.753,Yüksek
+15216,Kaybedilmis,0,0.8752,Yüksek
+18251,Risk Altinda,0,0.5829,Orta
+15410,Sampiyon,0,0.1686,Düşük
+18094,Sampiyon,0,0.1695,Düşük
+15067,Risk Altinda,0,0.4537,Orta
+17311,Risk Altinda,0,0.4288,Orta
+13055,Potansiyel,0,0.4338,Orta
+14880,Potansiyel,0,0.5056,Orta
+16603,Potansiyel,0,0.4598,Orta
+15243,Kaybedilmis,0,0.7372,Yüksek
+17788,Potansiyel,0,0.7999,Yüksek
+18278,Kaybedilmis,0,0.7714,Yüksek
+13515,Sampiyon,0,0.3135,Düşük
+16182,Sampiyon,0,0.1805,Düşük
+18265,Potansiyel,0,0.489,Orta
+13408,Sampiyon,0,0.0053,Düşük
+15809,Sampiyon,0,0.3395,Orta
+15640,Sampiyon,0,0.0722,Düşük
+12664,Sampiyon,0,0.2758,Düşük
+17158,Sampiyon,0,0.4024,Orta
+17757,Sampiyon,0,0.0406,Düşük
+15805,Sampiyon,0,0.0922,Düşük
+15194,Sampiyon,0,0.0703,Düşük
+13668,Sampiyon,0,0.0602,Düşük
+14560,Sampiyon,0,0.0563,Düşük
+14676,Sampiyon,0,0.1728,Düşük
+14543,Sampiyon,0,0.056,Düşük
+15311,Sampiyon,0,0.0,Düşük
+17133,Sampiyon,0,0.2274,Düşük
+15514,Sampiyon,0,0.2178,Düşük
+16744,Sampiyon,0,0.3929,Orta
+15696,Sampiyon,0,0.262,Düşük
+13719,Sampiyon,0,0.2966,Düşük
+14911,Sampiyon,0,0.0,Düşük
+12408,Sampiyon,0,0.1949,Düşük
+16817,Sampiyon,0,0.2448,Düşük
+18016,Sampiyon,0,0.3743,Orta
+14623,Sampiyon,0,0.2327,Düşük
+15485,Risk Altinda,0,0.4066,Orta
+14475,Sampiyon,0,0.4073,Orta
+16059,Sampiyon,0,0.2244,Düşük
+13681,Potansiyel,0,0.5597,Orta
+17954,Sampiyon,0,0.128,Düşük
+14193,Kaybedilmis,0,0.531,Orta
+14651,Sampiyon,0,0.3205,Düşük
+15694,Sampiyon,0,0.1302,Düşük
+13650,Sampiyon,0,0.3056,Düşük
+15529,Sampiyon,0,0.2056,Düşük
+16186,Sampiyon,0,0.0925,Düşük
+15181,Sampiyon,0,0.375,Orta
+14506,Sampiyon,0,0.2942,Düşük
+16722,Sampiyon,0,0.1048,Düşük
+13458,Sampiyon,0,0.1222,Düşük
+15953,Sampiyon,0,0.2308,Düşük
+17837,Sampiyon,0,0.4576,Orta
+14738,Sampiyon,0,0.2831,Düşük
+12923,Kaybedilmis,0,0.673,Yüksek
+13023,Potansiyel,0,0.3609,Orta
+14067,Potansiyel,0,0.4932,Orta
+14844,Sampiyon,0,0.1738,Düşük
+13276,Sampiyon,0,0.276,Düşük
+12778,Sampiyon,0,0.3318,Orta
+17214,Sampiyon,0,0.496,Orta
+14761,Kaybedilmis,0,0.6752,Yüksek
+14211,Sampiyon,0,0.1483,Düşük
+14217,Sampiyon,0,0.1565,Düşük
+13213,Sampiyon,0,0.1847,Düşük
+13136,Sampiyon,0,0.1751,Düşük
+14562,Sampiyon,0,0.1361,Düşük
+14262,Sampiyon,0,0.3367,Orta
+15218,Sampiyon,0,0.1066,Düşük
+16701,Sampiyon,0,0.0763,Düşük
+17734,Sampiyon,0,0.3042,Düşük
+15179,Sampiyon,0,0.2327,Düşük
+14805,Risk Altinda,0,0.5545,Orta
+17730,Sampiyon,0,0.1342,Düşük
+13362,Sampiyon,0,0.3453,Orta
+12955,Sampiyon,0,0.229,Düşük
+16298,Sampiyon,0,0.4114,Orta
+16869,Potansiyel,0,0.4788,Orta
+15468,Kaybedilmis,0,0.6947,Yüksek
+13245,Kaybedilmis,0,0.7466,Yüksek
+14967,Risk Altinda,0,0.5866,Orta
+16794,Sampiyon,0,0.2353,Düşük
+14731,Potansiyel,0,0.5759,Orta
+14019,Potansiyel,0,0.356,Orta
+17344,Kaybedilmis,0,0.93,Yüksek
+14474,Kaybedilmis,0,0.8397,Yüksek
+16023,Potansiyel,0,0.4857,Orta
+14341,Sampiyon,0,0.1386,Düşük
+12456,Potansiyel,0,0.363,Orta
+18154,Risk Altinda,0,0.6661,Yüksek
+13735,Sampiyon,0,0.1687,Düşük
+18283,Sampiyon,0,0.1774,Düşük
+17530,Sampiyon,0,0.2907,Düşük
+17418,Kaybedilmis,0,0.649,Orta
+15376,Potansiyel,0,0.347,Orta
+14808,Sampiyon,0,0.2731,Düşük
+17999,Kaybedilmis,0,0.6574,Orta
+13305,Sampiyon,0,0.1507,Düşük
+13117,Sampiyon,0,0.1725,Düşük
+15530,Sampiyon,0,0.3209,Düşük
+14593,Sampiyon,0,0.2315,Düşük
+16218,Sampiyon,0,0.1602,Düşük
+12981,Potansiyel,0,0.535,Orta
+14748,Sampiyon,0,0.2054,Düşük
+16368,Kaybedilmis,0,0.8245,Yüksek
+15544,Sampiyon,0,0.1131,Düşük
+14227,Sampiyon,0,0.1986,Düşük
+12689,Potansiyel,0,0.4902,Orta
+14715,Sampiyon,0,0.2336,Düşük
+12933,Sampiyon,0,0.308,Düşük
+16916,Risk Altinda,0,0.6252,Orta
+17799,Sampiyon,0,0.1109,Düşük
+14075,Risk Altinda,0,0.4441,Orta
+12349,Kaybedilmis,0,0.5995,Orta
+17664,Sampiyon,0,0.4334,Orta
+14198,Sampiyon,0,0.2965,Düşük
+13246,Sampiyon,0,0.2322,Düşük
+14657,Sampiyon,0,0.323,Düşük
+14912,Sampiyon,0,0.4094,Orta
+14335,Potansiyel,0,0.4681,Orta
+16616,Potansiyel,0,0.5416,Orta
+18188,Risk Altinda,0,0.4517,Orta
+12620,Potansiyel,0,0.5123,Orta
+12531,Kaybedilmis,0,0.9107,Yüksek
+13048,Sampiyon,0,0.1961,Düşük
+14859,Potansiyel,0,0.4753,Orta
+13030,Kaybedilmis,0,0.6637,Yüksek
+17772,Kaybedilmis,0,0.7736,Yüksek
+15755,Sampiyon,0,0.1383,Düşük
+12953,Kaybedilmis,0,0.8107,Yüksek
+15951,Kaybedilmis,0,0.558,Orta
+14766,Sampiyon,0,0.2016,Düşük
+13780,Potansiyel,0,0.4624,Orta
+14583,Sampiyon,0,0.2787,Düşük
+16200,Sampiyon,0,0.1931,Düşük
+13083,Kaybedilmis,0,0.8458,Yüksek
+15907,Potansiyel,0,0.4624,Orta
+16539,Sampiyon,0,0.2575,Düşük
+14087,Kaybedilmis,0,0.6818,Yüksek
+18273,Sampiyon,0,0.4276,Orta
+15471,Kaybedilmis,0,0.641,Orta
+17522,Sampiyon,0,0.3401,Orta
+14894,Kaybedilmis,0,0.6965,Yüksek
+17656,Sampiyon,0,0.3301,Orta
+17058,Potansiyel,0,0.4554,Orta
+13946,Sampiyon,0,0.3392,Orta
+13529,Potansiyel,0,0.607,Orta
+14147,Risk Altinda,0,0.3755,Orta
+16715,Kaybedilmis,0,0.8539,Yüksek
+14561,Potansiyel,0,0.4342,Orta
+14152,Sampiyon,0,0.3588,Orta
+16342,Sampiyon,0,0.4409,Orta
+15366,Risk Altinda,0,0.4674,Orta
+12412,Sampiyon,0,0.258,Düşük
+16778,Kaybedilmis,0,0.7362,Yüksek
+15827,Sampiyon,0,0.0781,Düşük
+16570,Sampiyon,0,0.1355,Düşük
+13026,Sampiyon,0,0.2418,Düşük
+13381,Sampiyon,0,0.1603,Düşük
+17651,Sampiyon,0,0.2086,Düşük
+16639,Sampiyon,0,0.4244,Orta
+15406,Risk Altinda,0,0.5476,Orta
+15187,Sampiyon,0,0.2269,Düşük
+12681,Sampiyon,0,0.0319,Düşük
+13147,Potansiyel,0,0.5691,Orta
+14732,Sampiyon,0,0.1538,Düşük
+17511,Sampiyon,0,0.0359,Düşük
+16880,Sampiyon,0,0.2441,Düşük
+13623,Sampiyon,0,0.2734,Düşük
+17038,Kaybedilmis,0,0.7306,Yüksek
+14882,Risk Altinda,0,0.4297,Orta
+15745,Potansiyel,0,0.6016,Orta
+17608,Kaybedilmis,0,0.7784,Yüksek
+16771,Risk Altinda,0,0.329,Düşük
+14553,Sampiyon,0,0.3639,Orta
+17114,Sampiyon,0,0.3608,Orta
+15839,Potansiyel,0,0.5092,Orta
+14135,Sampiyon,0,0.0864,Düşük
+13139,Sampiyon,0,0.225,Düşük
+15719,Sampiyon,0,0.0742,Düşük
+16353,Sampiyon,0,0.0805,Düşük
+17867,Sampiyon,0,0.217,Düşük
+14062,Sampiyon,0,0.0599,Düşük
+12826,Sampiyon,0,0.2493,Düşük
+16574,Kaybedilmis,0,0.6778,Yüksek
+14655,Sampiyon,0,0.3492,Orta
+18041,Sampiyon,0,0.0678,Düşük
+13972,Potansiyel,0,0.6475,Orta
+16729,Sampiyon,0,0.1038,Düşük
+15172,Sampiyon,0,0.3608,Orta
+18008,Sampiyon,0,0.124,Düşük
+12637,Sampiyon,0,0.1477,Düşük
+14515,Sampiyon,0,0.2749,Düşük
+16440,Potansiyel,0,0.5054,Orta
+14739,Sampiyon,0,0.0777,Düşük
+17521,Sampiyon,0,0.4383,Orta
+15315,Potansiyel,0,0.4859,Orta
+12519,Kaybedilmis,0,0.7896,Yüksek
+15214,Potansiyel,0,0.4483,Orta
+12684,Sampiyon,0,0.3603,Orta
+15874,Sampiyon,0,0.1053,Düşük
+14595,Risk Altinda,0,0.5783,Orta
+17323,Sampiyon,0,0.2672,Düşük
+17462,Kaybedilmis,0,0.6222,Orta
+15886,Risk Altinda,0,0.6495,Orta
+12530,Sampiyon,0,0.2087,Düşük
+17888,Sampiyon,0,0.1664,Düşük
+13919,Potansiyel,0,0.3131,Düşük
+14640,Sampiyon,0,0.2035,Düşük
+13520,Sampiyon,0,0.1648,Düşük
+16085,Sampiyon,0,0.3201,Düşük
+17567,Sampiyon,0,0.1753,Düşük
+16394,Sampiyon,0,0.3928,Orta
+17771,Risk Altinda,0,0.679,Yüksek
+15132,Sampiyon,0,0.3326,Orta
+17201,Risk Altinda,0,0.7336,Yüksek
+14798,Sampiyon,0,0.3542,Orta
+13509,Sampiyon,0,0.2924,Düşük
+17135,Risk Altinda,0,0.4502,Orta
+16393,Sampiyon,0,0.1197,Düşük
+16515,Sampiyon,0,0.1818,Düşük
+13637,Potansiyel,0,0.4528,Orta
+16979,Sampiyon,0,0.2996,Düşük
+17625,Sampiyon,0,0.2321,Düşük
+12596,Potansiyel,0,0.6391,Orta
+14484,Risk Altinda,0,0.6461,Orta
+17420,Sampiyon,0,0.3671,Orta
+15058,Sampiyon,0,0.1933,Düşük
+15677,Kaybedilmis,0,0.6956,Yüksek
+17361,Sampiyon,0,0.4205,Orta
+14233,Sampiyon,0,0.3145,Düşük
+15786,Sampiyon,0,0.2874,Düşük
+13165,Kaybedilmis,0,0.6173,Orta
+16762,Potansiyel,0,0.5102,Orta
+15656,Sampiyon,0,0.4401,Orta
+13126,Sampiyon,0,0.2834,Düşük
+16415,Kaybedilmis,0,0.8402,Yüksek
+17878,Kaybedilmis,0,0.6449,Orta
+14842,Sampiyon,0,0.2659,Düşük
+13632,Sampiyon,0,0.2831,Düşük
+16648,Kaybedilmis,0,0.7583,Yüksek
+16102,Potansiyel,0,0.3299,Düşük
+13278,Kaybedilmis,0,0.6382,Orta
+14507,Sampiyon,0,0.1914,Düşük
+17796,Risk Altinda,0,0.4767,Orta
+14295,Risk Altinda,0,0.5979,Orta
+16877,Potansiyel,0,0.5365,Orta
+15974,Sampiyon,0,0.207,Düşük
+17166,Potansiyel,0,0.6388,Orta
+15527,Sampiyon,0,0.1303,Düşük
+15847,Risk Altinda,0,0.5349,Orta
+16221,Risk Altinda,0,0.3702,Orta
+18034,Kaybedilmis,0,0.7204,Yüksek
+13516,Potansiyel,0,0.5462,Orta
+16126,Sampiyon,0,0.1116,Düşük
+14608,Risk Altinda,0,0.46,Orta
+17191,Sampiyon,0,0.1418,Düşük
+15599,Potansiyel,0,0.4377,Orta
+16571,Sampiyon,0,0.2317,Düşük
+15203,Sampiyon,0,0.1503,Düşük
+16519,Risk Altinda,0,0.6555,Orta
+16341,Sampiyon,0,0.3403,Orta
+18043,Potansiyel,0,0.4671,Orta
+16469,Sampiyon,0,0.5346,Orta
+15432,Kaybedilmis,0,0.8829,Yüksek
+13001,Sampiyon,0,0.0597,Düşük
+16784,Risk Altinda,0,0.6126,Orta
+18110,Kaybedilmis,0,0.7881,Yüksek
+16366,Risk Altinda,0,0.7757,Yüksek
+14030,Sampiyon,0,0.1131,Düşük
+12656,Sampiyon,0,0.2273,Düşük
+17519,Sampiyon,0,0.1523,Düşük
+13448,Sampiyon,0,0.2188,Düşük
+15727,Sampiyon,0,0.1126,Düşük
+12913,Risk Altinda,0,0.2659,Düşük
+14591,Potansiyel,0,0.5935,Orta
+16668,Sampiyon,0,0.2419,Düşük
+16719,Sampiyon,0,0.1955,Düşük
+17411,Risk Altinda,0,0.4836,Orta
+18001,Risk Altinda,0,0.7038,Yüksek
+14540,Risk Altinda,0,0.3465,Orta
+15073,Sampiyon,0,0.2772,Düşük
+12429,Sampiyon,0,0.2509,Düşük
+14047,Sampiyon,0,0.2319,Düşük
+18245,Sampiyon,0,0.1357,Düşük
+13736,Risk Altinda,0,0.3608,Orta
+15992,Kaybedilmis,0,0.6423,Orta
+13743,Sampiyon,0,0.3007,Düşük
+16933,Sampiyon,0,0.2999,Düşük
+13077,Risk Altinda,0,0.3235,Düşük
+18173,Sampiyon,0,0.339,Orta
+14177,Sampiyon,0,0.1846,Düşük
+17786,Kaybedilmis,0,0.7551,Yüksek
+15939,Sampiyon,0,0.1125,Düşük
+16451,Kaybedilmis,0,0.7901,Yüksek
+15523,Risk Altinda,0,0.2685,Düşük
+18194,Risk Altinda,0,0.5499,Orta
+12409,Sampiyon,0,0.5016,Orta
+17388,Sampiyon,0,0.2165,Düşük
+15154,Kaybedilmis,0,0.714,Yüksek
+14272,Risk Altinda,0,0.5137,Orta
+16629,Potansiyel,0,0.4753,Orta
+15252,Sampiyon,0,0.3296,Düşük
+14428,Potansiyel,0,0.5705,Orta
+13081,Sampiyon,0,0.0783,Düşük
+18172,Sampiyon,0,0.0447,Düşük
+17677,Sampiyon,0,0.0333,Düşük
+17302,Sampiyon,0,0.3626,Orta
+16241,Sampiyon,0,0.1563,Düşük
+13329,Risk Altinda,0,0.4163,Orta
+12990,Sampiyon,0,0.3799,Orta
+13110,Sampiyon,0,0.2113,Düşük
+13090,Sampiyon,0,0.1142,Düşük
+14367,Sampiyon,0,0.1788,Düşük
+12921,Sampiyon,0,0.0238,Düşük
+15134,Sampiyon,0,0.3248,Düşük
+12928,Sampiyon,0,0.1985,Düşük
+16942,Sampiyon,0,0.275,Düşük
+12357,Kaybedilmis,0,0.9193,Yüksek
+17623,Risk Altinda,0,0.5318,Orta
+14387,Potansiyel,0,0.4412,Orta
+13599,Sampiyon,0,0.1242,Düşük
+12504,Kaybedilmis,0,0.7832,Yüksek
+15986,Kaybedilmis,0,0.7705,Yüksek
+12839,Sampiyon,0,0.0938,Düşük
+13647,Sampiyon,0,0.2888,Düşük
+12458,Kaybedilmis,0,0.5027,Orta
+17572,Sampiyon,0,0.2924,Düşük
+12676,Sampiyon,0,0.2023,Düşük
+15411,Potansiyel,0,0.4372,Orta
+14970,Sampiyon,0,0.181,Düşük
+14644,Risk Altinda,0,0.4397,Orta
+17924,Risk Altinda,0,0.5032,Orta
+12886,Potansiyel,0,0.5142,Orta
+15127,Kaybedilmis,0,0.8335,Yüksek
+14099,Sampiyon,0,0.1146,Düşük
+14396,Risk Altinda,0,0.5047,Orta
+15856,Sampiyon,0,0.0374,Düşük
+12781,Kaybedilmis,0,0.6338,Orta
+15756,Sampiyon,0,0.4655,Orta
+17809,Sampiyon,0,0.1189,Düşük
+14201,Sampiyon,0,0.3136,Düşük
+13224,Potansiyel,0,0.4737,Orta
+18241,Sampiyon,0,0.1627,Düşük
+13971,Sampiyon,0,0.1558,Düşük
+13208,Sampiyon,0,0.277,Düşük
+16161,Sampiyon,0,0.0712,Düşük
+15267,Potansiyel,0,0.3616,Orta
+15116,Potansiyel,0,0.3864,Orta
+17181,Kaybedilmis,0,0.6934,Yüksek
+12380,Sampiyon,0,0.2436,Düşük
+16413,Kaybedilmis,0,0.7384,Yüksek
+15826,Potansiyel,0,0.4258,Orta
+14443,Sampiyon,0,0.2857,Düşük
+15012,Kaybedilmis,0,0.6533,Orta
+16932,Kaybedilmis,0,0.7631,Yüksek
+13594,Kaybedilmis,0,0.8589,Yüksek
+13953,Sampiyon,0,0.1534,Düşük
+18118,Sampiyon,0,0.1038,Düşük
+13032,Risk Altinda,0,0.5024,Orta
+13590,Sampiyon,0,0.1467,Düşük
+17101,Sampiyon,0,0.367,Orta
+14799,Kaybedilmis,0,0.9375,Yüksek
+13159,Potansiyel,0,0.36,Orta
+16497,Sampiyon,0,0.163,Düşük
+13598,Risk Altinda,0,0.749,Yüksek
+14286,Sampiyon,0,0.3059,Düşük
+15158,Kaybedilmis,0,0.7807,Yüksek
+15110,Sampiyon,0,0.3305,Orta
+16750,Sampiyon,0,0.4102,Orta
+12798,Potansiyel,0,0.3752,Orta
+12820,Risk Altinda,0,0.4191,Orta
+14189,Sampiyon,0,0.1387,Düşük
+12678,Sampiyon,0,0.1084,Düşük
+12483,Sampiyon,0,0.15,Düşük
+13982,Sampiyon,0,0.2283,Düşük
+17696,Sampiyon,0,0.0897,Düşük
+14505,Sampiyon,0,0.1021,Düşük
+14032,Sampiyon,0,0.2076,Düşük
+15065,Sampiyon,0,0.2954,Düşük
+12779,Sampiyon,0,0.1816,Düşük
+16525,Sampiyon,0,0.0399,Düşük
+15551,Risk Altinda,0,0.5464,Orta
+13168,Sampiyon,0,0.3663,Orta
+12445,Kaybedilmis,0,0.7612,Yüksek
+16628,Sampiyon,0,0.2435,Düşük
+12670,Sampiyon,0,0.2243,Düşük
+17901,Kaybedilmis,0,0.8681,Yüksek
+14309,Sampiyon,0,0.1825,Düşük
+12589,Sampiyon,0,0.2356,Düşük
+14662,Sampiyon,0,0.3946,Orta
+16560,Risk Altinda,0,0.4287,Orta
+14788,Kaybedilmis,0,0.8614,Yüksek
+17744,Sampiyon,0,0.3943,Orta
+14530,Sampiyon,0,0.11,Düşük
+17561,Risk Altinda,0,0.66,Orta
+15988,Kaybedilmis,0,0.7979,Yüksek
+15525,Kaybedilmis,0,0.6359,Orta
+16261,Sampiyon,0,0.334,Orta
+16185,Potansiyel,0,0.5332,Orta
+14205,Risk Altinda,0,0.3412,Orta
+16660,Sampiyon,0,0.392,Orta
+14675,Kaybedilmis,0,0.7145,Yüksek
+12421,Sampiyon,0,0.2988,Düşük
+17767,Kaybedilmis,0,0.8092,Yüksek
+17516,Sampiyon,0,0.3254,Düşük
+17468,Kaybedilmis,0,0.8445,Yüksek
+14577,Sampiyon,0,0.3257,Düşük
+15714,Risk Altinda,0,0.7313,Yüksek
+14961,Sampiyon,0,0.0857,Düşük
+17711,Kaybedilmis,0,0.6765,Yüksek
+14146,Risk Altinda,0,0.2629,Düşük
+12962,Potansiyel,0,0.5335,Orta
+18065,Sampiyon,0,0.1411,Düşük
+14720,Potansiyel,0,0.5432,Orta
+17383,Kaybedilmis,0,0.8426,Yüksek
+17042,Sampiyon,0,0.3287,Düşük
+15841,Sampiyon,0,0.3223,Düşük
+18017,Sampiyon,0,0.4397,Orta
+15341,Kaybedilmis,0,0.7774,Yüksek
+18255,Kaybedilmis,0,0.8138,Yüksek
+13375,Kaybedilmis,0,0.7371,Yüksek
+13405,Sampiyon,0,0.3738,Orta
+16266,Sampiyon,0,0.2127,Düşük
+13397,Sampiyon,0,0.1887,Düşük
+18242,Sampiyon,0,0.3128,Düşük
+16321,Risk Altinda,0,0.5633,Orta
+16347,Risk Altinda,0,0.4447,Orta
+15570,Sampiyon,0,0.1008,Düşük
+17076,Risk Altinda,0,0.4962,Orta
+16684,Sampiyon,0,0.0524,Düşük
+17377,Sampiyon,0,0.0071,Düşük
+13004,Sampiyon,0,0.0637,Düşük
+13985,Sampiyon,0,0.1375,Düşük
+15249,Sampiyon,0,0.11,Düşük
+12721,Sampiyon,0,0.2675,Düşük
+17633,Sampiyon,0,0.2635,Düşük
+13695,Sampiyon,0,0.1654,Düşük
+17961,Sampiyon,0,0.0128,Düşük
+17006,Risk Altinda,0,0.6223,Orta
+14051,Sampiyon,0,0.0395,Düşük
+18109,Sampiyon,0,0.0788,Düşük
+14794,Sampiyon,0,0.3342,Orta
+15769,Sampiyon,0,0.0422,Düşük
+17011,Kaybedilmis,0,0.8745,Yüksek
+13651,Kaybedilmis,0,0.7944,Yüksek
+13727,Risk Altinda,0,0.798,Yüksek
+15078,Sampiyon,0,0.0337,Düşük
+17082,Risk Altinda,0,0.4202,Orta
+14653,Risk Altinda,0,0.4646,Orta
+14621,Sampiyon,0,0.2576,Düşük
+12372,Potansiyel,0,0.4778,Orta
+17015,Potansiyel,0,0.5184,Orta
+13741,Potansiyel,0,0.5035,Orta
+15321,Risk Altinda,0,0.2967,Düşük
+15547,Sampiyon,0,0.0963,Düşük
+13635,Kaybedilmis,0,0.6308,Orta
+15299,Sampiyon,0,0.1941,Düşük
+17673,Sampiyon,0,0.1956,Düşük
+13989,Sampiyon,0,0.3837,Orta
+16359,Sampiyon,0,0.1491,Düşük
+14389,Sampiyon,0,0.3731,Orta
+15837,Kaybedilmis,0,0.8059,Yüksek
+12500,Sampiyon,0,0.146,Düşük
+14383,Potansiyel,0,0.5439,Orta
+13771,Sampiyon,0,0.2426,Düşük
+16358,Potansiyel,0,0.3968,Orta
+13169,Potansiyel,0,0.5296,Orta
+16455,Sampiyon,0,0.1662,Düşük
+16910,Potansiyel,0,0.5543,Orta
+13763,Kaybedilmis,0,0.6435,Orta
+16104,Risk Altinda,0,0.515,Orta
+16776,Kaybedilmis,0,0.782,Yüksek
+15608,Potansiyel,0,0.3585,Orta
+14857,Sampiyon,0,0.2359,Düşük
+17071,Sampiyon,0,0.2072,Düşük
+18180,Potansiyel,0,0.4092,Orta
+16076,Sampiyon,0,0.263,Düşük
+16652,Sampiyon,0,0.1084,Düşük
+17173,Potansiyel,0,0.363,Orta
+16203,Sampiyon,0,0.3414,Orta
+12691,Sampiyon,0,0.3717,Orta
+14775,Potansiyel,0,0.3759,Orta
+12876,Potansiyel,0,0.3554,Orta
+14555,Risk Altinda,0,0.4089,Orta
+16239,Sampiyon,0,0.3443,Orta
+14060,Sampiyon,0,0.091,Düşük
+15601,Sampiyon,0,0.0541,Düşük
+16934,Risk Altinda,0,0.5859,Orta
+12475,Kaybedilmis,0,0.7552,Yüksek
+18042,Kaybedilmis,0,0.8839,Yüksek
+17527,Potansiyel,0,0.3852,Orta
+17534,Risk Altinda,0,0.6245,Orta
+16940,Sampiyon,0,0.2366,Düşük
+16885,Kaybedilmis,0,0.6661,Yüksek
+15754,Sampiyon,0,0.3154,Düşük
+14495,Potansiyel,0,0.5796,Orta
+16099,Sampiyon,0,0.2844,Düşük
+15587,Sampiyon,0,0.3201,Düşük
+13761,Sampiyon,0,0.3381,Orta
+15807,Kaybedilmis,0,0.6486,Orta
+15117,Sampiyon,0,0.2747,Düşük
+14035,Sampiyon,0,0.2149,Düşük
+14173,Sampiyon,0,0.5665,Orta
+17470,Sampiyon,0,0.2048,Düşük
+12433,Sampiyon,0,0.231,Düşük
+15028,Risk Altinda,0,0.6243,Orta
+15860,Sampiyon,0,0.1678,Düşük
+13566,Kaybedilmis,0,0.6697,Yüksek
+15329,Sampiyon,0,0.2064,Düşük
+17733,Kaybedilmis,0,0.6541,Orta
+17653,Potansiyel,0,0.4267,Orta
+17966,Sampiyon,0,0.2708,Düşük
+15750,Sampiyon,0,0.1769,Düşük
+16706,Potansiyel,0,0.4043,Orta
+13728,Sampiyon,0,0.1692,Düşük
+15983,Risk Altinda,0,0.424,Orta
+13079,Potansiyel,0,0.4219,Orta
+14277,Sampiyon,0,0.2763,Düşük
+16134,Risk Altinda,0,0.5161,Orta
+17324,Risk Altinda,0,0.403,Orta
+17977,Kaybedilmis,0,0.7192,Yüksek
+16903,Kaybedilmis,0,0.6549,Orta
+14790,Sampiyon,0,0.2244,Düşük
+14907,Sampiyon,0,0.1303,Düşük
+12726,Sampiyon,0,0.2634,Düşük
+14382,Kaybedilmis,0,0.7061,Yüksek
+16720,Kaybedilmis,0,0.6574,Orta
+15532,Sampiyon,0,0.1947,Düşük
+15781,Potansiyel,0,0.526,Orta
+15737,Sampiyon,0,0.3385,Orta
+16279,Sampiyon,0,0.2448,Düşük
+18127,Potansiyel,0,0.4461,Orta
+16411,Risk Altinda,0,0.6131,Orta
+18040,Potansiyel,0,0.6352,Orta
+15645,Kaybedilmis,0,0.7152,Yüksek
+15857,Kaybedilmis,0,0.7819,Yüksek
+12904,Potansiyel,0,0.5603,Orta
+14129,Sampiyon,0,0.2135,Düşük
+13742,Sampiyon,0,0.2278,Düşük
+12388,Sampiyon,0,0.2434,Düşük
+16364,Potansiyel,0,0.4851,Orta
+16852,Potansiyel,0,0.6231,Orta
+12951,Sampiyon,0,0.2061,Düşük
+13705,Sampiyon,0,0.2731,Düşük
+18174,Kaybedilmis,0,0.9281,Yüksek
+17827,Sampiyon,0,0.3579,Orta
+14658,Potansiyel,0,0.5586,Orta
+17848,Sampiyon,0,0.1176,Düşük
+15636,Risk Altinda,0,0.4978,Orta
+16384,Risk Altinda,0,0.4676,Orta
+15466,Risk Altinda,0,0.6,Orta
+17802,Sampiyon,0,0.2181,Düşük
+14014,Kaybedilmis,0,0.6055,Orta
+15978,Kaybedilmis,0,0.6544,Orta
+15958,Risk Altinda,0,0.712,Yüksek
+13505,Potansiyel,0,0.3522,Orta
+14609,Sampiyon,0,0.272,Düşük
+12569,Sampiyon,0,0.1527,Düşük
+17857,Sampiyon,0,0.099,Düşük
+16672,Sampiyon,0,0.1155,Düşük
+13592,Potansiyel,0,0.5714,Orta
+15722,Sampiyon,0,0.1704,Düşük
+17979,Sampiyon,0,0.4371,Orta
+14132,Sampiyon,0,0.2624,Düşük
+14426,Sampiyon,0,0.1388,Düşük
+16779,Sampiyon,0,0.0348,Düşük
+16422,Sampiyon,0,0.001,Düşük
+17637,Potansiyel,0,0.4635,Orta
+13975,Sampiyon,0,0.1728,Düşük
+13437,Sampiyon,0,0.2462,Düşük
+15615,Sampiyon,0,0.0425,Düşük
+17022,Kaybedilmis,0,0.8112,Yüksek
+14284,Kaybedilmis,0,0.8711,Yüksek
+17690,Sampiyon,0,0.1059,Düşük
+18167,Potansiyel,0,0.4123,Orta
+17233,Kaybedilmis,0,0.7601,Yüksek
+14820,Sampiyon,0,0.3581,Orta
+17289,Sampiyon,0,0.3219,Düşük
+15025,Kaybedilmis,0,0.829,Yüksek
+15351,Risk Altinda,0,0.5238,Orta
+17183,Potansiyel,0,0.4658,Orta
+15785,Sampiyon,0,0.156,Düşük
+16986,Risk Altinda,0,0.4833,Orta
+16670,Sampiyon,0,0.1096,Düşük
+15062,Sampiyon,0,0.3088,Düşük
+16233,Risk Altinda,0,0.4269,Orta
+12703,Kaybedilmis,0,0.8378,Yüksek
+15796,Sampiyon,0,0.1347,Düşük
+18053,Kaybedilmis,0,0.8283,Yüksek
+15038,Sampiyon,0,0.3416,Orta
+17330,Kaybedilmis,0,0.9113,Yüksek
+16253,Risk Altinda,0,0.324,Düşük
+13792,Kaybedilmis,0,0.6519,Orta
+12695,Sampiyon,0,0.317,Düşük
+15276,Risk Altinda,0,0.6749,Yüksek
+12700,Potansiyel,0,0.3925,Orta
+17666,Risk Altinda,0,0.6808,Yüksek
+12789,Kaybedilmis,0,0.8721,Yüksek
+14730,Sampiyon,0,0.3013,Düşük
+17816,Risk Altinda,0,0.7017,Yüksek
+16895,Risk Altinda,0,0.6461,Orta
+12939,Sampiyon,0,0.1076,Düşük
+16814,Sampiyon,0,0.0651,Düşük
+13812,Potansiyel,0,0.5222,Orta
+13892,Potansiyel,0,0.4956,Orta
+17975,Sampiyon,0,0.0815,Düşük
+15738,Sampiyon,0,0.0528,Düşük
+18096,Risk Altinda,0,0.6761,Yüksek
+14040,Sampiyon,0,0.0571,Düşük
+17790,Sampiyon,0,0.1779,Düşük
+15304,Sampiyon,0,0.363,Orta
+13666,Risk Altinda,0,0.7349,Yüksek
+16861,Sampiyon,0,0.3691,Orta
+14866,Sampiyon,0,0.1465,Düşük
+17489,Potansiyel,0,0.6205,Orta
+17096,Sampiyon,0,0.2053,Düşük
+17063,Sampiyon,0,0.2241,Düşük
+15367,Sampiyon,0,0.2584,Düşük
+15271,Sampiyon,0,0.1177,Düşük
+15484,Kaybedilmis,0,0.7647,Yüksek
+15620,Sampiyon,0,0.4049,Orta
+13995,Sampiyon,0,0.1722,Düşük
+12562,Sampiyon,0,0.248,Düşük
+17180,Sampiyon,0,0.3126,Düşük
+16206,Sampiyon,0,0.1906,Düşük
+16987,Sampiyon,0,0.2986,Düşük
+16542,Kaybedilmis,0,0.8046,Yüksek
+17205,Kaybedilmis,0,0.6882,Yüksek
+15678,Kaybedilmis,0,0.6277,Orta
+16249,Sampiyon,0,0.2809,Düşük
+12360,Sampiyon,0,0.21,Düşük
+14107,Sampiyon,0,0.153,Düşük
+14704,Sampiyon,0,0.4082,Orta
+12370,Risk Altinda,0,0.3707,Orta
+17512,Sampiyon,0,0.143,Düşük
+17764,Sampiyon,0,0.4029,Orta
+14631,Sampiyon,0,0.3776,Orta
+17081,Risk Altinda,0,0.6334,Orta
+13652,Risk Altinda,0,0.4015,Orta
+16110,Risk Altinda,0,0.4682,Orta
+13435,Sampiyon,0,0.2557,Düşük
+17175,Sampiyon,0,0.3458,Orta
+13266,Sampiyon,0,0.1427,Düşük
+16049,Risk Altinda,0,0.6143,Orta
+15708,Sampiyon,0,0.207,Düşük
+16601,Kaybedilmis,0,0.695,Yüksek
+16115,Sampiyon,0,0.2286,Düşük
+14755,Sampiyon,0,0.1043,Düşük
+17951,Risk Altinda,0,0.5825,Orta
+17777,Potansiyel,0,0.4852,Orta
+15018,Potansiyel,0,0.5686,Orta
+14243,Sampiyon,0,0.1137,Düşük
+16367,Kaybedilmis,0,0.6332,Orta
+16531,Sampiyon,0,0.2469,Düşük
+12654,Potansiyel,0,0.564,Orta
+14508,Risk Altinda,0,0.6389,Orta
+17159,Sampiyon,0,0.3727,Orta
+16003,Sampiyon,0,0.1972,Düşük
+17059,Sampiyon,0,0.1804,Düşük
+17416,Sampiyon,0,0.0848,Düşük
+13148,Sampiyon,0,0.0991,Düşük
+18230,Sampiyon,0,0.1935,Düşük
+14765,Potansiyel,0,0.5574,Orta
+17162,Sampiyon,0,0.2565,Düşük
+12867,Sampiyon,0,0.135,Düşük
+16898,Sampiyon,0,0.3917,Orta
+15981,Sampiyon,0,0.0969,Düşük
+15582,Potansiyel,0,0.3865,Orta
+13012,Sampiyon,0,0.2523,Düşük
+17237,Kaybedilmis,0,0.651,Orta
+13565,Kaybedilmis,0,0.6821,Yüksek
+15093,Sampiyon,0,0.084,Düşük
+16712,Sampiyon,0,0.1761,Düşük
+13403,Kaybedilmis,0,0.7794,Yüksek
+16985,Sampiyon,0,0.1186,Düşük
+14768,Potansiyel,0,0.5585,Orta
+17338,Sampiyon,0,0.1145,Düşük
+12465,Potansiyel,0,0.546,Orta
+14966,Risk Altinda,0,0.584,Orta
+16327,Sampiyon,0,0.1603,Düşük
+16407,Sampiyon,0,0.1756,Düşük
+16062,Sampiyon,0,0.2355,Düşük
+16496,Sampiyon,0,0.3401,Orta
+13838,Sampiyon,0,0.2279,Düşük
+12925,Kaybedilmis,0,0.9379,Yüksek
+16149,Potansiyel,0,0.4759,Orta
+17884,Risk Altinda,0,0.2895,Düşük
+17266,Sampiyon,0,0.4598,Orta
+17436,Sampiyon,0,0.5055,Orta
+17033,Sampiyon,0,0.4334,Orta
+16527,Kaybedilmis,0,0.7335,Yüksek
+12701,Sampiyon,0,0.3886,Orta
+12680,Potansiyel,0,0.5193,Orta
+14163,Sampiyon,0,0.3123,Düşük
+17594,Sampiyon,0,0.4271,Orta
+16709,Sampiyon,0,0.1689,Düşük
+13908,Potansiyel,0,0.3077,Düşük
+13959,Risk Altinda,0,0.4948,Orta
+17997,Sampiyon,0,0.2302,Düşük
+14806,Kaybedilmis,0,0.844,Yüksek
+13233,Kaybedilmis,0,0.5692,Orta
+13514,Kaybedilmis,0,0.6776,Yüksek
+15674,Sampiyon,0,0.2069,Düşük
+12455,Sampiyon,0,0.1704,Düşük
+14878,Sampiyon,0,0.1633,Düşük
+16746,Sampiyon,0,0.0529,Düşük
+17481,Potansiyel,0,0.4644,Orta
+17351,Sampiyon,0,0.2553,Düşük
+12944,Kaybedilmis,0,0.7189,Yüksek
+12431,Sampiyon,0,0.1077,Düşük
+14606,Sampiyon,0,0.0009,Düşük
+17043,Sampiyon,0,0.3307,Orta
+18150,Potansiyel,0,0.4472,Orta
+13047,Sampiyon,0,0.1061,Düşük
+12583,Sampiyon,0,0.0766,Düşük
+15043,Risk Altinda,0,0.587,Orta
+12540,Sampiyon,0,0.0664,Düşük
+17937,Sampiyon,0,0.2345,Düşük
+13867,Potansiyel,0,0.6581,Orta
+15290,Sampiyon,0,0.102,Düşük
+17402,Sampiyon,0,0.1273,Düşük
+18022,Risk Altinda,0,0.5966,Orta
+12577,Risk Altinda,0,0.5375,Orta
+16887,Kaybedilmis,0,0.699,Yüksek
+12484,Sampiyon,0,0.1586,Düşük
+14936,Sampiyon,0,0.2112,Düşük
+13365,Potansiyel,0,0.5166,Orta
+16488,Potansiyel,0,0.441,Orta
+18170,Sampiyon,0,0.2041,Düşük
+15150,Sampiyon,0,0.1704,Düşük
+16357,Sampiyon,0,0.4468,Orta
+17430,Risk Altinda,0,0.6308,Orta
+13534,Sampiyon,0,0.0521,Düşük
+16053,Sampiyon,0,0.2245,Düşük
+17368,Sampiyon,0,0.1736,Düşük
+12708,Sampiyon,0,0.1263,Düşük
+14527,Sampiyon,0,0.0053,Düşük
+15594,Potansiyel,0,0.3354,Orta
+15679,Potansiyel,0,0.5118,Orta
+17819,Sampiyon,0,0.1909,Düşük
+13503,Risk Altinda,0,0.6347,Orta
+14696,Sampiyon,0,0.2431,Düşük
+13131,Sampiyon,0,0.3043,Düşük
+14409,Sampiyon,0,0.1989,Düşük
+14649,Sampiyon,0,0.2916,Düşük
+14916,Sampiyon,0,0.201,Düşük
+18217,Kaybedilmis,0,0.8154,Yüksek
+17949,Sampiyon,0,0.0006,Düşük
+14503,Potansiyel,0,0.4927,Orta
+14096,Sampiyon,0,0.4507,Orta
+16183,Risk Altinda,0,0.6381,Orta
+12747,Sampiyon,0,0.0941,Düşük
+15241,Sampiyon,0,0.2124,Düşük
+16882,Potansiyel,0,0.6275,Orta
+13317,Sampiyon,0,0.1653,Düşük
+17728,Kaybedilmis,0,0.6183,Orta
+12720,Sampiyon,0,0.0807,Düşük
+12481,Sampiyon,0,0.1682,Düşük
+16040,Sampiyon,0,0.273,Düşük
+17222,Risk Altinda,0,0.6666,Yüksek
+16350,Risk Altinda,0,0.4641,Orta
+15838,Sampiyon,0,0.0527,Düşük
+17428,Sampiyon,0,0.0478,Düşük
+16316,Sampiyon,0,0.18,Düşük
+17139,Sampiyon,0,0.096,Düşük
+16477,Sampiyon,0,0.1862,Düşük
+16354,Risk Altinda,0,0.6338,Orta
+16921,Kaybedilmis,0,0.772,Yüksek
+17965,Sampiyon,0,0.0574,Düşük
+12371,Kaybedilmis,0,0.6038,Orta
+17412,Sampiyon,0,0.1941,Düşük
+12474,Sampiyon,0,0.0669,Düşük
+15421,Sampiyon,0,0.2614,Düşük
+13842,Sampiyon,0,0.1615,Düşük
+17190,Sampiyon,0,0.3455,Orta
+13930,Potansiyel,0,0.5275,Orta
+17315,Sampiyon,0,0.0544,Düşük
+14180,Sampiyon,0,0.0843,Düşük
+17404,Sampiyon,0,0.1191,Düşük
+16081,Sampiyon,0,0.2874,Düşük
+12744,Sampiyon,0,0.2063,Düşük
+15440,Potansiyel,0,0.4891,Orta
+13875,Sampiyon,0,0.1505,Düşük
+15637,Risk Altinda,0,0.6718,Yüksek
+16848,Risk Altinda,0,0.5929,Orta
+17073,Potansiyel,0,0.4387,Orta
+14306,Risk Altinda,0,0.5782,Orta
+15296,Sampiyon,0,0.139,Düşük
+16846,Kaybedilmis,0,0.8165,Yüksek
+13897,Kaybedilmis,0,0.6913,Yüksek
+17571,Sampiyon,0,0.3649,Orta
+14312,Sampiyon,0,0.1809,Düşük
+15215,Sampiyon,0,0.2435,Düşük
+14145,Sampiyon,0,0.2148,Düşük
+17004,Sampiyon,0,0.2573,Düşük
+18147,Potansiyel,0,0.5711,Orta
+16401,Sampiyon,0,0.1328,Düşük
+17974,Sampiyon,0,0.3972,Orta
+14690,Sampiyon,0,0.4008,Orta
+13416,Kaybedilmis,0,0.9387,Yüksek
+18225,Sampiyon,0,0.0946,Düşük
+16847,Kaybedilmis,0,0.8799,Yüksek
+12432,Potansiyel,0,0.3577,Orta
+13102,Sampiyon,0,0.0762,Düşük
+17018,Risk Altinda,0,0.4632,Orta
+15251,Sampiyon,0,0.0834,Düşük
+17213,Sampiyon,0,0.1812,Düşük
+12364,Potansiyel,0,0.4121,Orta
+16830,Risk Altinda,0,0.6824,Yüksek
+16014,Sampiyon,0,0.3503,Orta
+15743,Potansiyel,0,0.4152,Orta
+17432,Risk Altinda,0,0.5193,Orta
+17442,Sampiyon,0,0.1393,Düşük
+13200,Potansiyel,0,0.4801,Orta
+16511,Sampiyon,0,0.2939,Düşük
+12599,Sampiyon,0,0.1937,Düşük
+16094,Sampiyon,0,0.2878,Düşük
+15681,Sampiyon,0,0.2428,Düşük
+17510,Kaybedilmis,0,0.7945,Yüksek
+17540,Risk Altinda,0,0.4741,Orta
+13846,Potansiyel,0,0.4507,Orta
+13236,Potansiyel,0,0.4466,Orta
+14711,Sampiyon,0,0.1936,Düşük
+16600,Sampiyon,0,0.3412,Orta
+14898,Sampiyon,0,0.1644,Düşük
+14931,Potansiyel,0,0.5024,Orta
+16464,Potansiyel,0,0.4927,Orta
+14984,Sampiyon,0,0.3494,Orta
+13832,Kaybedilmis,0,0.74,Yüksek
+16399,Potansiyel,0,0.5472,Orta
+13739,Kaybedilmis,0,0.8946,Yüksek
+13862,Sampiyon,0,0.2253,Düşük
+16330,Sampiyon,0,0.3555,Orta
+17700,Sampiyon,0,0.1343,Düşük
+17329,Risk Altinda,0,0.5462,Orta
+17864,Risk Altinda,0,0.5484,Orta
+15101,Risk Altinda,0,0.5333,Orta
+12970,Risk Altinda,0,0.4729,Orta
+17579,Sampiyon,0,0.3964,Orta
+17817,Risk Altinda,0,0.5025,Orta
+13173,Risk Altinda,0,0.4232,Orta
+17631,Sampiyon,0,0.3171,Düşük
+17830,Kaybedilmis,0,0.6094,Orta
+17047,Sampiyon,0,0.3247,Düşük
+13038,Potansiyel,0,0.4537,Orta
+12435,Risk Altinda,0,0.4041,Orta
+15996,Sampiyon,0,0.2575,Düşük
+16098,Sampiyon,0,0.1678,Düşük
+17640,Risk Altinda,0,0.4762,Orta
+12871,Potansiyel,0,0.4964,Orta
+16080,Risk Altinda,0,0.5524,Orta
+12516,Potansiyel,0,0.3758,Orta
+16681,Sampiyon,0,0.2995,Düşük
+18066,Kaybedilmis,0,0.6321,Orta
+13927,Kaybedilmis,0,0.7702,Yüksek
+12437,Sampiyon,0,0.077,Düşük
+14913,Sampiyon,0,0.2546,Düşük
+12971,Sampiyon,0,0.0096,Düşük
+13178,Sampiyon,0,0.1113,Düşük
+17203,Risk Altinda,0,0.5451,Orta
+12704,Potansiyel,0,0.3435,Orta
+18036,Sampiyon,0,0.2309,Düşük
+16348,Sampiyon,0,0.3087,Düşük
+16732,Risk Altinda,0,0.5734,Orta
+14050,Potansiyel,0,0.4406,Orta
+17886,Sampiyon,0,0.3877,Orta
+17091,Sampiyon,0,0.1083,Düşük
+14116,Potansiyel,0,0.3609,Orta
+14342,Sampiyon,0,0.3715,Orta
+18144,Sampiyon,0,0.1326,Düşük
+13384,Sampiyon,0,0.2194,Düşük
+14188,Sampiyon,0,0.2888,Düşük
+14240,Potansiyel,0,0.503,Orta
+15152,Sampiyon,0,0.2116,Düşük
+13798,Sampiyon,0,0.0057,Düşük
+17274,Kaybedilmis,0,0.7245,Yüksek
+15358,Sampiyon,0,0.0485,Düşük
+15952,Potansiyel,0,0.4885,Orta
+15571,Risk Altinda,0,0.4111,Orta
+13772,Sampiyon,0,0.2035,Düşük
+16676,Sampiyon,0,0.348,Orta
+13097,Sampiyon,0,0.0587,Düşük
+18229,Sampiyon,0,0.0694,Düşük
+15452,Risk Altinda,0,0.417,Orta
+12709,Sampiyon,0,0.0396,Düşük
+17783,Potansiyel,0,0.639,Orta
+16775,Sampiyon,0,0.1869,Düşük
+12694,Potansiyel,0,0.3994,Orta
+13344,Kaybedilmis,0,0.6021,Orta
+16774,Sampiyon,0,0.2574,Düşük
+13297,Kaybedilmis,0,0.5664,Orta
+15159,Sampiyon,0,0.0848,Düşük
+12413,Potansiyel,0,0.488,Orta
+14291,Sampiyon,0,0.0972,Düşük
+16474,Potansiyel,0,0.4919,Orta
+12757,Sampiyon,0,0.2244,Düşük
+12627,Sampiyon,0,0.2173,Düşük
+17490,Sampiyon,0,0.3941,Orta
+13993,Sampiyon,0,0.1192,Düşük
+12524,Sampiyon,0,0.1351,Düşük
+13587,Kaybedilmis,0,0.6697,Yüksek
+16989,Potansiyel,0,0.3498,Orta
+13689,Kaybedilmis,0,0.7794,Yüksek
+12492,Potansiyel,0,0.3694,Orta
+14415,Sampiyon,0,0.0804,Düşük
+15473,Kaybedilmis,0,0.7947,Yüksek
+13980,Risk Altinda,0,0.6881,Yüksek
+15128,Sampiyon,0,0.3,Düşük
+13283,Potansiyel,0,0.5217,Orta
+13627,Sampiyon,0,0.3209,Düşük
+15199,Sampiyon,0,0.1794,Düşük
+12633,Sampiyon,0,0.2144,Düşük
+17346,Sampiyon,0,0.1321,Düşük
+17676,Sampiyon,0,0.2204,Düşük
+15489,Sampiyon,0,0.3422,Orta
+12359,Sampiyon,0,0.2089,Düşük
+17892,Potansiyel,0,0.5815,Orta
+12613,Sampiyon,0,0.2363,Düşük
+16416,Risk Altinda,0,0.5266,Orta
+13034,Kaybedilmis,0,0.6793,Yüksek
+14741,Sampiyon,0,0.2752,Düşük
+18179,Sampiyon,0,0.3696,Orta
+16191,Risk Altinda,0,0.1686,Düşük
+14191,Sampiyon,0,0.2023,Düşük
+17350,Risk Altinda,0,0.653,Orta
+15121,Kaybedilmis,0,0.6593,Orta
+16156,Sampiyon,0,0.1569,Düşük
+13157,Sampiyon,0,0.2014,Düşük
+12712,Sampiyon,0,0.1153,Düşük
+15436,Potansiyel,0,0.5726,Orta
+16325,Sampiyon,0,0.2032,Düşük
+15142,Risk Altinda,0,0.5423,Orta
+16071,Risk Altinda,0,0.7619,Yüksek
+12879,Potansiyel,0,0.5303,Orta
+18211,Potansiyel,0,0.4765,Orta
+16680,Kaybedilmis,0,0.7768,Yüksek
+16554,Sampiyon,0,0.3113,Düşük
+13137,Sampiyon,0,0.1279,Düşük
+14077,Sampiyon,0,0.4597,Orta
+15865,Sampiyon,0,0.3936,Orta
+14456,Sampiyon,0,0.3812,Orta
+13870,Sampiyon,0,0.1475,Düşük
+14883,Potansiyel,0,0.4778,Orta
+13145,Sampiyon,0,0.2551,Düşük
+16127,Kaybedilmis,0,0.9424,Yüksek
+16018,Sampiyon,0,0.4648,Orta
+13758,Sampiyon,0,0.1834,Düşük
+12674,Potansiyel,0,0.3047,Düşük
+16128,Sampiyon,0,0.2309,Düşük
+16414,Risk Altinda,0,0.5564,Orta
+12541,Potansiyel,0,0.4997,Orta
+18125,Sampiyon,0,0.4161,Orta
+12538,Kaybedilmis,0,0.7464,Yüksek
+13310,Sampiyon,0,0.3778,Orta
+17041,Sampiyon,0,0.2742,Düşük
+15449,Potansiyel,0,0.4482,Orta
+17720,Sampiyon,0,0.1981,Düşük
+14862,Potansiyel,0,0.517,Orta
+15572,Sampiyon,0,0.2069,Düşük
+13277,Sampiyon,0,0.3885,Orta
+12374,Kaybedilmis,0,0.5887,Orta
+15660,Sampiyon,0,0.2169,Düşük
+12877,Sampiyon,0,0.1432,Düşük
+16557,Potansiyel,0,0.6112,Orta
+14544,Kaybedilmis,0,0.5588,Orta
+17680,Kaybedilmis,0,0.7212,Yüksek
+12991,Potansiyel,0,0.3806,Orta
+17147,Sampiyon,0,0.2975,Düşük
+12578,Kaybedilmis,0,0.5266,Orta
+14903,Sampiyon,0,0.269,Düşük
+16255,Sampiyon,0,0.1388,Düşük
+15901,Sampiyon,0,0.4266,Orta
+14987,Risk Altinda,0,0.5076,Orta
+16596,Risk Altinda,0,0.659,Orta
+17458,Kaybedilmis,0,0.7668,Yüksek
+13207,Potansiyel,0,0.4306,Orta
+14756,Kaybedilmis,0,0.6056,Orta
+13579,Risk Altinda,0,0.5451,Orta
+14954,Kaybedilmis,0,0.9334,Yüksek
+15540,Kaybedilmis,0,0.7504,Yüksek
+14452,Sampiyon,0,0.3636,Orta
+18282,Potansiyel,0,0.6162,Orta
+12673,Kaybedilmis,0,0.6147,Orta
+14871,Sampiyon,0,0.3252,Düşük
+16442,Sampiyon,0,0.4547,Orta
+16745,Sampiyon,0,0.1193,Düşük
+16928,Sampiyon,0,0.11,Düşük
+15764,Sampiyon,0,0.1888,Düşük
+16229,Sampiyon,0,0.3362,Orta
+15205,Potansiyel,0,0.4535,Orta
+14934,Risk Altinda,0,0.4247,Orta
+12527,Risk Altinda,0,0.5745,Orta
+12854,Sampiyon,0,0.3412,Orta
+17027,Sampiyon,0,0.3394,Orta
+12739,Potansiyel,0,0.2952,Düşük
+14854,Sampiyon,0,0.19,Düşük
+12425,Kaybedilmis,0,0.763,Yüksek
+12348,Sampiyon,0,0.4108,Orta
+18155,Potansiyel,0,0.5326,Orta
+13639,Kaybedilmis,0,0.7785,Yüksek
+12987,Sampiyon,0,0.3901,Orta
+14723,Risk Altinda,0,0.4816,Orta
+16409,Sampiyon,0,0.1934,Düşük
+17221,Risk Altinda,0,0.8105,Yüksek
+17930,Sampiyon,0,0.2162,Düşük
+17109,Sampiyon,0,0.4411,Orta
+13089,Sampiyon,0,0.0005,Düşük
+12395,Sampiyon,0,0.1594,Düşük
+16205,Sampiyon,0,0.3641,Orta
+15027,Sampiyon,0,0.2251,Düşük
+14298,Sampiyon,0,0.0112,Düşük
+14921,Potansiyel,0,0.501,Orta
+14388,Sampiyon,0,0.1281,Düşük
+14056,Sampiyon,0,0.119,Düşük
+18077,Sampiyon,0,0.1502,Düşük
+12619,Sampiyon,0,0.2302,Düşük
+16466,Sampiyon,0,0.1645,Düşük
+14482,Sampiyon,0,0.1933,Düşük
+16168,Sampiyon,0,0.0398,Düşük
+14963,Sampiyon,0,0.2826,Düşük
+17164,Sampiyon,0,0.3411,Orta
+13078,Sampiyon,0,0.0373,Düşük
+14080,Risk Altinda,0,0.6128,Orta
+15114,Sampiyon,0,0.1922,Düşük
+16996,Sampiyon,0,0.2429,Düşük
+12957,Sampiyon,0,0.2185,Düşük
+14680,Sampiyon,0,0.0233,Düşük
+14239,Sampiyon,0,0.1293,Düşük
+12598,Sampiyon,0,0.2662,Düşük
+15036,Potansiyel,0,0.5365,Orta
+14947,Sampiyon,0,0.324,Düşük
+13575,Potansiyel,0,0.5176,Orta
+15611,Sampiyon,0,0.1537,Düşük
+14688,Sampiyon,0,0.0931,Düşük
+14226,Sampiyon,0,0.3528,Orta
+17376,Risk Altinda,0,0.6196,Orta
+15034,Sampiyon,0,0.2288,Düşük
+14092,Sampiyon,0,0.1006,Düşük
+14290,Risk Altinda,0,0.4993,Orta
+16912,Sampiyon,0,0.1913,Düşük
+15091,Kaybedilmis,0,0.8707,Yüksek
+13994,Potansiyel,0,0.4078,Orta
+14110,Sampiyon,0,0.0598,Düşük
+13895,Sampiyon,0,0.2923,Düşük
+14332,Sampiyon,0,0.3479,Orta
+14462,Sampiyon,0,0.2265,Düşük
+12415,Sampiyon,0,0.1781,Düşük
+14534,Sampiyon,0,0.1102,Düşük
+17419,Sampiyon,0,0.1559,Düşük
+15416,Sampiyon,0,0.23,Düşük
+15518,Sampiyon,0,0.1577,Düşük
+12626,Sampiyon,0,0.205,Düşük
+12523,Sampiyon,0,0.1207,Düşük
+14959,Sampiyon,0,0.3677,Orta
+15632,Sampiyon,0,0.2418,Düşük
+16558,Sampiyon,0,0.0534,Düşük
+14825,Sampiyon,0,0.1375,Düşük
+16918,Sampiyon,0,0.1617,Düşük
+13113,Sampiyon,0,0.058,Düşük
+13767,Sampiyon,0,0.0066,Düşük
+15125,Sampiyon,0,0.0707,Düşük
+13473,Risk Altinda,0,0.4134,Orta
+14419,Sampiyon,0,0.5296,Orta
+16954,Sampiyon,0,0.146,Düşük
+15858,Risk Altinda,0,0.3192,Düşük
+17554,Potansiyel,0,0.3366,Orta
+12836,Sampiyon,0,0.1446,Düşük
+12948,Sampiyon,0,0.2491,Düşük
+15831,Potansiyel,0,0.4233,Orta
+14537,Kaybedilmis,0,0.8949,Yüksek
+12584,Sampiyon,0,0.3475,Orta
+13784,Sampiyon,0,0.1737,Düşük
+13911,Sampiyon,0,0.1206,Düşük
+12901,Sampiyon,0,0.098,Düşük
+13956,Potansiyel,0,0.3837,Orta
+13394,Sampiyon,0,0.1308,Düşük
+16412,Risk Altinda,0,0.6728,Yüksek
+13015,Sampiyon,0,0.2136,Düşük
+17049,Sampiyon,0,0.1246,Düşük
+15505,Sampiyon,0,0.2953,Düşük
+17262,Sampiyon,0,0.2827,Düşük
+13991,Potansiyel,0,0.5798,Orta
+14159,Sampiyon,0,0.1166,Düşük
+14639,Sampiyon,0,0.2079,Düşük
+13491,Sampiyon,0,0.1261,Düşük
+17562,Sampiyon,0,0.3415,Orta
+12556,Potansiyel,0,0.5585,Orta
+15129,Sampiyon,0,0.1063,Düşük
+13917,Potansiyel,0,0.7225,Yüksek
+16153,Sampiyon,0,0.1707,Düşük
+14329,Sampiyon,0,0.1362,Düşük
+17211,Sampiyon,0,0.2114,Düşük
+13104,Sampiyon,0,0.3051,Düşük
+15068,Risk Altinda,0,0.4847,Orta
+12476,Sampiyon,0,0.1218,Düşük
+13601,Potansiyel,0,0.4346,Orta
+16173,Potansiyel,0,0.3592,Orta
+14550,Kaybedilmis,0,0.6666,Yüksek
+15791,Sampiyon,0,0.3249,Düşük
+18276,Risk Altinda,0,0.5566,Orta
+15145,Potansiyel,0,0.4913,Orta
+15298,Sampiyon,0,0.097,Düşük
+14810,Sampiyon,0,0.185,Düşük
+17609,Risk Altinda,0,0.4327,Orta
+17255,Risk Altinda,0,0.5596,Orta
+14684,Sampiyon,0,0.4545,Orta
+17655,Sampiyon,0,0.2137,Düşük
+12571,Potansiyel,0,0.4843,Orta
+16308,Sampiyon,0,0.2051,Düşük
+13316,Sampiyon,0,0.2009,Düşük
+16678,Sampiyon,0,0.2063,Düşük
+12464,Sampiyon,0,0.3486,Orta
+15136,Potansiyel,0,0.4214,Orta
+17760,Risk Altinda,0,0.598,Orta
+17573,Potansiyel,0,0.4878,Orta
+13606,Potansiyel,0,0.6145,Orta
+16386,Potansiyel,0,0.4973,Orta
+12480,Sampiyon,0,0.2497,Düşük
+14044,Sampiyon,0,0.1822,Düşük
+17658,Potansiyel,0,0.5728,Orta
+15863,Sampiyon,0,0.5083,Orta
+18181,Risk Altinda,0,0.634,Orta
+15269,Kaybedilmis,0,0.6305,Orta
+16657,Potansiyel,0,0.4476,Orta
+16638,Sampiyon,0,0.1761,Düşük
+17779,Potansiyel,0,0.5004,Orta
+15368,Kaybedilmis,0,0.7555,Yüksek
+17621,Risk Altinda,0,0.4277,Orta
+18080,Potansiyel,0,0.5469,Orta
+12586,Kaybedilmis,0,0.5771,Orta
+12775,Sampiyon,0,0.3393,Orta
+13831,Sampiyon,0,0.1423,Düşük
+17254,Kaybedilmis,0,0.7766,Yüksek
+18156,Kaybedilmis,0,0.7074,Yüksek
+13255,Kaybedilmis,0,0.6444,Orta
+15467,Potansiyel,0,0.459,Orta
+17426,Sampiyon,0,0.1341,Düşük
+17686,Sampiyon,0,0.1902,Düşük
+17526,Risk Altinda,0,0.2874,Düşük
+12994,Potansiyel,0,0.3781,Orta
+14708,Sampiyon,0,0.306,Düşük
+17856,Sampiyon,0,0.4421,Orta
+13877,Kaybedilmis,0,0.7886,Yüksek
+15675,Sampiyon,0,0.4375,Orta
+17873,Sampiyon,0,0.1549,Düşük
+13611,Sampiyon,0,0.2336,Düşük
+16984,Sampiyon,0,0.1795,Düşük
+15201,Sampiyon,0,0.2701,Düşük
+16573,Kaybedilmis,0,0.6584,Orta
+12434,Kaybedilmis,0,0.5593,Orta
+16370,Sampiyon,0,0.3386,Orta
+15799,Sampiyon,0,0.3925,Orta
+17674,Kaybedilmis,0,0.6895,Yüksek
+16468,Kaybedilmis,0,0.7288,Yüksek
+14978,Sampiyon,0,0.2853,Düşük
+17389,Sampiyon,0,0.0278,Düşük
+16602,Kaybedilmis,0,0.7604,Yüksek
+15482,Sampiyon,0,0.1777,Düşük
+14150,Kaybedilmis,0,0.7181,Yüksek
+14659,Sampiyon,0,0.282,Düşük
+16187,Sampiyon,0,0.1341,Düşük
+14901,Sampiyon,0,0.2277,Düşük
+15039,Sampiyon,0,0.0054,Düşük
+14524,Sampiyon,0,0.2636,Düşük
+15356,Sampiyon,0,0.1666,Düşük
+17515,Sampiyon,0,0.3279,Düşük
+18177,Sampiyon,0,0.2633,Düşük
+13029,Sampiyon,0,0.312,Düşük
+16767,Sampiyon,0,0.1373,Düşük
+13018,Sampiyon,0,0.0618,Düşük
+17293,Sampiyon,0,0.175,Düşük
+13209,Sampiyon,0,0.1695,Düşük
+15597,Kaybedilmis,0,0.8759,Yüksek
+17581,Sampiyon,0,0.0465,Düşük
+15618,Sampiyon,0,0.3786,Orta
+15493,Sampiyon,0,0.2287,Düşük
+14156,Sampiyon,0,0.0005,Düşük
+17705,Sampiyon,0,0.2547,Düşük
+18210,Kaybedilmis,0,0.6105,Orta
+14681,Sampiyon,0,0.4306,Orta
+14948,Sampiyon,0,0.3354,Orta
+17218,Sampiyon,0,0.2457,Düşük
+17894,Sampiyon,0,0.1626,Düşük
+16133,Sampiyon,0,0.0174,Düşük
+17227,Sampiyon,0,0.2832,Düşük
+15579,Risk Altinda,0,0.5089,Orta
+16007,Sampiyon,0,0.3106,Düşük
+15701,Potansiyel,0,0.4008,Orta
+17396,Sampiyon,0,0.1554,Düşük
+15339,Risk Altinda,0,0.4601,Orta
+13808,Potansiyel,0,0.3579,Orta
+12843,Sampiyon,0,0.1073,Düşük
+12471,Sampiyon,0,0.0105,Düşük
+15048,Sampiyon,0,0.4081,Orta
+15910,Sampiyon,0,0.1833,Düşük
+13426,Sampiyon,0,0.1551,Düşük
+17921,Sampiyon,0,0.2414,Düşük
+12528,Sampiyon,0,0.2953,Düşük
+15465,Sampiyon,0,0.0777,Düşük
+14665,Risk Altinda,0,0.4466,Orta
+13373,Sampiyon,0,0.2661,Düşük
+15211,Kaybedilmis,0,0.679,Yüksek
+14194,Sampiyon,0,0.0638,Düşük
+14744,Risk Altinda,0,0.3162,Düşük
+13517,Potansiyel,0,0.3356,Orta
+13969,Sampiyon,0,0.0702,Düşük
+18171,Sampiyon,0,0.2083,Düşük
+17913,Risk Altinda,0,0.3554,Orta
+16566,Sampiyon,0,0.456,Orta
+14796,Sampiyon,0,0.0617,Düşük
+13760,Risk Altinda,0,0.4293,Orta
+17612,Sampiyon,0,0.1207,Düşük
+13308,Potansiyel,0,0.4246,Orta
+12759,Sampiyon,0,0.228,Düşük
+14381,Kaybedilmis,0,0.7697,Yüksek
+16593,Sampiyon,0,0.358,Orta
+12683,Sampiyon,0,0.0863,Düşük
+14585,Risk Altinda,0,0.5933,Orta
+13573,Sampiyon,0,0.4809,Orta
+17092,Sampiyon,0,0.188,Düşük
+12403,Kaybedilmis,0,0.8028,Yüksek
+17463,Sampiyon,0,0.3124,Düşük
+13974,Kaybedilmis,0,0.8745,Yüksek
+16686,Sampiyon,0,0.1306,Düşük
+13138,Sampiyon,0,0.3326,Orta
+16742,Risk Altinda,0,0.558,Orta
+17272,Potansiyel,0,0.4292,Orta
+13340,Sampiyon,0,0.1529,Düşük
+15630,Potansiyel,0,0.4639,Orta
+16966,Sampiyon,0,0.3265,Düşük
+18226,Sampiyon,0,0.066,Düşük
+13363,Kaybedilmis,0,0.7191,Yüksek
+14412,Kaybedilmis,0,0.7325,Yüksek
+16150,Sampiyon,0,0.1998,Düşük
+14546,Sampiyon,0,0.2644,Düşük
+13617,Sampiyon,0,0.268,Düşük
+15669,Sampiyon,0,0.3634,Orta
+13544,Sampiyon,0,0.4586,Orta
+13203,Sampiyon,0,0.2289,Düşük
+14401,Sampiyon,0,0.1092,Düşük
+17491,Sampiyon,0,0.1305,Düşük
+17286,Kaybedilmis,0,0.7507,Yüksek
+17188,Sampiyon,0,0.2059,Düşük
+16904,Sampiyon,0,0.1225,Düşük
+14466,Sampiyon,0,0.1646,Düşük
+13499,Potansiyel,0,0.5226,Orta
+16907,Sampiyon,0,0.2793,Düşük
+12865,Potansiyel,0,0.3163,Düşük
+16726,Sampiyon,0,0.3373,Orta
+14902,Kaybedilmis,0,0.6694,Yüksek
+14953,Risk Altinda,0,0.6625,Yüksek
+13410,Sampiyon,0,0.3046,Düşük
+13894,Kaybedilmis,0,0.7234,Yüksek
+16204,Kaybedilmis,0,0.6706,Yüksek
+15124,Sampiyon,0,0.5029,Orta
+14113,Risk Altinda,0,0.3152,Düşük
+12567,Sampiyon,0,0.1225,Düşük
+12749,Sampiyon,0,0.187,Düşük
+15563,Sampiyon,0,0.3237,Düşük
+13094,Sampiyon,0,0.2004,Düşük
+15494,Sampiyon,0,0.2462,Düşük
+13118,Sampiyon,0,0.3077,Düşük
+13427,Sampiyon,0,0.3177,Düşük
+14336,Sampiyon,0,0.4078,Orta
+14049,Sampiyon,0,0.1466,Düşük
+17469,Sampiyon,0,0.1262,Düşük
+16057,Sampiyon,0,0.1803,Düşük
+15253,Sampiyon,0,0.3464,Orta
+12557,Sampiyon,0,0.2314,Düşük
+17671,Sampiyon,0,0.3043,Düşük
+15747,Sampiyon,0,0.2254,Düşük
+17852,Risk Altinda,0,0.668,Yüksek
+14597,Sampiyon,0,0.3426,Orta
+14321,Sampiyon,0,0.2704,Düşük
+14209,Sampiyon,0,0.1455,Düşük
+12727,Sampiyon,0,0.165,Düşük
+13211,Sampiyon,0,0.1927,Düşük
+17682,Sampiyon,0,0.1786,Düşük
+16938,Sampiyon,0,0.2187,Düşük
+17157,Sampiyon,0,0.1518,Düşük
+15123,Sampiyon,0,0.3084,Düşük
+16988,Kaybedilmis,0,0.744,Yüksek
+14759,Potansiyel,0,0.3643,Orta
+16143,Sampiyon,0,0.1587,Düşük
+16569,Risk Altinda,0,0.8039,Yüksek
+14204,Risk Altinda,0,0.6609,Yüksek
+14569,Risk Altinda,0,0.7582,Yüksek
+13134,Sampiyon,0,0.3309,Orta
+16141,Kaybedilmis,0,0.762,Yüksek
+15673,Sampiyon,0,0.2063,Düşük
+16036,Risk Altinda,0,0.4322,Orta
+17370,Potansiyel,0,0.4526,Orta
+13334,Sampiyon,0,0.2906,Düşük
+16735,Sampiyon,0,0.1288,Düşük
+14038,Sampiyon,0,0.2832,Düşük
+13320,Sampiyon,0,0.2557,Düşük
+16978,Kaybedilmis,0,0.8908,Yüksek
+14908,Kaybedilmis,0,0.8511,Yüksek
+13016,Potansiyel,0,0.4605,Orta
+13267,Sampiyon,0,0.0696,Düşük
+13500,Potansiyel,0,0.3826,Orta
+18122,Potansiyel,0,0.6202,Orta
+16009,Potansiyel,0,0.4893,Orta
+16945,Sampiyon,0,0.0582,Düşük
+14709,Sampiyon,0,0.0927,Düşük
+13629,Sampiyon,0,0.1012,Düşük
+13527,Sampiyon,0,0.1811,Düşük
+16445,Risk Altinda,0,0.6999,Yüksek
+16637,Potansiyel,0,0.3975,Orta
+16655,Sampiyon,0,0.1816,Düşük
+14522,Sampiyon,0,0.2402,Düşük
+16650,Risk Altinda,0,0.5764,Orta
+14834,Sampiyon,0,0.3442,Orta
+18204,Potansiyel,0,0.3416,Orta
+14952,Sampiyon,0,0.0913,Düşük
+16101,Risk Altinda,0,0.6221,Orta
+13092,Sampiyon,0,0.2752,Düşük
+13021,Sampiyon,0,0.1892,Düşük
+15105,Sampiyon,0,0.3343,Orta
+15502,Sampiyon,0,0.1931,Düşük
+13319,Sampiyon,0,0.0221,Düşük
+17629,Sampiyon,0,0.2614,Düşük
+15864,Sampiyon,0,0.2805,Düşük
+13949,Potansiyel,0,0.3956,Orta
+15628,Sampiyon,0,0.1329,Düşük
+18223,Sampiyon,0,0.0791,Düşük
+13602,Kaybedilmis,0,0.6497,Orta
+14819,Sampiyon,0,0.5294,Orta
+17231,Sampiyon,0,0.1108,Düşük
+13259,Risk Altinda,0,0.543,Orta
+16332,Sampiyon,0,0.294,Düşük
+14535,Sampiyon,0,0.1807,Düşük
+14841,Sampiyon,0,0.1752,Düşük
+13109,Potansiyel,0,0.422,Orta
+16607,Sampiyon,0,0.1246,Düşük
+17314,Sampiyon,0,0.1791,Düşük
+12685,Potansiyel,0,0.3018,Düşük
+15272,Risk Altinda,0,0.6183,Orta
+14975,Kaybedilmis,0,0.7995,Yüksek
+16224,Sampiyon,0,0.3275,Düşük
+17451,Potansiyel,0,0.4511,Orta
+13610,Sampiyon,0,0.2076,Düşük
+12963,Risk Altinda,0,0.5038,Orta
+12794,Potansiyel,0,0.4689,Orta
+16019,Sampiyon,0,0.0846,Düşük
+17576,Sampiyon,0,0.0682,Düşük
+14229,Risk Altinda,0,0.4029,Orta
+15664,Risk Altinda,0,0.6903,Yüksek
+15469,Potansiyel,0,0.3878,Orta
+13918,Potansiyel,0,0.65,Orta
+13171,Kaybedilmis,0,0.7383,Yüksek
+17111,Kaybedilmis,0,0.7934,Yüksek
+12594,Sampiyon,0,0.1653,Düşük
+14139,Risk Altinda,0,0.7396,Yüksek
+13481,Sampiyon,0,0.1712,Düşük
+16201,Potansiyel,0,0.3883,Orta
+14598,Kaybedilmis,0,0.8911,Yüksek
+15622,Sampiyon,0,0.1914,Düşük
+18219,Sampiyon,0,0.1804,Düşük
+15014,Potansiyel,0,0.634,Orta
+17669,Sampiyon,0,0.191,Düşük
+15748,Kaybedilmis,0,0.745,Yüksek
+15752,Sampiyon,0,0.1792,Düşük
+16748,Sampiyon,0,0.2462,Düşük
+16365,Sampiyon,0,0.1851,Düşük
+12808,Sampiyon,0,0.4242,Orta
+16992,Sampiyon,0,0.1458,Düşük
+12391,Risk Altinda,0,0.6061,Orta
+16892,Sampiyon,0,0.4966,Orta
+14829,Sampiyon,0,0.3189,Düşük
+13817,Kaybedilmis,0,0.7648,Yüksek
+12697,Potansiyel,0,0.4252,Orta
+17364,Sampiyon,0,0.096,Düşük
+17088,Potansiyel,0,0.3884,Orta
+16711,Sampiyon,0,0.2512,Düşük
+18263,Potansiyel,0,0.3977,Orta
+15671,Sampiyon,0,0.2308,Düşük
+12890,Kaybedilmis,0,0.7366,Yüksek
+16008,Sampiyon,0,0.21,Düşük
+15373,Sampiyon,0,0.1747,Düşük
+16804,Kaybedilmis,0,0.7073,Yüksek
+17095,Risk Altinda,0,0.4254,Orta
+14052,Kaybedilmis,0,0.753,Yüksek
+16406,Kaybedilmis,0,0.7531,Yüksek
+14334,Sampiyon,0,0.157,Düşük
+17034,Risk Altinda,0,0.538,Orta
+17624,Sampiyon,0,0.4276,Orta
+13184,Sampiyon,0,0.2487,Düşük
+17883,Sampiyon,0,0.5256,Orta
+15186,Sampiyon,0,0.3467,Orta
+17988,Sampiyon,0,0.3335,Orta
+18145,Sampiyon,0,0.2501,Düşük
+17236,Sampiyon,0,0.2739,Düşük
+12668,Risk Altinda,0,0.253,Düşük
+18101,Sampiyon,0,0.4035,Orta
+13196,Risk Altinda,0,0.4007,Orta
+15197,Sampiyon,0,0.388,Orta
+14701,Sampiyon,0,0.1936,Düşük
+13068,Kaybedilmis,0,0.7319,Yüksek
+14005,Potansiyel,0,0.3741,Orta
+12714,Sampiyon,0,0.1465,Düşük
+16038,Potansiyel,0,0.4845,Orta
+12782,Sampiyon,0,0.2001,Düşük
+15097,Kaybedilmis,0,0.8181,Yüksek
+14737,Sampiyon,0,0.2792,Düşük
+17405,Potansiyel,0,0.494,Orta
+13662,Sampiyon,0,0.3028,Düşük
+13124,Potansiyel,0,0.4116,Orta
+14753,Kaybedilmis,0,0.7946,Yüksek
+13563,Potansiyel,0,0.5069,Orta
+12379,Potansiyel,0,0.3871,Orta
+17731,Sampiyon,0,0.2813,Düşük
+12520,Sampiyon,0,0.3096,Düşük
+15626,Kaybedilmis,0,0.6054,Orta
+14101,Sampiyon,0,0.1564,Düşük
+16690,Sampiyon,0,0.5696,Orta
+12576,Sampiyon,0,0.2423,Düşük
+13495,Sampiyon,0,0.2719,Düşük
+17348,Risk Altinda,0,0.4492,Orta
+12748,Sampiyon,0,0.0001,Düşük
+14700,Sampiyon,0,0.3325,Orta
+16717,Sampiyon,0,0.1364,Düşük
+15950,Sampiyon,0,0.1715,Düşük
+14071,Kaybedilmis,0,0.5888,Orta
+16764,Sampiyon,0,0.3222,Düşük
+14282,Sampiyon,0,0.0923,Düşük
+16284,Kaybedilmis,0,0.7784,Yüksek
+14214,Sampiyon,0,0.3778,Orta
+16041,Potansiyel,0,0.3796,Orta
+18035,Kaybedilmis,0,0.6728,Yüksek
+15676,Kaybedilmis,0,0.6035,Orta
+15407,Sampiyon,0,0.4175,Orta
+12645,Sampiyon,0,0.216,Düşük
+16372,Risk Altinda,0,0.6387,Orta
+17920,Sampiyon,0,0.0376,Düşük
+14824,Sampiyon,0,0.1894,Düşük
+16523,Sampiyon,0,0.0977,Düşük
+14702,Sampiyon,0,0.0922,Düşük
+12832,Potansiyel,0,0.4675,Orta
+17702,Sampiyon,0,0.2398,Düşük
+15287,Risk Altinda,0,0.6856,Yüksek
+16713,Sampiyon,0,0.073,Düşük
+15255,Risk Altinda,0,0.4474,Orta
+18061,Sampiyon,0,0.0954,Düşük
+16140,Kaybedilmis,0,0.609,Orta
+15730,Sampiyon,0,0.2643,Düşük
+16029,Sampiyon,0,0.0079,Düşük
+13854,Sampiyon,0,0.0491,Düşük
+15687,Sampiyon,0,0.3298,Düşük
+14646,Sampiyon,0,0.0082,Düşük
+14626,Sampiyon,0,0.1842,Düşük
+17068,Sampiyon,0,0.0495,Düşük
+13549,Sampiyon,0,0.3318,Orta
+14257,Sampiyon,0,0.173,Düşük
+12477,Sampiyon,0,0.2211,Düşük
+17228,Sampiyon,0,0.2945,Düşük
+15815,Sampiyon,0,0.2953,Düşük
+14029,Potansiyel,0,0.5685,Orta
+14514,Sampiyon,0,0.2564,Düşük
+17025,Risk Altinda,0,0.5434,Orta
+13418,Sampiyon,0,0.0715,Düşük
+14719,Potansiyel,0,0.4758,Orta
+16395,Sampiyon,0,0.1968,Düşük
+13225,Sampiyon,0,0.1342,Düşük
+17284,Sampiyon,0,0.2246,Düşük
+14624,Risk Altinda,0,0.6626,Yüksek
+14299,Sampiyon,0,0.08,Düşük
+14976,Sampiyon,0,0.3476,Orta
+15478,Kaybedilmis,0,0.8362,Yüksek
+14390,Sampiyon,0,0.2185,Düşük
+13878,Kaybedilmis,0,0.7568,Yüksek
+12526,Potansiyel,0,0.4034,Orta
+13069,Sampiyon,0,0.0611,Düşük
+16463,Potansiyel,0,0.5708,Orta
+14897,Risk Altinda,0,0.4266,Orta
+16734,Potansiyel,0,0.4464,Orta
+13849,Sampiyon,0,0.3077,Düşük
+14273,Sampiyon,0,0.4183,Orta
+15803,Risk Altinda,0,0.6437,Orta
+13669,Potansiyel,0,0.5138,Orta
+16705,Sampiyon,0,0.0337,Düşük
+12407,Sampiyon,0,0.3352,Orta
+15819,Sampiyon,0,0.1993,Düşük
+16491,Kaybedilmis,0,0.7151,Yüksek
+15861,Sampiyon,0,0.2408,Düşük
+13309,Potansiyel,0,0.4399,Orta
+17917,Kaybedilmis,0,0.6198,Orta
+14085,Sampiyon,0,0.0649,Düşük
+15089,Sampiyon,0,0.2585,Düşük
+17414,Sampiyon,0,0.3152,Düşük
+16265,Sampiyon,0,0.1519,Düşük
+13488,Sampiyon,0,0.0945,Düşük
+15288,Sampiyon,0,0.214,Düşük
+14221,Sampiyon,0,0.1191,Düşük
+14440,Risk Altinda,0,0.3265,Düşük
+15059,Sampiyon,0,0.14,Düşük
+13524,Potansiyel,0,0.3965,Orta
+13421,Risk Altinda,0,0.3684,Orta
+13607,Kaybedilmis,0,0.7388,Yüksek
+12909,Sampiyon,0,0.3042,Düşük
+14167,Sampiyon,0,0.323,Düşük
+18270,Kaybedilmis,0,0.618,Orta
+17719,Sampiyon,0,0.1549,Düşük
+14285,Sampiyon,0,0.3335,Orta
+13183,Sampiyon,0,0.141,Düşük
+13636,Sampiyon,0,0.3606,Orta
+15998,Sampiyon,0,0.1535,Düşük
+13962,Potansiyel,0,0.5871,Orta
+14944,Sampiyon,0,0.1241,Düşük
+13396,Kaybedilmis,0,0.6694,Yüksek
+13232,Sampiyon,0,0.2842,Düşük
+12428,Sampiyon,0,0.1973,Düşük
+16303,Sampiyon,0,0.2092,Düşük
+14735,Sampiyon,0,0.0201,Düşük
+13455,Risk Altinda,0,0.4868,Orta
+13614,Sampiyon,0,0.3294,Düşük
+16245,Potansiyel,0,0.3751,Orta
+13939,Sampiyon,0,0.2613,Düşük
+13815,Sampiyon,0,0.2577,Düşük
+12449,Sampiyon,0,0.2322,Düşük
+15163,Potansiyel,0,0.6088,Orta
+15115,Kaybedilmis,0,0.9378,Yüksek
+14020,Kaybedilmis,0,0.7435,Yüksek
+13502,Risk Altinda,0,0.5107,Orta
+14733,Sampiyon,0,0.1095,Düşük
+16024,Kaybedilmis,0,0.762,Yüksek
+18112,Sampiyon,0,0.4193,Orta
+13389,Potansiyel,0,0.6051,Orta
+13883,Sampiyon,0,0.1942,Düşük
+18058,Kaybedilmis,0,0.7986,Yüksek
+12787,Potansiyel,0,0.3491,Orta
+15862,Sampiyon,0,0.1769,Düşük
+14023,Potansiyel,0,0.6291,Orta
+16535,Kaybedilmis,0,0.6994,Yüksek
+14219,Kaybedilmis,0,0.6963,Yüksek
+17250,Kaybedilmis,0,0.674,Yüksek
+15322,Kaybedilmis,0,0.7749,Yüksek
+14212,Kaybedilmis,0,0.7515,Yüksek
+17433,Kaybedilmis,0,0.7499,Yüksek
+16108,Risk Altinda,0,0.6372,Orta
+16906,Sampiyon,0,0.3346,Orta
+12497,Kaybedilmis,0,0.6986,Yüksek
+13220,Sampiyon,0,0.3627,Orta
+16872,Sampiyon,0,0.2924,Düşük
+13787,Risk Altinda,0,0.5489,Orta
+16383,Risk Altinda,0,0.3636,Orta
+13434,Sampiyon,0,0.2867,Düşük
+13035,Kaybedilmis,0,0.5124,Orta
+16462,Potansiyel,0,0.6741,Yüksek
+17634,Sampiyon,0,0.2101,Düşük
+16891,Sampiyon,0,0.213,Düşük
+16500,Risk Altinda,0,0.5789,Orta
+14607,Risk Altinda,0,0.2738,Düşük
+16333,Sampiyon,0,0.0938,Düşük
+13324,Sampiyon,0,0.1676,Düşük
+18081,Potansiyel,0,0.4804,Orta
+12362,Sampiyon,0,0.2799,Düşük
+15845,Sampiyon,0,0.2222,Düşük
+14929,Kaybedilmis,0,0.7336,Yüksek
+17870,Sampiyon,0,0.2093,Düşük
+18135,Sampiyon,0,0.401,Orta
+15005,Sampiyon,0,0.0174,Düşük
+16837,Sampiyon,0,0.2554,Düşük
+13928,Potansiyel,0,0.4772,Orta
+14691,Potansiyel,0,0.3215,Düşük
+15453,Sampiyon,0,0.3204,Düşük
+16326,Sampiyon,0,0.1396,Düşük
+14039,Kaybedilmis,0,0.8981,Yüksek
+16033,Sampiyon,0,0.0967,Düşük
+17107,Sampiyon,0,0.2022,Düşük
+14511,Potansiyel,0,0.4265,Orta
+15870,Risk Altinda,0,0.6713,Yüksek
+15046,Sampiyon,0,0.0928,Düşük
+18236,Sampiyon,0,0.238,Düşük
+16011,Sampiyon,0,0.0715,Düşük
+17373,Sampiyon,0,0.3348,Orta
+17724,Potansiyel,0,0.4699,Orta
+17905,Sampiyon,0,0.2298,Düşük
+16929,Potansiyel,0,0.4209,Orta
+13764,Sampiyon,0,0.273,Düşük
+15903,Sampiyon,0,0.2854,Düşük
+15834,Sampiyon,0,0.2561,Düşük
+17321,Risk Altinda,0,0.5882,Orta
+13431,Risk Altinda,0,0.5391,Orta
+18257,Sampiyon,0,0.1861,Düşük
+13167,Potansiyel,0,0.3636,Orta
+13468,Sampiyon,0,0.0161,Düşük
+15757,Sampiyon,0,0.3172,Düşük
+17483,Sampiyon,0,0.4157,Orta
+15106,Sampiyon,0,0.3562,Orta
+17735,Sampiyon,0,0.077,Düşük
+16184,Sampiyon,0,0.2976,Düşük
+14427,Kaybedilmis,0,0.7398,Yüksek
+13359,Kaybedilmis,0,0.711,Yüksek
+13456,Potansiyel,0,0.3752,Orta
+18136,Sampiyon,0,0.3779,Orta
+15606,Sampiyon,0,0.1339,Düşük
+14297,Kaybedilmis,0,0.661,Yüksek
+14451,Sampiyon,0,0.2365,Düşük
+17589,Sampiyon,0,0.1229,Düşük
+14800,Sampiyon,0,0.1229,Düşük
+15840,Potansiyel,0,0.5534,Orta
+18287,Sampiyon,0,0.3077,Düşük
+12518,Potansiyel,0,0.5122,Orta
+14852,Sampiyon,0,0.1174,Düşük
+12553,Sampiyon,0,0.2007,Düşük
+17169,Potansiyel,0,0.4552,Orta
+16430,Risk Altinda,0,0.5833,Orta
+18160,Potansiyel,0,0.4667,Orta
+14088,Sampiyon,0,0.2548,Düşük
+17858,Sampiyon,0,0.0804,Düşük
+13546,Potansiyel,0,0.4514,Orta
+13265,Potansiyel,0,0.3644,Orta
+15598,Kaybedilmis,0,0.7739,Yüksek
+17679,Risk Altinda,0,0.6721,Yüksek
+16621,Sampiyon,0,0.4017,Orta
+16470,Sampiyon,0,0.2043,Düşük
+15006,Kaybedilmis,0,0.789,Yüksek
+15301,Sampiyon,0,0.1227,Düşük
+17354,Risk Altinda,0,0.595,Orta
+17243,Sampiyon,0,0.0173,Düşük
+16177,Risk Altinda,0,0.5673,Orta
+17800,Sampiyon,0,0.2745,Düşük
+16905,Sampiyon,0,0.2595,Düşük
+15022,Kaybedilmis,0,0.912,Yüksek
+15380,Sampiyon,0,0.2351,Düşük
+17001,Sampiyon,0,0.1054,Düşük
+17423,Potansiyel,0,0.4573,Orta
+14895,Sampiyon,0,0.0355,Düşük
+16225,Sampiyon,0,0.2001,Düşük
+14754,Risk Altinda,0,0.478,Orta
+14315,Sampiyon,0,0.2309,Düşük
+17017,Sampiyon,0,0.0972,Düşük
+17557,Kaybedilmis,0,0.9684,Yüksek
+14379,Risk Altinda,0,0.5142,Orta
+13654,Sampiyon,0,0.1803,Düşük
+14232,Sampiyon,0,0.2779,Düşük
+16107,Sampiyon,0,0.3,Düşük
+16949,Sampiyon,0,0.3883,Orta
+12597,Potansiyel,0,0.4293,Orta
+16145,Sampiyon,0,0.1078,Düşük
+15680,Risk Altinda,0,0.4064,Orta
+14112,Sampiyon,0,0.1795,Düşük
+16969,Potansiyel,0,0.4312,Orta
+18092,Sampiyon,0,0.1128,Düşük
+13268,Sampiyon,0,0.2848,Düşük
+14216,Kaybedilmis,0,0.7643,Yüksek
+14673,Risk Altinda,0,0.5466,Orta
+13769,Sampiyon,0,0.1153,Düşük
+16841,Sampiyon,0,0.1875,Düşük
+15811,Sampiyon,0,0.2144,Düşük
+16871,Sampiyon,0,0.3567,Orta
+17537,Kaybedilmis,0,0.622,Orta
+14712,Potansiyel,0,0.3967,Orta
+15238,Potansiyel,0,0.3451,Orta
+17932,Potansiyel,0,0.4154,Orta
+17069,Sampiyon,0,0.1885,Düşük
+12935,Sampiyon,0,0.1614,Düşük
+16983,Sampiyon,0,0.1829,Düşük
+14418,Potansiyel,0,0.5509,Orta
+17198,Kaybedilmis,0,0.5965,Orta
+15900,Risk Altinda,0,0.681,Yüksek
+13258,Potansiyel,0,0.4705,Orta
+12356,Sampiyon,0,0.3565,Orta
+17797,Sampiyon,0,0.3234,Düşük
+16899,Sampiyon,0,0.338,Orta
+13899,Kaybedilmis,0,0.6404,Orta
+14893,Kaybedilmis,0,0.8596,Yüksek
+17359,Kaybedilmis,0,0.9228,Yüksek
+17929,Sampiyon,0,0.1797,Düşük
+14618,Risk Altinda,0,0.5374,Orta
+12375,Potansiyel,0,0.535,Orta
+13496,Kaybedilmis,0,0.6915,Yüksek
+13657,Potansiyel,0,0.6218,Orta
+15206,Sampiyon,0,0.4526,Orta
+14287,Potansiyel,0,0.6774,Yüksek
+13417,Sampiyon,0,0.3676,Orta
+15053,Potansiyel,0,0.4516,Orta
+15157,Sampiyon,0,0.2935,Düşük
+14520,Kaybedilmis,0,0.7159,Yüksek
+14660,Potansiyel,0,0.5333,Orta
+16584,Sampiyon,0,0.3883,Orta
+18215,Risk Altinda,0,0.5918,Orta
+15980,Sampiyon,0,0.3186,Düşük
+16209,Sampiyon,0,0.1964,Düşük
+17898,Sampiyon,0,0.5554,Orta
+13141,Sampiyon,0,0.1576,Düşük
+13562,Sampiyon,0,0.2164,Düşük
+12604,Kaybedilmis,0,0.6725,Yüksek
+15810,Sampiyon,0,0.2562,Düşük
+15312,Sampiyon,0,0.177,Düşük
+12545,Kaybedilmis,0,0.6039,Orta
+17805,Kaybedilmis,0,0.8696,Yüksek
+13901,Sampiyon,0,0.1329,Düşük
+12352,Risk Altinda,0,0.3757,Orta
+15814,Kaybedilmis,0,0.6689,Yüksek
+17644,Sampiyon,0,0.1437,Düşük
+17750,Sampiyon,0,0.2708,Düşük
+16016,Sampiyon,0,0.3121,Düşük
+13013,Sampiyon,0,0.0554,Düşük
+13710,Kaybedilmis,0,0.7445,Yüksek
+15434,Sampiyon,0,0.2079,Düşük
+12919,Potansiyel,0,0.4038,Orta
+15573,Risk Altinda,0,0.8288,Yüksek
+16549,Sampiyon,0,0.0767,Düşük
+15208,Sampiyon,0,0.4488,Orta
+16626,Sampiyon,0,0.2301,Düşük
+15189,Sampiyon,0,0.0461,Düşük
+17652,Sampiyon,0,0.2526,Düşük
+13155,Risk Altinda,0,0.4918,Orta
+13824,Sampiyon,0,0.1961,Düşük
+14493,Sampiyon,0,0.2509,Düşük
+15030,Risk Altinda,0,0.3868,Orta
+15050,Kaybedilmis,0,0.6564,Orta
+12937,Sampiyon,0,0.3028,Düşük
+17552,Risk Altinda,0,0.4284,Orta
+18235,Potansiyel,0,0.3665,Orta
+13263,Sampiyon,0,0.0886,Düşük
+12731,Sampiyon,0,0.1442,Düşük
+15164,Sampiyon,0,0.3188,Düşük
+14533,Sampiyon,0,0.2352,Düşük
+15906,Sampiyon,0,0.2608,Düşük
+16283,Sampiyon,0,0.2212,Düşük
+15971,Sampiyon,0,0.1431,Düşük
+16441,Risk Altinda,0,0.5044,Orta
+12989,Sampiyon,0,0.0925,Düşük
+15228,Sampiyon,0,0.2424,Düşük
+12841,Sampiyon,0,0.0752,Düşük
+18161,Sampiyon,0,0.3421,Orta
+14449,Sampiyon,0,0.3632,Orta
+15264,Kaybedilmis,0,0.8234,Yüksek
+13049,Kaybedilmis,0,0.5451,Orta
+16454,Kaybedilmis,0,0.9599,Yüksek
+18221,Sampiyon,0,0.3103,Düşük
+17596,Sampiyon,0,0.1833,Düşük
+12427,Kaybedilmis,0,0.6796,Yüksek
+14395,Sampiyon,0,0.1313,Düşük
+14175,Sampiyon,0,0.2322,Düşük
+17863,Sampiyon,0,0.1828,Düşük
+14541,Sampiyon,0,0.2179,Düşük
+13058,Potansiyel,0,0.7005,Yüksek
+13983,Sampiyon,0,0.157,Düşük
+13464,Risk Altinda,0,0.514,Orta
+18277,Risk Altinda,0,0.5967,Orta
+12631,Risk Altinda,0,0.5902,Orta
+14567,Potansiyel,0,0.4141,Orta
+15498,Sampiyon,0,0.0422,Düşük
+12473,Potansiyel,0,0.3642,Orta
+13871,Sampiyon,0,0.1252,Düşük
+13750,Sampiyon,0,0.2024,Düşük
+16737,Kaybedilmis,0,0.8559,Yüksek
+17244,Risk Altinda,0,0.6051,Orta
+16458,Sampiyon,0,0.0849,Düşük
+17758,Sampiyon,0,0.2324,Düşük
+13880,Sampiyon,0,0.1847,Düşük
+13700,Sampiyon,0,0.1924,Düşük
+16730,Potansiyel,0,0.5327,Orta
+12863,Risk Altinda,0,0.4854,Orta
+16131,Sampiyon,0,0.15,Düşük
+17238,Sampiyon,0,0.109,Düşük
+17007,Sampiyon,0,0.3507,Orta
+18149,Sampiyon,0,0.3462,Orta
+17365,Sampiyon,0,0.1725,Düşük
+15782,Kaybedilmis,0,0.7478,Yüksek
+13725,Sampiyon,0,0.2787,Düşük
+16768,Sampiyon,0,0.2281,Düşük
+15806,Potansiyel,0,0.436,Orta
+16728,Sampiyon,0,0.4329,Orta
+17024,Potansiyel,0,0.5968,Orta
+16208,Risk Altinda,0,0.3309,Orta
+16418,Sampiyon,0,0.3114,Düşük
+13107,Sampiyon,0,0.2397,Düşük
+17613,Sampiyon,0,0.199,Düşük
+13988,Sampiyon,0,0.2851,Düşük
+14525,Sampiyon,0,0.1239,Düşük
+13538,Sampiyon,0,0.1711,Düşük
+17602,Sampiyon,0,0.1921,Düşük
+14498,Sampiyon,0,0.1918,Düşük
+15521,Sampiyon,0,0.1169,Düşük
+14572,Sampiyon,0,0.1722,Düşük
+15385,Kaybedilmis,0,0.6648,Yüksek
+12494,Sampiyon,0,0.2987,Düşük
+16633,Sampiyon,0,0.3104,Düşük
+13461,Sampiyon,0,0.2543,Düşük
+13327,Sampiyon,0,0.1042,Düşük
+14995,Kaybedilmis,0,0.7378,Yüksek
+16884,Kaybedilmis,0,0.8017,Yüksek
+13904,Kaybedilmis,0,0.6879,Yüksek
+18044,Sampiyon,0,0.199,Düşük
+12406,Sampiyon,0,0.3023,Düşük
+16743,Sampiyon,0,0.1589,Düşük
+15184,Sampiyon,0,0.464,Orta
+14713,Sampiyon,0,0.1218,Düşük
+12517,Potansiyel,0,0.3365,Orta
+17838,Risk Altinda,0,0.2823,Düşük
+17287,Sampiyon,0,0.1491,Düşük
+14784,Kaybedilmis,0,0.6693,Yüksek
+15365,Sampiyon,0,0.1871,Düşük
+14725,Risk Altinda,0,0.6622,Yüksek
+14714,Risk Altinda,0,0.661,Yüksek
+15720,Kaybedilmis,0,0.8889,Yüksek
+18246,Potansiyel,0,0.5485,Orta
+13285,Sampiyon,0,0.2799,Düşük
+12993,Sampiyon,0,0.2666,Düşük
+13238,Sampiyon,0,0.4026,Orta
+12847,Kaybedilmis,0,0.7025,Yüksek
+12539,Risk Altinda,0,0.3788,Orta
+17301,Kaybedilmis,0,0.9113,Yüksek
+14793,Kaybedilmis,0,0.83,Yüksek
+16139,Sampiyon,0,0.3342,Orta
+13189,Potansiyel,0,0.5504,Orta
+17075,Sampiyon,0,0.3411,Orta
+17422,Sampiyon,0,0.1633,Düşük
+18084,Kaybedilmis,0,0.6437,Orta
+17290,Risk Altinda,0,0.579,Orta
+16343,Kaybedilmis,0,0.7574,Yüksek
+12784,Kaybedilmis,0,0.8154,Yüksek
+15428,Risk Altinda,0,0.6499,Orta
+16856,Kaybedilmis,0,0.7457,Yüksek
+14111,Sampiyon,0,0.4133,Orta
+14408,Sampiyon,0,0.1595,Düşük
+14126,Kaybedilmis,0,0.7634,Yüksek
+14960,Potansiyel,0,0.6403,Orta
+17618,Sampiyon,0,0.2848,Düşük
+16642,Potansiyel,0,0.4753,Orta
+13311,Potansiyel,0,0.4752,Orta
+16968,Potansiyel,0,0.4919,Orta
+16620,Risk Altinda,0,0.4019,Orta
+14769,Sampiyon,0,0.1029,Düşük
+15237,Potansiyel,0,0.4373,Orta
+16833,Risk Altinda,0,0.3746,Orta
+13404,Potansiyel,0,0.611,Orta
+13539,Sampiyon,0,0.3925,Orta
+14236,Risk Altinda,0,0.5558,Orta
+12635,Potansiyel,0,0.35,Orta
+14500,Potansiyel,0,0.4358,Orta
+15603,Kaybedilmis,0,0.9577,Yüksek
+12930,Potansiyel,0,0.5682,Orta
+18189,Kaybedilmis,0,0.5193,Orta
+16485,Risk Altinda,0,0.5942,Orta
+14235,Sampiyon,0,0.2142,Düşük
+14473,Kaybedilmis,0,0.749,Yüksek
+14818,Sampiyon,0,0.3614,Orta
+13979,Risk Altinda,0,0.4918,Orta
+13014,Sampiyon,0,0.2111,Düşük
+17450,Sampiyon,0,0.1014,Düşük
+17403,Kaybedilmis,0,0.8518,Yüksek
+16671,Potansiyel,0,0.4943,Orta
+13756,Sampiyon,0,0.0949,Düşük
+16242,Sampiyon,0,0.1996,Düşük
+14360,Potansiyel,0,0.3992,Orta
+16066,Potansiyel,0,0.4871,Orta
+15957,Kaybedilmis,0,0.7095,Yüksek
+12849,Risk Altinda,0,0.3804,Orta
+18198,Sampiyon,0,0.1272,Düşük
+13643,Sampiyon,0,0.2089,Düşük
+16656,Sampiyon,0,0.0611,Düşük
+13804,Sampiyon,0,0.224,Düşük
+13588,Sampiyon,0,0.2702,Düşük
+15392,Risk Altinda,0,0.5205,Orta
+17193,Sampiyon,0,0.3694,Orta
+16782,Sampiyon,0,0.0755,Düşük
+16426,Sampiyon,0,0.3256,Düşük
+16434,Sampiyon,0,0.2037,Düşük
+14404,Sampiyon,0,0.1781,Düşük
+13634,Sampiyon,0,0.1487,Düşük
+17768,Sampiyon,0,0.3106,Düşük
+15513,Sampiyon,0,0.0495,Düşük
+13992,Kaybedilmis,0,0.7775,Yüksek
+15031,Sampiyon,0,0.1652,Düşük
+13694,Sampiyon,0,0.002,Düşük
+12615,Sampiyon,0,0.2867,Düşük
+17220,Sampiyon,0,0.1411,Düşük
+16589,Sampiyon,0,0.4007,Orta
+12728,Risk Altinda,0,0.4839,Orta
+13813,Sampiyon,0,0.2949,Düşük
+17725,Sampiyon,0,0.2028,Düşük
+15774,Risk Altinda,0,0.6025,Orta
+13782,Sampiyon,0,0.2502,Düşük
+13379,Potansiyel,0,0.5909,Orta
+17381,Sampiyon,0,0.0479,Düşük
+16556,Sampiyon,0,0.1038,Düşük
+14178,Sampiyon,0,0.3706,Orta
+14057,Sampiyon,0,0.1094,Düşük
+17382,Risk Altinda,0,0.6114,Orta
+15244,Potansiyel,0,0.5283,Orta
+18237,Sampiyon,0,0.3347,Orta
+17647,Kaybedilmis,0,0.9094,Yüksek
+13177,Kaybedilmis,0,0.7951,Yüksek
+14849,Sampiyon,0,0.0445,Düşük
+15706,Potansiyel,0,0.4554,Orta
+13940,Potansiyel,0,0.4322,Orta
+16873,Sampiyon,0,0.156,Düşük
+16809,Sampiyon,0,0.2826,Düşük
+16931,Sampiyon,0,0.1243,Düşük
+17648,Sampiyon,0,0.3449,Orta
+12682,Sampiyon,0,0.0508,Düşük
+16960,Sampiyon,0,0.3766,Orta
+16791,Sampiyon,0,0.1735,Düşük
+14397,Sampiyon,0,0.2396,Düşük
+14141,Potansiyel,0,0.4776,Orta
+16086,Sampiyon,0,0.1849,Düşük
+17659,Sampiyon,0,0.1862,Düşük
+16120,Kaybedilmis,0,0.6478,Orta
+12444,Potansiyel,0,0.3538,Orta
+13865,Potansiyel,0,0.434,Orta
+17410,Potansiyel,0,0.4047,Orta
+13477,Sampiyon,0,0.2196,Düşük
+13777,Sampiyon,0,0.0277,Düşük
+14421,Sampiyon,0,0.3235,Düşük
+16674,Potansiyel,0,0.5362,Orta
+16563,Risk Altinda,0,0.4796,Orta
+16389,Potansiyel,0,0.4762,Orta
+12662,Sampiyon,0,0.1345,Düşük
+12621,Sampiyon,0,0.0476,Düşük
+17090,Sampiyon,0,0.2038,Düşük
+15140,Sampiyon,0,0.2294,Düşük
+13805,Potansiyel,0,0.4517,Orta
+15220,Sampiyon,0,0.2859,Düşük
+14477,Sampiyon,0,0.3491,Orta
+15969,Sampiyon,0,0.4206,Orta
+15051,Sampiyon,0,0.2404,Düşük
+15277,Kaybedilmis,0,0.7922,Yüksek
+14997,Potansiyel,0,0.4969,Orta
+16444,Sampiyon,0,0.1405,Düşük
+14467,Risk Altinda,0,0.3901,Orta
+16188,Sampiyon,0,0.3492,Orta
+15990,Risk Altinda,0,0.4098,Orta
+16345,Kaybedilmis,0,0.7829,Yüksek
+17545,Risk Altinda,0,0.623,Orta
+14004,Sampiyon,0,0.1646,Düşük
+14487,Kaybedilmis,0,0.6909,Yüksek
+16190,Risk Altinda,0,0.4862,Orta
+15793,Risk Altinda,0,0.3954,Orta
+12347,Sampiyon,0,0.2133,Düşük
+13680,Risk Altinda,0,0.3089,Düşük
+17812,Risk Altinda,0,0.6082,Orta
+15423,Kaybedilmis,0,0.8729,Yüksek
+12490,Sampiyon,0,0.111,Düşük
+15414,Potansiyel,0,0.7947,Yüksek
+15651,Risk Altinda,0,0.4931,Orta
+14064,Sampiyon,0,0.1651,Düşük
+13230,Sampiyon,0,0.1053,Düşük
+12384,Potansiyel,0,0.4771,Orta
+12600,Sampiyon,0,0.1351,Düşük
+17054,Sampiyon,0,0.3139,Düşük
+13450,Sampiyon,0,0.1708,Düşük
+14494,Kaybedilmis,0,0.7516,Yüksek
+13577,Sampiyon,0,0.1669,Düşük
+13692,Sampiyon,0,0.349,Orta
+15524,Kaybedilmis,0,0.9094,Yüksek
+15919,Kaybedilmis,0,0.6926,Yüksek
+16666,Kaybedilmis,0,0.9217,Yüksek
+15850,Sampiyon,0,0.3571,Orta
+14587,Sampiyon,0,0.3053,Düşük
+16369,Sampiyon,0,0.3482,Orta
+15497,Risk Altinda,0,0.3092,Düşük
+14581,Kaybedilmis,0,0.8502,Yüksek
+15270,Sampiyon,0,0.0908,Düşük
+16271,Sampiyon,0,0.2052,Düşük
+16609,Sampiyon,0,0.2565,Düşük
+17345,Sampiyon,0,0.231,Düşük
+15382,Sampiyon,0,0.192,Düşük
+15872,Kaybedilmis,0,0.6853,Yüksek
+13149,Potansiyel,0,0.3164,Düşük
+12438,Potansiyel,0,0.472,Orta
+15987,Sampiyon,0,0.2553,Düşük
+17031,Sampiyon,0,0.274,Düşük
+14470,Kaybedilmis,0,0.5761,Orta
+17019,Risk Altinda,0,0.2875,Düşük
+13198,Sampiyon,0,0.2005,Düşük
+14289,Sampiyon,0,0.3372,Orta
+17115,Sampiyon,0,0.286,Düşük
+16119,Risk Altinda,0,0.5661,Orta
+18097,Sampiyon,0,0.1757,Düşük
+17386,Sampiyon,0,0.2352,Düşük
+16103,Sampiyon,0,0.1391,Düşük
+13884,Risk Altinda,0,0.4184,Orta
+13630,Sampiyon,0,0.2715,Düşük
+15854,Sampiyon,0,0.1328,Düşük
+15550,Sampiyon,0,0.1953,Düşük
+17593,Sampiyon,0,0.1412,Düşük
+14293,Sampiyon,0,0.227,Düşük
+17002,Sampiyon,0,0.3175,Düşük
+15888,Kaybedilmis,0,0.7446,Yüksek
+16777,Risk Altinda,0,0.439,Orta
+14307,Sampiyon,0,0.1995,Düşük
+12924,Sampiyon,0,0.2467,Düşük
+13067,Kaybedilmis,0,0.7235,Yüksek
+18232,Sampiyon,0,0.4288,Orta
+17172,Kaybedilmis,0,0.7098,Yüksek
+17603,Risk Altinda,0,0.7913,Yüksek
+12609,Sampiyon,0,0.2461,Düşük
+13519,Kaybedilmis,0,0.8028,Yüksek
+15549,Sampiyon,0,0.2518,Düşük
+12823,Sampiyon,0,0.1247,Düşük
+16122,Sampiyon,0,0.3129,Düşük
+16281,Kaybedilmis,0,0.6572,Orta
+15605,Sampiyon,0,0.379,Orta
+13313,Sampiyon,0,0.2089,Düşük
+13199,Sampiyon,0,0.0413,Düşük
+16618,Sampiyon,0,0.381,Orta
+17160,Sampiyon,0,0.0997,Düşük
+13046,Kaybedilmis,0,0.5608,Orta
+14108,Sampiyon,0,0.332,Orta
+12949,Sampiyon,0,0.0718,Düşük
+15291,Sampiyon,0,0.0418,Düşük
+15061,Sampiyon,0,0.0016,Düşük
+17841,Sampiyon,0,0.0,Düşük
+17703,Sampiyon,0,0.345,Orta
+12838,Risk Altinda,0,0.4213,Orta
+12381,Potansiyel,0,0.4607,Orta
+14868,Sampiyon,0,0.2178,Düşük
+13890,Sampiyon,0,0.254,Düşük
+17811,Sampiyon,0,0.0617,Düşük
+16362,Sampiyon,0,0.3354,Orta
+12472,Sampiyon,0,0.1225,Düşük
+13717,Sampiyon,0,0.2856,Düşük
+12931,Sampiyon,0,0.0177,Düşük
+14968,Kaybedilmis,0,0.7871,Yüksek
+15916,Sampiyon,0,0.2444,Düşük
+16818,Sampiyon,0,0.1866,Düşük
+15955,Sampiyon,0,0.116,Düşük
+17306,Sampiyon,0,0.11,Düşük
+14305,Potansiyel,0,0.3556,Orta
+17513,Kaybedilmis,0,0.6862,Yüksek
+15144,Sampiyon,0,0.0801,Düşük
+15984,Sampiyon,0,0.0721,Düşük
+15602,Sampiyon,0,0.249,Düşük
+14422,Sampiyon,0,0.1567,Düşük
+16013,Sampiyon,0,0.0038,Düşük
+15867,Sampiyon,0,0.072,Düşük
+18116,Sampiyon,0,0.2914,Düşük
+16875,Sampiyon,0,0.1984,Düşük
+14031,Sampiyon,0,0.0474,Düşük
+12457,Sampiyon,0,0.4082,Orta
+17667,Sampiyon,0,0.2241,Düşük
+13269,Sampiyon,0,0.0839,Düşük
+15081,Sampiyon,0,0.3061,Düşük
+13591,Sampiyon,0,0.3218,Düşük
+15766,Kaybedilmis,0,0.7381,Yüksek
+12885,Potansiyel,0,0.4164,Orta
+16595,Risk Altinda,0,0.5598,Orta
+16518,Risk Altinda,0,0.537,Orta
+13098,Sampiyon,0,0.0926,Düşük
+14128,Kaybedilmis,0,0.533,Orta
+17706,Sampiyon,0,0.0681,Düşük
+16385,Sampiyon,0,0.3807,Orta
+17372,Sampiyon,0,0.13,Düşük
+15801,Potansiyel,0,0.5393,Orta
+14710,Risk Altinda,0,0.5042,Orta
+17064,Potansiyel,0,0.4827,Orta
+12679,Potansiyel,0,0.4711,Orta
+13115,Sampiyon,0,0.2512,Düşük
+12766,Sampiyon,0,0.2242,Düşük
+13827,Potansiyel,0,0.4679,Orta
+16121,Sampiyon,0,0.4181,Orta
+16773,Kaybedilmis,0,0.7824,Yüksek
+16682,Sampiyon,0,0.3207,Düşük
+16950,Sampiyon,0,0.1891,Düşük
+15994,Kaybedilmis,0,0.6765,Yüksek
+15545,Kaybedilmis,0,0.7373,Yüksek
+12463,Potansiyel,0,0.3904,Orta
+15033,Sampiyon,0,0.2521,Düşük
+14861,Risk Altinda,0,0.5282,Orta
+16170,Sampiyon,0,0.1065,Düşük
+18252,Sampiyon,0,0.339,Orta
+16293,Sampiyon,0,0.1546,Düşük
+14504,Sampiyon,0,0.5143,Orta
+15506,Sampiyon,0,0.32,Düşük
+12610,Potansiyel,0,0.3578,Orta
+15835,Sampiyon,0,0.3764,Orta
+16915,Sampiyon,0,0.2621,Düşük
+15948,Kaybedilmis,0,0.7421,Yüksek
+15659,Kaybedilmis,0,0.7396,Yüksek
+15023,Sampiyon,0,0.1118,Düşük
+17736,Potansiyel,0,0.4726,Orta
+14292,Sampiyon,0,0.1602,Düşük
+16836,Sampiyon,0,0.3715,Orta
+12588,Kaybedilmis,0,0.6578,Orta
+17495,Kaybedilmis,0,0.7447,Yüksek
+17663,Sampiyon,0,0.1716,Düşük
+12997,Sampiyon,0,0.3734,Orta
+17163,Kaybedilmis,0,0.755,Yüksek
+13941,Sampiyon,0,0.151,Düşük
+16700,Sampiyon,0,0.0993,Düşük
+17861,Sampiyon,0,0.1549,Düşük
+17716,Sampiyon,0,0.0866,Düşük
+15965,Risk Altinda,0,0.4454,Orta
+14446,Potansiyel,0,0.5418,Orta
+13557,Risk Altinda,0,0.2898,Düşük
+15021,Sampiyon,0,0.2585,Düşük
+13984,Sampiyon,0,0.2172,Düşük
+14499,Sampiyon,0,0.2708,Düşük
+13451,Sampiyon,0,0.1629,Düşük
+18069,Sampiyon,0,0.2256,Düşük
+15458,Kaybedilmis,0,0.7802,Yüksek
+17044,Risk Altinda,0,0.3234,Düşük
+14853,Sampiyon,0,0.4006,Orta
+15967,Risk Altinda,0,0.3516,Orta
+18006,Risk Altinda,0,0.6518,Orta
+12753,Sampiyon,0,0.4142,Orta
+12647,Sampiyon,0,0.0717,Düşük
+14034,Potansiyel,0,0.4447,Orta
+14157,Risk Altinda,0,0.4971,Orta
+16212,Risk Altinda,0,0.497,Orta
+16710,Sampiyon,0,0.1286,Düşük
+17738,Sampiyon,0,0.1807,Düşük
+13823,Sampiyon,0,0.194,Düşük
+17155,Sampiyon,0,0.3651,Orta
+17360,Sampiyon,0,0.384,Orta
+13569,Kaybedilmis,0,0.6245,Orta
+17759,Sampiyon,0,0.4139,Orta
+15634,Kaybedilmis,0,0.7357,Yüksek
+13174,Risk Altinda,0,0.2946,Düşük
+15393,Risk Altinda,0,0.5067,Orta
+13525,Potansiyel,0,0.6243,Orta
+13589,Sampiyon,0,0.3736,Orta
+13064,Sampiyon,0,0.3356,Orta
+17288,Sampiyon,0,0.2917,Düşük
+13658,Sampiyon,0,0.3053,Düşük
+15394,Sampiyon,0,0.2441,Düşük
+15773,Kaybedilmis,0,0.8033,Yüksek
+12724,Sampiyon,0,0.3387,Orta
+15690,Potansiyel,0,0.5642,Orta
+12716,Potansiyel,0,0.4718,Orta
+16495,Kaybedilmis,0,0.6391,Orta
+15822,Risk Altinda,0,0.5187,Orta
+15898,Sampiyon,0,0.1474,Düşük
+15026,Sampiyon,0,0.4583,Orta
+14837,Sampiyon,0,0.1869,Düşük
+16475,Sampiyon,0,0.4237,Orta
+12722,Potansiyel,0,0.332,Orta
+16493,Sampiyon,0,0.3108,Düşük
+13486,Potansiyel,0,0.384,Orta
+17480,Kaybedilmis,0,0.7703,Yüksek
+16198,Kaybedilmis,0,0.7458,Yüksek
+17061,Sampiyon,0,0.1687,Düşük
+13555,Sampiyon,0,0.2078,Düşük
+17591,Sampiyon,0,0.2307,Düşük
+17950,Risk Altinda,0,0.5201,Orta
+15055,Risk Altinda,1,0.7393,Yüksek
+15143,Potansiyel,1,0.5109,Orta
+14986,Kaybedilmis,1,0.6586,Orta
+13406,Kaybedilmis,1,0.7123,Yüksek
+14053,Sampiyon,1,0.3759,Orta
+15424,Sampiyon,1,0.5147,Orta
+14670,Risk Altinda,1,0.5414,Orta
+16780,Sampiyon,1,0.3584,Orta
+16590,Kaybedilmis,1,0.681,Yüksek
+13301,Sampiyon,1,0.3413,Orta
+13836,Kaybedilmis,1,0.672,Yüksek
+15829,Potansiyel,1,0.3574,Orta
+13809,Kaybedilmis,1,0.5744,Orta
+15995,Kaybedilmis,1,0.7227,Yüksek
+12786,Kaybedilmis,1,0.8653,Yüksek
+14778,Potansiyel,1,0.3849,Orta
+14838,Kaybedilmis,1,0.6833,Yüksek
+17691,Risk Altinda,1,0.5891,Orta
+16739,Potansiyel,1,0.4228,Orta
+13415,Risk Altinda,1,0.6893,Yüksek
+16806,Sampiyon,1,0.3239,Düşük
+12730,Kaybedilmis,1,0.8169,Yüksek
+15070,Risk Altinda,1,0.6146,Orta
+15266,Risk Altinda,1,0.5419,Orta
+13945,Kaybedilmis,1,0.6506,Orta
+13891,Kaybedilmis,1,0.6158,Orta
+17464,Sampiyon,1,0.3749,Orta
+13466,Sampiyon,1,0.3644,Orta
+14355,Risk Altinda,1,0.5919,Orta
+13641,Risk Altinda,1,0.8177,Yüksek
+14813,Risk Altinda,1,0.5665,Orta
+17137,Risk Altinda,1,0.6026,Orta
+15600,Risk Altinda,1,0.6193,Orta
+17456,Kaybedilmis,1,0.602,Orta
+14231,Sampiyon,1,0.3611,Orta
+13201,Risk Altinda,1,0.702,Yüksek
+17132,Kaybedilmis,1,0.6682,Yüksek
+13243,Sampiyon,1,0.3677,Orta
+15813,Potansiyel,1,0.4404,Orta
+13821,Sampiyon,1,0.2921,Düşük
+15882,Sampiyon,1,0.3175,Düşük
+14682,Sampiyon,1,0.3222,Düşük
+14584,Sampiyon,1,0.2831,Düşük
+13920,Risk Altinda,1,0.5964,Orta
+16611,Sampiyon,1,0.3101,Düşük
+14870,Risk Altinda,1,0.3878,Orta
+15381,Sampiyon,1,0.3469,Orta
+16631,Risk Altinda,1,0.5912,Orta
+12385,Kaybedilmis,1,0.6926,Yüksek
+14399,Risk Altinda,1,0.4804,Orta
+17460,Sampiyon,1,0.1676,Düşük
+14938,Kaybedilmis,1,0.7741,Yüksek
+16147,Sampiyon,1,0.257,Düşük
+15658,Sampiyon,1,0.2675,Düşük
+13151,Kaybedilmis,1,0.4683,Orta
+14573,Sampiyon,1,0.203,Düşük
+12669,Potansiyel,1,0.3027,Düşük
+15817,Risk Altinda,1,0.5929,Orta
+17145,Risk Altinda,1,0.6482,Orta
+12770,Potansiyel,1,0.46,Orta
+14565,Sampiyon,1,0.1993,Düşük
+17829,Risk Altinda,1,0.3925,Orta
+15002,Sampiyon,1,0.1759,Düşük
+15641,Sampiyon,1,0.1439,Düşük
+13952,Sampiyon,1,0.1621,Düşük
+16446,Potansiyel,1,0.895,Yüksek
+14095,Kaybedilmis,1,0.9885,Yüksek
+14144,Kaybedilmis,1,0.9204,Yüksek
+15455,Kaybedilmis,1,0.943,Yüksek
+13254,Kaybedilmis,1,0.8394,Yüksek
+17844,Potansiyel,1,0.6396,Orta
+13172,Kaybedilmis,1,0.8445,Yüksek
+14373,Kaybedilmis,1,0.8132,Yüksek
+14589,Kaybedilmis,1,0.8192,Yüksek
+15170,Kaybedilmis,1,0.852,Yüksek
+15486,Kaybedilmis,1,0.8829,Yüksek
+14542,Potansiyel,1,0.6404,Orta
+15328,Kaybedilmis,1,0.8257,Yüksek
+18120,Potansiyel,1,0.6671,Yüksek
+16697,Potansiyel,1,0.6852,Yüksek
+17260,Kaybedilmis,1,0.8211,Yüksek
+15049,Kaybedilmis,1,0.7139,Yüksek
+17541,Kaybedilmis,1,0.8723,Yüksek
+16828,Potansiyel,1,0.5137,Orta
+16288,Kaybedilmis,1,0.8502,Yüksek
+17960,Sampiyon,1,0.579,Orta
+13907,Kaybedilmis,1,0.9386,Yüksek
+16840,Kaybedilmis,1,0.8992,Yüksek
+14683,Kaybedilmis,1,0.8977,Yüksek
+16724,Kaybedilmis,1,0.8028,Yüksek
+17859,Kaybedilmis,1,0.7193,Yüksek
+17592,Kaybedilmis,1,0.9481,Yüksek
+13490,Kaybedilmis,1,0.9169,Yüksek
+17899,Potansiyel,1,0.5774,Orta
+13229,Potansiyel,1,0.66,Orta
+15499,Kaybedilmis,1,0.9367,Yüksek
+12954,Kaybedilmis,1,0.9101,Yüksek
+16517,Kaybedilmis,1,0.6886,Yüksek
+15509,Kaybedilmis,1,0.7781,Yüksek
+18004,Kaybedilmis,1,0.7623,Yüksek
+13195,Kaybedilmis,1,0.7994,Yüksek
+18166,Kaybedilmis,1,0.9082,Yüksek
+12509,Kaybedilmis,1,0.7119,Yüksek
+17587,Kaybedilmis,1,0.9115,Yüksek
+16051,Kaybedilmis,1,0.92,Yüksek
+14697,Potansiyel,1,0.6223,Orta
+17257,Kaybedilmis,1,0.7941,Yüksek
+14964,Potansiyel,1,0.6555,Orta
+13411,Potansiyel,1,0.4955,Orta
+18021,Kaybedilmis,1,0.836,Yüksek
+17989,Kaybedilmis,1,0.7557,Yüksek
+15528,Potansiyel,1,0.6384,Orta
+14596,Kaybedilmis,1,0.8993,Yüksek
+14069,Kaybedilmis,1,0.8317,Yüksek
+17261,Kaybedilmis,1,0.8467,Yüksek
+16046,Kaybedilmis,1,0.8741,Yüksek
+16757,Kaybedilmis,1,0.6779,Yüksek
+17292,Kaybedilmis,1,0.8032,Yüksek
+14816,Potansiyel,1,0.5624,Orta
+13307,Potansiyel,1,0.4513,Orta
+13679,Kaybedilmis,1,0.7933,Yüksek
+16808,Potansiyel,1,0.4441,Orta
+14162,Potansiyel,1,0.5158,Orta
+17441,Kaybedilmis,1,0.9249,Yüksek
+14797,Kaybedilmis,1,0.8284,Yüksek
+15302,Kaybedilmis,1,0.9233,Yüksek
+13226,Kaybedilmis,1,0.6146,Orta
+16967,Potansiyel,1,0.5398,Orta
+15735,Kaybedilmis,1,0.7649,Yüksek
+14012,Kaybedilmis,1,0.6367,Orta
+16286,Kaybedilmis,1,0.7944,Yüksek
+16030,Kaybedilmis,1,0.6676,Yüksek
+15512,Sampiyon,1,0.4499,Orta
+14137,Kaybedilmis,1,0.9177,Yüksek
+16234,Risk Altinda,1,0.7851,Yüksek
+12780,Kaybedilmis,1,0.8889,Yüksek
+15818,Kaybedilmis,1,0.8689,Yüksek
+17200,Risk Altinda,1,0.6867,Yüksek
+17967,Kaybedilmis,1,0.6977,Yüksek
+14926,Kaybedilmis,1,0.7082,Yüksek
+14840,Kaybedilmis,1,0.5972,Orta
+16078,Kaybedilmis,1,0.6102,Orta
+15063,Potansiyel,1,0.5541,Orta
+15989,Kaybedilmis,1,0.6997,Yüksek
+16304,Kaybedilmis,1,0.9068,Yüksek
+13966,Kaybedilmis,1,0.7666,Yüksek
+17300,Kaybedilmis,1,0.703,Yüksek
+17486,Kaybedilmis,1,0.6013,Orta
+15941,Kaybedilmis,1,0.8828,Yüksek
+14082,Kaybedilmis,1,0.6751,Yüksek
+17855,Kaybedilmis,1,0.7105,Yüksek
+13442,Kaybedilmis,1,0.8726,Yüksek
+16324,Sampiyon,1,0.4146,Orta
+15915,Kaybedilmis,1,0.7348,Yüksek
+15613,Kaybedilmis,1,0.8683,Yüksek
+18233,Kaybedilmis,1,0.6607,Yüksek
+16424,Potansiyel,1,0.4947,Orta
+12788,Risk Altinda,1,0.7458,Yüksek
+12554,Kaybedilmis,1,0.7588,Yüksek
+14599,Kaybedilmis,1,0.6881,Yüksek
+13412,Kaybedilmis,1,0.8698,Yüksek
+17476,Kaybedilmis,1,0.691,Yüksek
+12634,Kaybedilmis,1,0.8109,Yüksek
+15447,Risk Altinda,1,0.5928,Orta
+12419,Kaybedilmis,1,0.6902,Yüksek
+14722,Sampiyon,1,0.4124,Orta
+13859,Kaybedilmis,1,0.6236,Orta
+16021,Kaybedilmis,1,0.6881,Yüksek
+15842,Kaybedilmis,1,0.6774,Yüksek
+12363,Potansiyel,1,0.406,Orta
+18049,Kaybedilmis,1,0.7151,Yüksek
+17773,Kaybedilmis,1,0.7745,Yüksek
+14771,Kaybedilmis,1,0.855,Yüksek
+15631,Kaybedilmis,1,0.8777,Yüksek
+12707,Kaybedilmis,1,0.6296,Orta
+17707,Sampiyon,1,0.4026,Orta
+14570,Risk Altinda,1,0.5403,Orta
+14079,Potansiyel,1,0.3931,Orta
+14339,Potansiyel,1,0.5199,Orta
+15350,Kaybedilmis,1,0.6415,Orta
+15207,Risk Altinda,1,0.6653,Yüksek
+15361,Risk Altinda,1,0.5962,Orta
+13833,Potansiyel,1,0.4257,Orta
+13537,Kaybedilmis,1,0.6898,Yüksek
+13070,Sampiyon,1,0.4141,Orta
+13341,Kaybedilmis,1,0.5687,Orta
+13287,Kaybedilmis,1,0.8048,Yüksek
+12761,Kaybedilmis,1,0.7256,Yüksek
+14463,Sampiyon,1,0.3181,Düşük
+15448,Kaybedilmis,1,0.5775,Orta
+13484,Potansiyel,1,0.4758,Orta
+17952,Risk Altinda,1,0.5986,Orta
+13386,Kaybedilmis,1,0.6612,Yüksek
+15832,Potansiyel,1,0.5512,Orta
+17332,Risk Altinda,1,0.7455,Yüksek
+18108,Sampiyon,1,0.4857,Orta
+15483,Sampiyon,1,0.3133,Düşük
+17223,Risk Altinda,1,0.533,Orta
+14645,Sampiyon,1,0.3823,Orta
+17704,Potansiyel,1,0.4056,Orta
+14061,Kaybedilmis,1,0.7237,Yüksek
+16387,Risk Altinda,1,0.5289,Orta
+13872,Kaybedilmis,1,0.7399,Yüksek
+13075,Potansiyel,1,0.4451,Orta
+16781,Kaybedilmis,1,0.6118,Orta
+17189,Sampiyon,1,0.298,Düşük
+14230,Risk Altinda,1,0.648,Orta
+13005,Sampiyon,1,0.3706,Orta
+12410,Kaybedilmis,1,0.5438,Orta
+12793,Kaybedilmis,1,0.5636,Orta
+16227,Sampiyon,1,0.4285,Orta
+13000,Sampiyon,1,0.299,Düşük
+12811,Risk Altinda,1,0.4601,Orta
+15464,Kaybedilmis,1,0.6298,Orta
+13108,Kaybedilmis,1,0.6157,Orta
+14891,Sampiyon,1,0.3343,Orta
+13778,Sampiyon,1,0.29,Düşük
+12710,Potansiyel,1,0.3201,Düşük
+17713,Risk Altinda,1,0.5696,Orta
+14619,Potansiyel,1,0.4661,Orta
+14320,Sampiyon,1,0.3639,Orta
+14316,Risk Altinda,1,0.593,Orta
+17941,Sampiyon,1,0.2978,Düşük
+16980,Risk Altinda,1,0.4415,Orta
+13158,Sampiyon,1,0.2563,Düşük
+14267,Sampiyon,1,0.3345,Orta
+14264,Sampiyon,1,0.2901,Düşük
+13249,Sampiyon,1,0.207,Düşük
+13154,Kaybedilmis,1,0.5706,Orta
+13506,Risk Altinda,1,0.4599,Orta
+15889,Sampiyon,1,0.2581,Düşük
+16634,Sampiyon,1,0.3423,Orta
+17152,Sampiyon,1,0.3457,Orta
+16510,Risk Altinda,1,0.472,Orta
+16807,Sampiyon,1,0.2618,Düşük
+14634,Risk Altinda,1,0.5684,Orta
+13748,Sampiyon,1,0.1988,Düşük
+13371,Kaybedilmis,1,0.729,Yüksek
+18095,Risk Altinda,1,0.4149,Orta
+17994,Sampiyon,1,0.2053,Düşük
+12978,Risk Altinda,1,0.5082,Orta
+16889,Sampiyon,1,0.2964,Düşük
+14875,Sampiyon,1,0.2631,Düşük
+14867,Sampiyon,1,0.176,Düşük
+13485,Sampiyon,1,0.2789,Düşük
+15614,Risk Altinda,1,0.574,Orta
+15353,Risk Altinda,1,0.3297,Düşük
+14669,Sampiyon,1,0.3092,Düşük
+17723,Sampiyon,1,0.2185,Düşük
+13425,Sampiyon,1,0.2211,Düşük
+15569,Sampiyon,1,0.1744,Düşük
+17553,Sampiyon,1,0.2601,Düşük
+15704,Sampiyon,1,0.235,Düşük
+15665,Sampiyon,1,0.2512,Düşük
+17722,Sampiyon,1,0.211,Düşük
+14625,Sampiyon,1,0.2154,Düşük
+12835,Risk Altinda,1,0.1151,Düşük
+16550,Sampiyon,1,0.0993,Düşük
+12590,Potansiyel,1,0.7667,Yüksek
+15871,Kaybedilmis,1,0.8897,Yüksek
+16417,Kaybedilmis,1,0.9258,Yüksek
+16058,Kaybedilmis,1,0.8534,Yüksek
+12404,Kaybedilmis,1,0.9526,Yüksek
+17263,Potansiyel,1,0.7116,Yüksek
+17906,Potansiyel,1,0.7314,Yüksek
+15094,Kaybedilmis,1,0.8539,Yüksek
+17939,Potansiyel,1,0.6237,Orta
+15635,Kaybedilmis,1,0.8321,Yüksek
+17224,Kaybedilmis,1,0.881,Yüksek
+16896,Kaybedilmis,1,0.8996,Yüksek
+16664,Kaybedilmis,1,0.9067,Yüksek
+18256,Kaybedilmis,1,0.8089,Yüksek
+17900,Potansiyel,1,0.6552,Orta
+12929,Kaybedilmis,1,0.7419,Yüksek
+17177,Kaybedilmis,1,0.8712,Yüksek
+17446,Potansiyel,1,0.6079,Orta
+18000,Kaybedilmis,1,0.8965,Yüksek
+16849,Potansiyel,1,0.6381,Orta
+15578,Potansiyel,1,0.5986,Orta
+16410,Kaybedilmis,1,0.9427,Yüksek
+17909,Kaybedilmis,1,0.9501,Yüksek
+16486,Kaybedilmis,1,0.8803,Yüksek
+16237,Kaybedilmis,1,0.8283,Yüksek
+15324,Kaybedilmis,1,0.933,Yüksek
+17273,Kaybedilmis,1,0.8183,Yüksek
+14386,Kaybedilmis,1,0.7249,Yüksek
+18138,Kaybedilmis,1,0.7094,Yüksek
+16507,Kaybedilmis,1,0.8898,Yüksek
+14046,Kaybedilmis,1,0.7015,Yüksek
+12894,Kaybedilmis,1,0.8921,Yüksek
+15548,Kaybedilmis,1,0.9,Yüksek
+13420,Potansiyel,1,0.5725,Orta
+18146,Potansiyel,1,0.5408,Orta
+17202,Kaybedilmis,1,0.8077,Yüksek
+17953,Kaybedilmis,1,0.8791,Yüksek
+18099,Potansiyel,1,0.5296,Orta
+15256,Potansiyel,1,0.5376,Orta
+15139,Potansiyel,1,0.6259,Orta
+16640,Kaybedilmis,1,0.7797,Yüksek
+18234,Kaybedilmis,1,0.8713,Yüksek
+17820,Kaybedilmis,1,0.7734,Yüksek
+13852,Kaybedilmis,1,0.9038,Yüksek
+17283,Kaybedilmis,1,0.7625,Yüksek
+16673,Kaybedilmis,1,0.9235,Yüksek
+14185,Kaybedilmis,1,0.7258,Yüksek
+17778,Kaybedilmis,1,0.9165,Yüksek
+13556,Kaybedilmis,1,0.7884,Yüksek
+16490,Kaybedilmis,1,0.8031,Yüksek
+14843,Kaybedilmis,1,0.8059,Yüksek
+15086,Kaybedilmis,1,0.8615,Yüksek
+12887,Kaybedilmis,1,0.765,Yüksek
+16540,Kaybedilmis,1,0.7825,Yüksek
+12736,Kaybedilmis,1,0.7529,Yüksek
+17093,Kaybedilmis,1,0.8881,Yüksek
+16740,Kaybedilmis,1,0.7655,Yüksek
+15293,Kaybedilmis,1,0.9114,Yüksek
+14501,Potansiyel,1,0.5371,Orta
+13973,Kaybedilmis,1,0.6667,Yüksek
+15408,Kaybedilmis,1,0.64,Orta
+14183,Kaybedilmis,1,0.7516,Yüksek
+17501,Potansiyel,1,0.5629,Orta
+13796,Kaybedilmis,1,0.8264,Yüksek
+16579,Kaybedilmis,1,0.7751,Yüksek
+14614,Kaybedilmis,1,0.7441,Yüksek
+13346,Risk Altinda,1,0.7654,Yüksek
+16437,Kaybedilmis,1,0.7172,Yüksek
+13773,Kaybedilmis,1,0.7357,Yüksek
+14791,Kaybedilmis,1,0.8814,Yüksek
+17882,Kaybedilmis,1,0.7171,Yüksek
+15236,Kaybedilmis,1,0.6593,Orta
+17182,Kaybedilmis,1,0.7456,Yüksek
+13025,Kaybedilmis,1,0.9226,Yüksek
+13661,Kaybedilmis,1,0.8743,Yüksek
+15709,Kaybedilmis,1,0.6187,Orta
+15942,Potansiyel,1,0.4931,Orta
+15047,Kaybedilmis,1,0.6258,Orta
+12441,Kaybedilmis,1,0.7267,Yüksek
+14545,Kaybedilmis,1,0.9016,Yüksek
+17780,Risk Altinda,1,0.8846,Yüksek
+12996,Kaybedilmis,1,0.7224,Yüksek
+14919,Kaybedilmis,1,0.8374,Yüksek
+13274,Kaybedilmis,1,0.7505,Yüksek
+16509,Kaybedilmis,1,0.6484,Orta
+16448,Potansiyel,1,0.5182,Orta
+14294,Kaybedilmis,1,0.7445,Yüksek
+16544,Risk Altinda,1,0.7828,Yüksek
+12677,Kaybedilmis,1,0.8347,Yüksek
+16272,Potansiyel,1,0.4611,Orta
+14620,Potansiyel,1,0.516,Orta
+12833,Potansiyel,1,0.4848,Orta
+14846,Kaybedilmis,1,0.7531,Yüksek
+18201,Kaybedilmis,1,0.9125,Yüksek
+15126,Kaybedilmis,1,0.8062,Yüksek
+12831,Kaybedilmis,1,0.5482,Orta
+14148,Potansiyel,1,0.5361,Orta
+16390,Risk Altinda,1,0.8062,Yüksek
+16552,Potansiyel,1,0.5425,Orta
+12542,Kaybedilmis,1,0.7772,Yüksek
+14270,Kaybedilmis,1,0.6595,Orta
+18203,Sampiyon,1,0.4234,Orta
+12907,Kaybedilmis,1,0.686,Yüksek
+14552,Sampiyon,1,0.4172,Orta
+16230,Potansiyel,1,0.473,Orta
+13948,Risk Altinda,1,0.6151,Orta
+17413,Kaybedilmis,1,0.6899,Yüksek
+13179,Kaybedilmis,1,0.8651,Yüksek
+15415,Kaybedilmis,1,0.6321,Orta
+16100,Kaybedilmis,1,0.7608,Yüksek
+14965,Potansiyel,1,0.359,Orta
+13106,Potansiyel,1,0.4107,Orta
+14323,Potansiyel,1,0.3915,Orta
+13933,Potansiyel,1,0.3797,Orta
+15666,Kaybedilmis,1,0.7376,Yüksek
+17334,Risk Altinda,1,0.5598,Orta
+12880,Kaybedilmis,1,0.6624,Yüksek
+15715,Risk Altinda,1,0.7733,Yüksek
+13622,Kaybedilmis,1,0.8988,Yüksek
+13925,Sampiyon,1,0.3246,Düşük
+14151,Kaybedilmis,1,0.8639,Yüksek
+12453,Potansiyel,1,0.4611,Orta
+17051,Sampiyon,1,0.4215,Orta
+12535,Potansiyel,1,0.387,Orta
+17825,Risk Altinda,1,0.7956,Yüksek
+16565,Risk Altinda,1,0.6017,Orta
+13541,Kaybedilmis,1,0.6781,Yüksek
+14022,Potansiyel,1,0.4738,Orta
+16961,Sampiyon,1,0.3448,Orta
+14872,Risk Altinda,1,0.7262,Yüksek
+13595,Kaybedilmis,1,0.7475,Yüksek
+14260,Risk Altinda,1,0.7039,Yüksek
+16246,Kaybedilmis,1,0.7193,Yüksek
+15945,Risk Altinda,1,0.5911,Orta
+16644,Potansiyel,1,0.4327,Orta
+13795,Risk Altinda,1,0.62,Orta
+12696,Kaybedilmis,1,0.6993,Yüksek
+12440,Kaybedilmis,1,0.7262,Yüksek
+16948,Sampiyon,1,0.3229,Düşük
+15824,Kaybedilmis,1,0.7058,Yüksek
+16834,Potansiyel,1,0.4692,Orta
+13934,Kaybedilmis,1,0.5755,Orta
+17322,Risk Altinda,1,0.58,Orta
+12396,Kaybedilmis,1,0.8929,Yüksek
+16199,Risk Altinda,1,0.5566,Orta
+17604,Sampiyon,1,0.3965,Orta
+17123,Sampiyon,1,0.3689,Orta
+14454,Risk Altinda,1,0.566,Orta
+17369,Kaybedilmis,1,0.7364,Yüksek
+17310,Kaybedilmis,1,0.6357,Orta
+14411,Kaybedilmis,1,0.6019,Orta
+12815,Potansiyel,1,0.3696,Orta
+12354,Potansiyel,1,0.5569,Orta
+14009,Potansiyel,1,0.4054,Orta
+16702,Risk Altinda,1,0.6238,Orta
+17866,Sampiyon,1,0.3399,Orta
+17062,Risk Altinda,1,0.4826,Orta
+15303,Risk Altinda,1,0.4799,Orta
+15800,Sampiyon,1,0.2603,Düşük
+15004,Potansiyel,1,0.4408,Orta
+17343,Risk Altinda,1,0.51,Orta
+17862,Risk Altinda,1,0.5034,Orta
+13855,Risk Altinda,1,0.6775,Yüksek
+13803,Kaybedilmis,1,0.4548,Orta
+12591,Kaybedilmis,1,0.5419,Orta
+17429,Sampiyon,1,0.2891,Düşük
+15347,Risk Altinda,1,0.5325,Orta
+14114,Risk Altinda,1,0.4071,Orta
+12533,Kaybedilmis,1,0.8292,Yüksek
+17496,Risk Altinda,1,0.5381,Orta
+16088,Kaybedilmis,1,0.7851,Yüksek
+13543,Kaybedilmis,1,0.8209,Yüksek
+13361,Kaybedilmis,1,0.7021,Yüksek
+15071,Sampiyon,1,0.2727,Düşük
+15261,Sampiyon,1,0.3071,Düşük
+14220,Sampiyon,1,0.415,Orta
+15574,Sampiyon,1,0.3166,Düşük
+16340,Sampiyon,1,0.3026,Düşük
+14186,Risk Altinda,1,0.5814,Orta
+12629,Kaybedilmis,1,0.6175,Orta
+13752,Sampiyon,1,0.2576,Düşük
+17853,Risk Altinda,1,0.6017,Orta
+15422,Risk Altinda,1,0.4375,Orta
+12405,Potansiyel,1,0.4405,Orta
+13665,Kaybedilmis,1,0.5535,Orta
+12809,Potansiyel,1,0.3763,Orta
+16124,Risk Altinda,1,0.4785,Orta
+18214,Risk Altinda,1,0.7041,Yüksek
+14915,Sampiyon,1,0.1825,Düşük
+16797,Risk Altinda,1,0.5193,Orta
+15248,Risk Altinda,1,0.5947,Orta
+12644,Sampiyon,1,0.3069,Düşük
+12399,Sampiyon,1,0.254,Düşük
+14628,Sampiyon,1,0.2277,Düşük
+12873,Kaybedilmis,1,0.4594,Orta
+18026,Kaybedilmis,1,0.7177,Yüksek
+17029,Sampiyon,1,0.2266,Düşük
+13152,Risk Altinda,1,0.515,Orta
+17822,Risk Altinda,1,0.5315,Orta
+13407,Kaybedilmis,1,0.7529,Yüksek
+13059,Sampiyon,1,0.2969,Düşük
+14346,Sampiyon,1,0.2547,Düşük
+13819,Risk Altinda,1,0.3953,Orta
+15985,Sampiyon,1,0.2147,Düşük
+13707,Risk Altinda,1,0.3671,Orta
+13929,Sampiyon,1,0.2116,Düşük
+12468,Sampiyon,1,0.3058,Düşük
+14648,Risk Altinda,1,0.3707,Orta
+13935,Kaybedilmis,1,0.7722,Yüksek
+14045,Sampiyon,1,0.1122,Düşük
+14016,Sampiyon,1,0.1716,Düşük
+13687,Kaybedilmis,1,0.9892,Yüksek
+16553,Sampiyon,1,0.06,Düşük
+15313,Potansiyel,1,0.6543,Orta
+17216,Kaybedilmis,1,0.9156,Yüksek
+17944,Kaybedilmis,1,0.8651,Yüksek
+17192,Kaybedilmis,1,0.9027,Yüksek
+12401,Kaybedilmis,1,0.77,Yüksek
+15541,Potansiyel,1,0.5925,Orta
+16564,Kaybedilmis,1,0.9165,Yüksek
+13535,Kaybedilmis,1,0.8241,Yüksek
+16061,Kaybedilmis,1,0.841,Yüksek
+16196,Kaybedilmis,1,0.8783,Yüksek
+14394,Kaybedilmis,1,0.9057,Yüksek
+13793,Kaybedilmis,1,0.932,Yüksek
+16694,Kaybedilmis,1,0.9458,Yüksek
+15340,Kaybedilmis,1,0.9014,Yüksek
+14579,Kaybedilmis,1,0.833,Yüksek
+12692,Kaybedilmis,1,0.9306,Yüksek
+14509,Kaybedilmis,1,0.8942,Yüksek
+14689,Potansiyel,1,0.6555,Orta
+17208,Kaybedilmis,1,0.813,Yüksek
+14726,Kaybedilmis,1,0.9296,Yüksek
+15731,Kaybedilmis,1,0.8952,Yüksek
+17657,Kaybedilmis,1,0.8288,Yüksek
+17056,Kaybedilmis,1,0.9476,Yüksek
+15317,Kaybedilmis,1,0.9283,Yüksek
+14795,Potansiyel,1,0.6133,Orta
+14280,Potansiyel,1,0.6323,Orta
+13702,Kaybedilmis,1,0.8337,Yüksek
+16876,Kaybedilmis,1,0.8085,Yüksek
+16651,Kaybedilmis,1,0.8997,Yüksek
+15848,Kaybedilmis,1,0.9112,Yüksek
+14574,Kaybedilmis,1,0.9449,Yüksek
+18038,Kaybedilmis,1,0.8807,Yüksek
+14368,Kaybedilmis,1,0.7332,Yüksek
+13051,Kaybedilmis,1,0.8873,Yüksek
+14318,Kaybedilmis,1,0.8341,Yüksek
+13125,Kaybedilmis,1,0.8717,Yüksek
+13470,Potansiyel,1,0.4861,Orta
+12622,Potansiyel,1,0.6424,Orta
+14941,Kaybedilmis,1,0.8852,Yüksek
+15072,Kaybedilmis,1,0.8347,Yüksek
+14728,Kaybedilmis,1,0.7943,Yüksek
+15954,Kaybedilmis,1,0.8946,Yüksek
+14468,Kaybedilmis,1,0.9361,Yüksek
+12400,Kaybedilmis,1,0.7936,Yüksek
+16338,Potansiyel,1,0.5476,Orta
+14074,Kaybedilmis,1,0.8953,Yüksek
+14363,Kaybedilmis,1,0.7519,Yüksek
+14017,Kaybedilmis,1,0.8727,Yüksek
+16408,Kaybedilmis,1,0.8844,Yüksek
+14982,Kaybedilmis,1,0.8718,Yüksek
+13582,Kaybedilmis,1,0.747,Yüksek
+18153,Kaybedilmis,1,0.9083,Yüksek
+16508,Kaybedilmis,1,0.8949,Yüksek
+14392,Kaybedilmis,1,0.7877,Yüksek
+17278,Potansiyel,1,0.5967,Orta
+15943,Kaybedilmis,1,0.8938,Yüksek
+12750,Potansiyel,1,0.4827,Orta
+15772,Kaybedilmis,1,0.7724,Yüksek
+13511,Kaybedilmis,1,0.9115,Yüksek
+16429,Potansiyel,1,0.4682,Orta
+15962,Kaybedilmis,1,0.7941,Yüksek
+13751,Kaybedilmis,1,0.6555,Orta
+16373,Kaybedilmis,1,0.7129,Yüksek
+14181,Kaybedilmis,1,0.7421,Yüksek
+14848,Kaybedilmis,1,0.7526,Yüksek
+12738,Kaybedilmis,1,0.7621,Yüksek
+16439,Kaybedilmis,1,0.9214,Yüksek
+12834,Kaybedilmis,1,0.6418,Orta
+13843,Kaybedilmis,1,0.7352,Yüksek
+16683,Kaybedilmis,1,0.8454,Yüksek
+14622,Potansiyel,1,0.5338,Orta
+12804,Kaybedilmis,1,0.7732,Yüksek
+17435,Kaybedilmis,1,0.7545,Yüksek
+14094,Kaybedilmis,1,0.7769,Yüksek
+14724,Kaybedilmis,1,0.8661,Yüksek
+16006,Potansiyel,1,0.5347,Orta
+16857,Kaybedilmis,1,0.7764,Yüksek
+13765,Kaybedilmis,1,0.8966,Yüksek
+17196,Kaybedilmis,1,0.766,Yüksek
+14268,Kaybedilmis,1,0.7944,Yüksek
+12495,Kaybedilmis,1,0.8945,Yüksek
+17948,Potansiyel,1,0.4991,Orta
+17339,Sampiyon,1,0.3935,Orta
+17717,Kaybedilmis,1,0.7552,Yüksek
+15090,Kaybedilmis,1,0.6569,Orta
+15155,Kaybedilmis,1,0.7252,Yüksek
+16783,Kaybedilmis,1,0.7641,Yüksek
+16538,Risk Altinda,1,0.8043,Yüksek
+14736,Kaybedilmis,1,0.7794,Yüksek
+16484,Potansiyel,1,0.4871,Orta
+15280,Sampiyon,1,0.4696,Orta
+15262,Risk Altinda,1,0.6255,Orta
+17740,Risk Altinda,1,0.6401,Orta
+18285,Kaybedilmis,1,0.8911,Yüksek
+13432,Kaybedilmis,1,0.8295,Yüksek
+13086,Kaybedilmis,1,0.7179,Yüksek
+13248,Potansiyel,1,0.4235,Orta
+15589,Risk Altinda,1,0.5412,Orta
+17715,Potansiyel,1,0.4974,Orta
+16799,Kaybedilmis,1,0.7212,Yüksek
+13116,Potansiyel,1,0.4481,Orta
+13367,Kaybedilmis,1,0.7495,Yüksek
+14949,Risk Altinda,1,0.7314,Yüksek
+12977,Sampiyon,1,0.4134,Orta
+12825,Kaybedilmis,1,0.7866,Yüksek
+13977,Kaybedilmis,1,0.7264,Yüksek
+16583,Kaybedilmis,1,0.6638,Yüksek
+15890,Risk Altinda,1,0.6587,Orta
+17269,Kaybedilmis,1,0.7021,Yüksek
+17580,Sampiyon,1,0.5035,Orta
+18098,Kaybedilmis,1,0.7168,Yüksek
+16707,Risk Altinda,1,0.663,Yüksek
+16111,Kaybedilmis,1,0.7428,Yüksek
+15627,Kaybedilmis,1,0.7304,Yüksek
+16178,Potansiyel,1,0.4138,Orta
+14365,Kaybedilmis,1,0.676,Yüksek
+12855,Risk Altinda,1,0.6159,Orta
+13840,Kaybedilmis,1,0.7257,Yüksek
+17709,Sampiyon,1,0.3909,Orta
+13987,Kaybedilmis,1,0.6536,Orta
+15219,Potansiyel,1,0.4336,Orta
+13729,Kaybedilmis,1,0.6805,Yüksek
+13713,Kaybedilmis,1,0.651,Orta
+13730,Potansiyel,1,0.3964,Orta
+17281,Risk Altinda,1,0.5789,Orta
+13612,Kaybedilmis,1,0.8668,Yüksek
+14556,Risk Altinda,1,0.7965,Yüksek
+12891,Sampiyon,1,0.33,Orta
+16810,Potansiyel,1,0.4477,Orta
+14803,Sampiyon,1,0.3888,Orta
+14133,Sampiyon,1,0.3312,Orta
+15107,Risk Altinda,1,0.4734,Orta
+16146,Sampiyon,1,0.3563,Orta
+13223,Sampiyon,1,0.3695,Orta
+15104,Potansiyel,1,0.4257,Orta
+17726,Risk Altinda,1,0.5548,Orta
+12803,Kaybedilmis,1,0.6945,Yüksek
+14206,Sampiyon,1,0.4431,Orta
+13976,Sampiyon,1,0.3804,Orta
+13304,Risk Altinda,1,0.5466,Orta
+16222,Kaybedilmis,1,0.5556,Orta
+18202,Sampiyon,1,0.3759,Orta
+14909,Risk Altinda,1,0.6442,Orta
+17714,Risk Altinda,1,0.4768,Orta
+14055,Potansiyel,1,0.2867,Düşük
+12818,Kaybedilmis,1,0.6193,Orta
+16256,Risk Altinda,1,0.447,Orta
+16625,Risk Altinda,1,0.4195,Orta
+16398,Potansiyel,1,0.3809,Orta
+17268,Sampiyon,1,0.2118,Düşük
+15736,Kaybedilmis,1,0.6365,Orta
+14127,Sampiyon,1,0.2458,Düşük
+16859,Sampiyon,1,0.2598,Düşük
+18258,Risk Altinda,1,0.5697,Orta
+14988,Sampiyon,1,0.3178,Düşük
+14407,Sampiyon,1,0.2357,Düşük
+13478,Risk Altinda,1,0.5962,Orta
+16083,Sampiyon,1,0.2563,Düşük
+16065,Risk Altinda,1,0.4341,Orta
+16202,Risk Altinda,1,0.4137,Orta
+13192,Sampiyon,1,0.2067,Düşük
+17897,Sampiyon,1,0.2454,Düşük
+16335,Risk Altinda,1,0.62,Orta
+13253,Sampiyon,1,0.2826,Düşük
+17032,Risk Altinda,1,0.6396,Orta
+12976,Sampiyon,1,0.2794,Düşük
+12737,Kaybedilmis,1,0.7654,Yüksek
+16749,Kaybedilmis,1,0.8096,Yüksek
+13044,Risk Altinda,1,0.2885,Düşük
+14930,Sampiyon,1,0.2132,Düşük
+17457,Sampiyon,1,0.1394,Düşük
+15369,Risk Altinda,1,0.451,Orta
+14461,Sampiyon,1,0.1493,Düşük
+16456,Sampiyon,1,0.1319,Düşük
+13206,Risk Altinda,1,0.3381,Orta
+13715,Risk Altinda,1,0.2056,Düşük
+12755,Risk Altinda,1,0.2563,Düşük
+14828,Sampiyon,1,0.1782,Düşük
+18260,Sampiyon,1,0.0869,Düşük
+15032,Risk Altinda,1,0.2909,Düşük
+17956,Potansiyel,1,0.8656,Yüksek
+16093,Potansiyel,1,0.7364,Yüksek
+15999,Kaybedilmis,1,0.9718,Yüksek
+15284,Kaybedilmis,1,0.9395,Yüksek
+12776,Kaybedilmis,1,0.9537,Yüksek
+16238,Kaybedilmis,1,0.8742,Yüksek
+17249,Kaybedilmis,1,0.8534,Yüksek
+13105,Kaybedilmis,1,0.8621,Yüksek
+15753,Kaybedilmis,1,0.7917,Yüksek
+14760,Kaybedilmis,1,0.7509,Yüksek
+12992,Kaybedilmis,1,0.9512,Yüksek
+15868,Kaybedilmis,1,0.9166,Yüksek
+18027,Potansiyel,1,0.5449,Orta
+14143,Potansiyel,1,0.5816,Orta
+14884,Kaybedilmis,1,0.9359,Yüksek
+16973,Kaybedilmis,1,0.8099,Yüksek
+14999,Kaybedilmis,1,0.9058,Yüksek
+12467,Kaybedilmis,1,0.8268,Yüksek
+15056,Kaybedilmis,1,0.8778,Yüksek
+14588,Kaybedilmis,1,0.9023,Yüksek
+12968,Potansiyel,1,0.5341,Orta
+15388,Kaybedilmis,1,0.6889,Yüksek
+15705,Potansiyel,1,0.6272,Orta
+15479,Kaybedilmis,1,0.9399,Yüksek
+17234,Potansiyel,1,0.6262,Orta
+16578,Kaybedilmis,1,0.9155,Yüksek
+18224,Kaybedilmis,1,0.6776,Yüksek
+17318,Kaybedilmis,1,0.943,Yüksek
+16405,Kaybedilmis,1,0.7132,Yüksek
+18037,Sampiyon,1,0.4562,Orta
+16002,Kaybedilmis,1,0.9089,Yüksek
+16285,Kaybedilmis,1,0.9186,Yüksek
+17170,Kaybedilmis,1,0.7552,Yüksek
+17798,Kaybedilmis,1,0.8906,Yüksek
+16267,Kaybedilmis,1,0.8924,Yüksek
+16695,Kaybedilmis,1,0.8727,Yüksek
+15234,Kaybedilmis,1,0.673,Yüksek
+13944,Kaybedilmis,1,0.9173,Yüksek
+15703,Kaybedilmis,1,0.6563,Orta
+12470,Kaybedilmis,1,0.9201,Yüksek
+15558,Kaybedilmis,1,0.9104,Yüksek
+14476,Kaybedilmis,1,0.6553,Orta
+13033,Kaybedilmis,1,0.7173,Yüksek
+12821,Potansiyel,1,0.5833,Orta
+14445,Kaybedilmis,1,0.8151,Yüksek
+18131,Kaybedilmis,1,0.9062,Yüksek
+17185,Risk Altinda,1,0.8709,Yüksek
+18279,Kaybedilmis,1,0.8498,Yüksek
+14281,Kaybedilmis,1,0.7732,Yüksek
+16962,Kaybedilmis,1,0.7751,Yüksek
+18266,Kaybedilmis,1,0.7868,Yüksek
+14274,Kaybedilmis,1,0.9175,Yüksek
+13533,Potansiyel,1,0.5238,Orta
+14436,Potansiyel,1,0.4407,Orta
+17072,Kaybedilmis,1,0.8903,Yüksek
+12771,Kaybedilmis,1,0.8424,Yüksek
+15354,Risk Altinda,1,0.8734,Yüksek
+12595,Kaybedilmis,1,0.8325,Yüksek
+16489,Kaybedilmis,1,0.7157,Yüksek
+13718,Potansiyel,1,0.5947,Orta
+16649,Kaybedilmis,1,0.8327,Yüksek
+15374,Potansiyel,1,0.4614,Orta
+16194,Kaybedilmis,1,0.7326,Yüksek
+12852,Kaybedilmis,1,0.6576,Orta
+15162,Kaybedilmis,1,0.923,Yüksek
+15042,Potansiyel,1,0.5386,Orta
+17440,Sampiyon,1,0.4612,Orta
+12460,Kaybedilmis,1,0.7838,Yüksek
+13216,Kaybedilmis,1,0.621,Orta
+12350,Kaybedilmis,1,0.6798,Yüksek
+12900,Kaybedilmis,1,0.7616,Yüksek
+17569,Kaybedilmis,1,0.6855,Yüksek
+12888,Potansiyel,1,0.5361,Orta
+14253,Kaybedilmis,1,0.7948,Yüksek
+12651,Risk Altinda,1,0.6482,Orta
+17568,Kaybedilmis,1,0.8818,Yüksek
+14767,Kaybedilmis,1,0.7948,Yüksek
+18227,Potansiyel,1,0.5346,Orta
+13345,Kaybedilmis,1,0.6354,Orta
+14072,Kaybedilmis,1,0.8947,Yüksek
+16315,Kaybedilmis,1,0.6481,Orta
+14678,Kaybedilmis,1,0.8537,Yüksek
+17000,Kaybedilmis,1,0.7057,Yüksek
+15711,Kaybedilmis,1,0.8226,Yüksek
+17718,Potansiyel,1,0.5355,Orta
+13754,Potansiyel,1,0.4348,Orta
+16069,Kaybedilmis,1,0.7431,Yüksek
+17294,Kaybedilmis,1,0.878,Yüksek
+17104,Kaybedilmis,1,0.7476,Yüksek
+15780,Sampiyon,1,0.4648,Orta
+12943,Kaybedilmis,1,0.8156,Yüksek
+12436,Potansiyel,1,0.4102,Orta
+14008,Kaybedilmis,1,0.7448,Yüksek
+12361,Risk Altinda,1,0.543,Orta
+16402,Kaybedilmis,1,0.5574,Orta
+15683,Potansiyel,1,0.4022,Orta
+16647,Sampiyon,1,0.4226,Orta
+17407,Kaybedilmis,1,0.7228,Yüksek
+13190,Kaybedilmis,1,0.792,Yüksek
+16802,Kaybedilmis,1,0.8724,Yüksek
+15918,Sampiyon,1,0.4508,Orta
+17098,Risk Altinda,1,0.645,Orta
+17156,Kaybedilmis,1,0.7909,Yüksek
+14170,Risk Altinda,1,0.6475,Orta
+17678,Kaybedilmis,1,0.5401,Orta
+16675,Kaybedilmis,1,0.7145,Yüksek
+14377,Potansiyel,1,0.4682,Orta
+15016,Sampiyon,1,0.4049,Orta
+13433,Risk Altinda,1,0.7326,Yüksek
+16132,Kaybedilmis,1,0.8009,Yüksek
+12601,Sampiyon,1,0.3881,Orta
+12837,Potansiyel,1,0.4411,Orta
+13101,Sampiyon,1,0.4659,Orta
+13242,Sampiyon,1,0.3118,Düşük
+12573,Sampiyon,1,0.4623,Orta
+17547,Kaybedilmis,1,0.6461,Orta
+15922,Kaybedilmis,1,0.6803,Yüksek
+14942,Risk Altinda,1,0.6294,Orta
+14998,Sampiyon,1,0.3904,Orta
+16472,Kaybedilmis,1,0.6955,Yüksek
+12763,Potansiyel,1,0.4232,Orta
+15314,Sampiyon,1,0.4302,Orta
+18078,Sampiyon,1,0.4267,Orta
+16567,Potansiyel,1,0.4354,Orta
+16677,Kaybedilmis,1,0.6648,Yüksek
+14686,Risk Altinda,1,0.6153,Orta
+12945,Kaybedilmis,1,0.541,Orta
+13548,Potansiyel,1,0.3222,Düşük
+12998,Kaybedilmis,1,0.7259,Yüksek
+14605,Risk Altinda,1,0.5824,Orta
+17298,Sampiyon,1,0.2936,Düşük
+16763,Potansiyel,1,0.4457,Orta
+17958,Potansiyel,1,0.3548,Orta
+15646,Sampiyon,1,0.3447,Orta
+14142,Kaybedilmis,1,0.6225,Orta
+17926,Sampiyon,1,0.3146,Düşük
+17849,Sampiyon,1,0.3706,Orta
+17277,Potansiyel,1,0.4706,Orta
+16048,Risk Altinda,1,0.5694,Orta
+14450,Sampiyon,1,0.3344,Orta
+18218,Sampiyon,1,0.3984,Orta
+17770,Sampiyon,1,0.372,Orta
+13797,Kaybedilmis,1,0.6329,Orta
+13526,Kaybedilmis,1,0.8789,Yüksek
+13723,Sampiyon,1,0.3743,Orta
+17529,Kaybedilmis,1,0.8125,Yüksek
+14821,Risk Altinda,1,0.5011,Orta
+14679,Risk Altinda,1,0.5887,Orta
+14899,Kaybedilmis,1,0.7188,Yüksek
+15652,Sampiyon,1,0.2574,Düşük
+18071,Risk Altinda,1,0.4007,Orta
+13475,Sampiyon,1,0.3494,Orta
+12805,Risk Altinda,1,0.5725,Orta
+16419,Sampiyon,1,0.2455,Düşük
+17610,Risk Altinda,1,0.7001,Yüksek
+13360,Risk Altinda,1,0.6078,Orta
+13850,Potansiyel,1,0.4084,Orta
+15326,Risk Altinda,1,0.4764,Orta
+13240,Sampiyon,1,0.2232,Düşük
+15425,Risk Altinda,1,0.5592,Orta
+16176,Risk Altinda,1,0.5789,Orta
+14469,Risk Altinda,1,0.5471,Orta
+15456,Risk Altinda,1,0.3633,Orta
+15476,Risk Altinda,1,0.5308,Orta
+13814,Potansiyel,1,0.2612,Düşük
+16823,Sampiyon,1,0.3174,Düşük
+17969,Sampiyon,1,0.1742,Düşük
+14256,Risk Altinda,1,0.3773,Orta
+16795,Risk Altinda,1,0.5433,Orta
+17550,Sampiyon,1,0.2582,Düşük
+12754,Potansiyel,1,0.4117,Orta
+16400,Sampiyon,1,0.1804,Düşük
+13291,Sampiyon,1,0.2047,Düşük
+16045,Sampiyon,1,0.1994,Düşük
+16336,Risk Altinda,1,0.5572,Orta
+16636,Risk Altinda,1,0.5709,Orta
+17307,Risk Altinda,1,0.3973,Orta
+14025,Risk Altinda,1,0.5024,Orta
+13851,Sampiyon,1,0.1769,Düşük
+12625,Sampiyon,1,0.3456,Orta
+17409,Sampiyon,1,0.1992,Düşük
+17504,Sampiyon,1,0.1436,Düşük
+17448,Risk Altinda,1,0.1452,Düşük
+16537,Kaybedilmis,1,0.9665,Yüksek
+13913,Kaybedilmis,1,0.924,Yüksek
+12860,Kaybedilmis,1,0.9576,Yüksek
+14650,Kaybedilmis,1,0.9274,Yüksek
+13022,Kaybedilmis,1,0.8577,Yüksek
+12861,Kaybedilmis,1,0.9387,Yüksek
+13132,Kaybedilmis,1,0.7478,Yüksek
+16165,Kaybedilmis,1,0.8897,Yüksek
+13180,Kaybedilmis,1,0.9226,Yüksek
+14117,Potansiyel,1,0.6098,Orta
+15397,Kaybedilmis,1,0.7534,Yüksek
+15924,Kaybedilmis,1,0.9524,Yüksek
+16339,Kaybedilmis,1,0.7248,Yüksek
+17893,Potansiyel,1,0.6729,Yüksek
+18129,Potansiyel,1,0.6871,Yüksek
+17784,Kaybedilmis,1,0.898,Yüksek
+17117,Kaybedilmis,1,0.729,Yüksek
+13968,Kaybedilmis,1,0.8258,Yüksek
+16294,Kaybedilmis,1,0.8488,Yüksek
+16289,Kaybedilmis,1,0.8426,Yüksek
+16396,Kaybedilmis,1,0.8504,Yüksek
+12902,Kaybedilmis,1,0.6999,Yüksek
+17959,Kaybedilmis,1,0.9066,Yüksek
+12387,Kaybedilmis,1,0.8223,Yüksek
+13653,Kaybedilmis,1,0.8566,Yüksek
+13714,Kaybedilmis,1,0.8388,Yüksek
+13191,Kaybedilmis,1,0.9245,Yüksek
+17559,Kaybedilmis,1,0.8548,Yüksek
+17922,Kaybedilmis,1,0.8696,Yüksek
+14811,Kaybedilmis,1,0.7756,Yüksek
+17575,Kaybedilmis,1,0.9232,Yüksek
+16741,Kaybedilmis,1,0.9094,Yüksek
+15684,Risk Altinda,1,0.8599,Yüksek
+18054,Kaybedilmis,1,0.7836,Yüksek
+13072,Kaybedilmis,1,0.6804,Yüksek
+17215,Kaybedilmis,1,0.8225,Yüksek
+13766,Kaybedilmis,1,0.8429,Yüksek
+15412,Potansiyel,1,0.5664,Orta
+15909,Potansiyel,1,0.5835,Orta
+16112,Sampiyon,1,0.49,Orta
+17074,Kaybedilmis,1,0.8717,Yüksek
+16901,Kaybedilmis,1,0.9356,Yüksek
+17271,Kaybedilmis,1,0.9337,Yüksek
+18007,Kaybedilmis,1,0.7635,Yüksek
+14928,Kaybedilmis,1,0.9002,Yüksek
+15566,Kaybedilmis,1,0.7541,Yüksek
+15487,Kaybedilmis,1,0.9141,Yüksek
+13129,Kaybedilmis,1,0.7989,Yüksek
+15294,Kaybedilmis,1,0.7773,Yüksek
+14586,Kaybedilmis,1,0.6589,Orta
+16280,Kaybedilmis,1,0.9278,Yüksek
+13789,Kaybedilmis,1,0.7553,Yüksek
+15336,Kaybedilmis,1,0.7688,Yüksek
+15697,Kaybedilmis,1,0.9182,Yüksek
+14654,Kaybedilmis,1,0.9376,Yüksek
+15552,Potansiyel,1,0.572,Orta
+16845,Kaybedilmis,1,0.8928,Yüksek
+17626,Kaybedilmis,1,0.8818,Yüksek
+17558,Kaybedilmis,1,0.758,Yüksek
+17910,Kaybedilmis,1,0.9258,Yüksek
+13128,Kaybedilmis,1,0.9008,Yüksek
+13326,Kaybedilmis,1,0.7791,Yüksek
+15936,Kaybedilmis,1,0.7258,Yüksek
+15718,Kaybedilmis,1,0.8458,Yüksek
+17721,Kaybedilmis,1,0.907,Yüksek
+14749,Kaybedilmis,1,0.8067,Yüksek
+15308,Kaybedilmis,1,0.634,Orta
+13400,Kaybedilmis,1,0.867,Yüksek
+15873,Risk Altinda,1,0.7919,Yüksek
+16091,Potansiyel,1,0.4857,Orta
+14823,Sampiyon,1,0.499,Orta
+14832,Kaybedilmis,1,0.8864,Yüksek
+14196,Potansiyel,1,0.4429,Orta
+12869,Kaybedilmis,1,0.9084,Yüksek
+14203,Kaybedilmis,1,0.7447,Yüksek
+16044,Kaybedilmis,1,0.7726,Yüksek
+15519,Kaybedilmis,1,0.7135,Yüksek
+15085,Kaybedilmis,1,0.9236,Yüksek
+15334,Sampiyon,1,0.4601,Orta
+12796,Kaybedilmis,1,0.8865,Yüksek
+12547,Potansiyel,1,0.4875,Orta
+17171,Kaybedilmis,1,0.6102,Orta
+16868,Risk Altinda,1,0.6933,Yüksek
+13252,Kaybedilmis,1,0.7118,Yüksek
+16893,Kaybedilmis,1,0.6849,Yüksek
+18111,Kaybedilmis,1,0.8601,Yüksek
+16632,Kaybedilmis,1,0.7784,Yüksek
+13358,Kaybedilmis,1,0.6093,Orta
+17699,Kaybedilmis,1,0.7698,Yüksek
+16039,Kaybedilmis,1,0.7278,Yüksek
+14322,Risk Altinda,1,0.7032,Yüksek
+18176,Kaybedilmis,1,0.686,Yüksek
+12447,Potansiyel,1,0.5642,Orta
+15174,Kaybedilmis,1,0.6223,Orta
+12956,Risk Altinda,1,0.5743,Orta
+18191,Kaybedilmis,1,0.5506,Orta
+17443,Potansiyel,1,0.5825,Orta
+17122,Sampiyon,1,0.3626,Orta
+15959,Risk Altinda,1,0.8662,Yüksek
+15624,Sampiyon,1,0.3651,Orta
+15346,Risk Altinda,1,0.6026,Orta
+14611,Kaybedilmis,1,0.7167,Yüksek
+17507,Kaybedilmis,1,0.5423,Orta
+17035,Sampiyon,1,0.4927,Orta
+13776,Kaybedilmis,1,0.6977,Yüksek
+14169,Kaybedilmis,1,0.7114,Yüksek
+13444,Kaybedilmis,1,0.6554,Orta
+17380,Risk Altinda,1,0.6991,Yüksek
+15648,Potansiyel,1,0.4693,Orta
+16545,Potansiyel,1,0.42,Orta
+14699,Sampiyon,1,0.4446,Orta
+16309,Potansiyel,1,0.3632,Orta
+16269,Kaybedilmis,1,0.7403,Yüksek
+13441,Potansiyel,1,0.3558,Orta
+13057,Kaybedilmis,1,0.7579,Yüksek
+18275,Kaybedilmis,1,0.8063,Yüksek
+15092,Sampiyon,1,0.4459,Orta
+14513,Sampiyon,1,0.3048,Düşük
+15137,Kaybedilmis,1,0.7713,Yüksek
+13175,Kaybedilmis,1,0.7981,Yüksek
+14065,Risk Altinda,1,0.628,Orta
+14423,Sampiyon,1,0.4373,Orta
+12543,Kaybedilmis,1,0.7627,Yüksek
+15109,Sampiyon,1,0.4533,Orta
+13333,Kaybedilmis,1,0.6215,Orta
+12905,Kaybedilmis,1,0.803,Yüksek
+17362,Sampiyon,1,0.4007,Orta
+15887,Risk Altinda,1,0.6155,Orta
+17578,Sampiyon,1,0.3836,Orta
+13656,Sampiyon,1,0.3561,Orta
+14343,Risk Altinda,1,0.6195,Orta
+15069,Potansiyel,1,0.4871,Orta
+13368,Risk Altinda,1,0.446,Orta
+13393,Risk Altinda,1,0.7609,Yüksek
+15586,Risk Altinda,1,0.7773,Yüksek
+12742,Kaybedilmis,1,0.8685,Yüksek
+14430,Risk Altinda,1,0.7181,Yüksek
+16946,Risk Altinda,1,0.5491,Orta
+17342,Risk Altinda,1,0.5679,Orta
+13065,Risk Altinda,1,0.5485,Orta
+15400,Sampiyon,1,0.2295,Düşük
+16955,Sampiyon,1,0.3305,Orta
+12639,Potansiyel,1,0.4231,Orta
+16756,Sampiyon,1,0.3534,Orta
+16926,Risk Altinda,1,0.5286,Orta
+16314,Risk Altinda,1,0.5885,Orta
+15173,Risk Altinda,1,0.5028,Orta
+17179,Sampiyon,1,0.3144,Düşük
+16714,Sampiyon,1,0.3698,Orta
+13156,Kaybedilmis,1,0.5761,Orta
+13239,Risk Altinda,1,0.4064,Orta
+18085,Risk Altinda,1,0.4775,Orta
+13800,Kaybedilmis,1,0.4948,Orta
+12764,Kaybedilmis,1,0.6796,Yüksek
+12693,Sampiyon,1,0.2599,Düşük
+14304,Sampiyon,1,0.3955,Orta
+17695,Sampiyon,1,0.2788,Düşük
+14933,Risk Altinda,1,0.5999,Orta
+17642,Sampiyon,1,0.2609,Düşük
+15402,Sampiyon,1,0.2754,Düşük
+16725,Risk Altinda,1,0.3652,Orta
+14224,Sampiyon,1,0.21,Düşük
+16993,Kaybedilmis,1,0.6898,Yüksek
+16529,Sampiyon,1,0.3338,Orta
+16197,Risk Altinda,1,0.5806,Orta
+13696,Kaybedilmis,1,0.607,Orta
+12418,Sampiyon,1,0.2857,Düşük
+13663,Sampiyon,1,0.3081,Düşük
+14896,Sampiyon,1,0.2963,Düşük
+12501,Kaybedilmis,1,0.6912,Yüksek
+15015,Risk Altinda,1,0.5374,Orta
+16883,Sampiyon,1,0.1662,Düşük
+12986,Risk Altinda,1,0.4591,Orta
+12982,Sampiyon,1,0.3117,Düşük
+13205,Kaybedilmis,1,0.7738,Yüksek
+15100,Risk Altinda,1,0.4187,Orta
+13963,Risk Altinda,1,0.3094,Düşük
+15095,Sampiyon,1,0.1714,Düşük
+17876,Risk Altinda,1,0.5686,Orta
+14364,Sampiyon,1,0.1888,Düşük
+17646,Sampiyon,1,0.239,Düşük
+14154,Sampiyon,1,0.2483,Düşük
+17085,Sampiyon,1,0.0839,Düşük
+13869,Sampiyon,1,0.157,Düşük
+14091,Kaybedilmis,1,0.9166,Yüksek
+15768,Sampiyon,1,0.0598,Düşük
+15040,Kaybedilmis,1,0.9649,Yüksek
+17129,Kaybedilmis,1,0.9271,Yüksek
+15940,Kaybedilmis,1,0.8537,Yüksek
+13906,Kaybedilmis,1,0.8771,Yüksek
+15250,Kaybedilmis,1,0.9373,Yüksek
+13841,Potansiyel,1,0.7251,Yüksek
+18086,Kaybedilmis,1,0.7481,Yüksek
+13829,Kaybedilmis,1,0.8457,Yüksek
+15583,Kaybedilmis,1,0.8052,Yüksek
+14374,Kaybedilmis,1,0.896,Yüksek
+14033,Kaybedilmis,1,0.8964,Yüksek
+16963,Potansiyel,1,0.6359,Orta
+14457,Kaybedilmis,1,0.7437,Yüksek
+17933,Kaybedilmis,1,0.9211,Yüksek
+13794,Kaybedilmis,1,0.892,Yüksek
+14340,Potansiyel,1,0.6536,Orta
+13144,Kaybedilmis,1,0.7343,Yüksek
+17982,Kaybedilmis,1,0.9335,Yüksek
+13839,Kaybedilmis,1,0.8551,Yüksek
+13457,Kaybedilmis,1,0.9301,Yüksek
+14845,Kaybedilmis,1,0.8984,Yüksek
+16371,Kaybedilmis,1,0.8271,Yüksek
+14822,Kaybedilmis,1,0.8517,Yüksek
+18200,Potansiyel,1,0.5188,Orta
+16312,Kaybedilmis,1,0.8066,Yüksek
+16599,Kaybedilmis,1,0.786,Yüksek
+16144,Potansiyel,1,0.6538,Orta
+13746,Kaybedilmis,1,0.7971,Yüksek
+17574,Potansiyel,1,0.6487,Orta
+14617,Kaybedilmis,1,0.7644,Yüksek
+13284,Kaybedilmis,1,0.7228,Yüksek
+14602,Kaybedilmis,1,0.9137,Yüksek
+12848,Kaybedilmis,1,0.9235,Yüksek
+16587,Potansiyel,1,0.6323,Orta
+17743,Kaybedilmis,1,0.8058,Yüksek
+12392,Kaybedilmis,1,0.8883,Yüksek
+17993,Kaybedilmis,1,0.8917,Yüksek
+12732,Potansiyel,1,0.5883,Orta
+15457,Kaybedilmis,1,0.6477,Orta
+14458,Kaybedilmis,1,0.7538,Yüksek
+17981,Kaybedilmis,1,0.7763,Yüksek
+12663,Kaybedilmis,1,0.905,Yüksek
+14774,Kaybedilmis,1,0.8519,Yüksek
+17009,Kaybedilmis,1,0.8639,Yüksek
+12563,Kaybedilmis,1,0.7637,Yüksek
+16453,Kaybedilmis,1,0.8452,Yüksek
+16908,Kaybedilmis,1,0.9327,Yüksek
+15923,Kaybedilmis,1,0.7424,Yüksek
+16911,Kaybedilmis,1,0.8968,Yüksek
+16502,Kaybedilmis,1,0.8832,Yüksek
+13121,Kaybedilmis,1,0.6456,Orta
+15928,Kaybedilmis,1,0.901,Yüksek
+13708,Kaybedilmis,1,0.6387,Orta
+15609,Potansiyel,1,0.5494,Orta
+12351,Kaybedilmis,1,0.7243,Yüksek
+13667,Potansiyel,1,0.4989,Orta
+15893,Kaybedilmis,1,0.8124,Yüksek
+17077,Kaybedilmis,1,0.8658,Yüksek
+13628,Kaybedilmis,1,0.9063,Yüksek
+12898,Kaybedilmis,1,0.7771,Yüksek
+16582,Potansiyel,1,0.4781,Orta
+17689,Kaybedilmis,1,0.7247,Yüksek
+18253,Kaybedilmis,1,0.8926,Yüksek
+15770,Kaybedilmis,1,0.8785,Yüksek
+13834,Kaybedilmis,1,0.8583,Yüksek
+15130,Potansiyel,1,0.5322,Orta
+13482,Potansiyel,1,0.5643,Orta
+15282,Kaybedilmis,1,0.8625,Yüksek
+13887,Potansiyel,1,0.5489,Orta
+17252,Potansiyel,1,0.427,Orta
+18003,Kaybedilmis,1,0.7224,Yüksek
+18208,Kaybedilmis,1,0.8517,Yüksek
+14886,Potansiyel,1,0.6092,Orta
+13197,Kaybedilmis,1,0.8725,Yüksek
+14779,Risk Altinda,1,0.5917,Orta
+13896,Kaybedilmis,1,0.8786,Yüksek
+12741,Kaybedilmis,1,0.8215,Yüksek
+15960,Risk Altinda,1,0.6647,Yüksek
+15935,Potansiyel,1,0.5527,Orta
+15968,Kaybedilmis,1,0.7245,Yüksek
+15217,Kaybedilmis,1,0.8449,Yüksek
+15230,Potansiyel,1,0.5498,Orta
+15859,Kaybedilmis,1,0.7582,Yüksek
+17070,Potansiyel,1,0.4174,Orta
+18100,Kaybedilmis,1,0.8326,Yüksek
+14663,Kaybedilmis,1,0.7199,Yüksek
+16829,Potansiyel,1,0.4459,Orta
+13642,Sampiyon,1,0.4774,Orta
+16421,Risk Altinda,1,0.6497,Orta
+14002,Potansiyel,1,0.4184,Orta
+17524,Risk Altinda,1,0.6339,Orta
+16576,Kaybedilmis,1,0.7125,Yüksek
+16060,Risk Altinda,1,0.6703,Yüksek
+15650,Kaybedilmis,1,0.7893,Yüksek
+15198,Sampiyon,1,0.3293,Düşük
+15920,Sampiyon,1,0.3738,Orta
+12816,Potansiyel,1,0.3943,Orta
+12859,Kaybedilmis,1,0.7667,Yüksek
+18262,Sampiyon,1,0.4019,Orta
+13472,Kaybedilmis,1,0.7404,Yüksek
+13684,Risk Altinda,1,0.5346,Orta
+17845,Risk Altinda,1,0.7787,Yüksek
+16922,Kaybedilmis,1,0.8397,Yüksek
+17209,Risk Altinda,1,0.8474,Yüksek
+15362,Kaybedilmis,1,0.7165,Yüksek
+17639,Risk Altinda,1,0.5023,Orta
+12575,Kaybedilmis,1,0.7555,Yüksek
+16792,Risk Altinda,1,0.5232,Orta
+16158,Risk Altinda,1,0.7198,Yüksek
+16534,Kaybedilmis,1,0.8686,Yüksek
+12365,Kaybedilmis,1,0.5579,Orta
+13398,Potansiyel,1,0.4532,Orta
+18271,Kaybedilmis,1,0.8265,Yüksek
+15880,Kaybedilmis,1,0.6739,Yüksek
+12817,Kaybedilmis,1,0.5483,Orta
+17756,Risk Altinda,1,0.6296,Orta
+16075,Kaybedilmis,1,0.747,Yüksek
+15462,Sampiyon,1,0.3147,Düşük
+15420,Risk Altinda,1,0.6486,Orta
+18190,Sampiyon,1,0.4053,Orta
+16155,Risk Altinda,1,0.5924,Orta
+16952,Sampiyon,1,0.3159,Düşük
+12797,Kaybedilmis,1,0.6179,Orta
+16958,Kaybedilmis,1,0.7418,Yüksek
+17880,Risk Altinda,1,0.5996,Orta
+17167,Risk Altinda,1,0.6104,Orta
+17968,Risk Altinda,1,0.5833,Orta
+17020,Kaybedilmis,1,0.7818,Yüksek
+16109,Sampiyon,1,0.4403,Orta
+13261,Kaybedilmis,1,0.5205,Orta
+14350,Risk Altinda,1,0.4965,Orta
+12525,Kaybedilmis,1,0.7284,Yüksek
+15165,Kaybedilmis,1,0.6769,Yüksek
+14460,Sampiyon,1,0.2612,Düşük
+17492,Sampiyon,1,0.4589,Orta
+13744,Potansiyel,1,0.3342,Orta
+14693,Risk Altinda,1,0.4151,Orta
+17021,Risk Altinda,1,0.6264,Orta
+18060,Kaybedilmis,1,0.6488,Orta
+17239,Risk Altinda,1,0.5002,Orta
+14512,Sampiyon,1,0.3332,Orta
+12866,Kaybedilmis,1,0.5042,Orta
+13019,Risk Altinda,1,0.5337,Orta
+13863,Sampiyon,1,0.4296,Orta
+17531,Sampiyon,1,0.3748,Orta
+17142,Sampiyon,1,0.4184,Orta
+15108,Sampiyon,1,0.3487,Orta
+16300,Risk Altinda,1,0.6333,Orta
+17438,Sampiyon,1,0.4117,Orta
+12389,Kaybedilmis,1,0.6159,Orta
+16727,Risk Altinda,1,0.5254,Orta
+13583,Potansiyel,1,0.3838,Orta
+16037,Risk Altinda,1,0.4216,Orta
+12870,Kaybedilmis,1,0.5632,Orta
+12911,Kaybedilmis,1,0.8108,Yüksek
+15732,Sampiyon,1,0.3022,Düşük
+14245,Potansiyel,1,0.417,Orta
+16654,Sampiyon,1,0.2598,Düşük
+18151,Sampiyon,1,0.2625,Düşük
+14492,Risk Altinda,1,0.5378,Orta
+16619,Risk Altinda,1,0.4138,Orta
+13753,Risk Altinda,1,0.4333,Orta
+15638,Risk Altinda,1,0.4712,Orta
+15946,Risk Altinda,1,0.6526,Orta
+17113,Risk Altinda,1,0.6782,Yüksek
+13085,Sampiyon,1,0.2462,Düşük
+13338,Sampiyon,1,0.2972,Düşük
+13799,Sampiyon,1,0.1951,Düşük
+14161,Sampiyon,1,0.2728,Düşük
+17774,Sampiyon,1,0.1792,Düşük
+13848,Sampiyon,1,0.1827,Düşük
+12857,Sampiyon,1,0.2933,Düşük
+13446,Risk Altinda,1,0.4616,Orta
+17138,Risk Altinda,1,0.328,Düşük
+18093,Sampiyon,1,0.1717,Düşük
+16125,Risk Altinda,1,0.3269,Düşük
+12916,Sampiyon,1,0.198,Düşük
+17406,Risk Altinda,1,0.2858,Düşük
+12422,Sampiyon,1,0.1099,Düşük
+13593,Sampiyon,1,0.133,Düşük
+16320,Sampiyon,1,0.2384,Düşük
+14105,Sampiyon,1,0.3033,Düşük
+13082,Sampiyon,1,0.1078,Düşük
+12758,Sampiyon,1,0.1818,Düşük
+14134,Risk Altinda,1,0.2751,Düşük
+15760,Kaybedilmis,1,0.9504,Yüksek
+16162,Potansiyel,1,0.799,Yüksek
+17246,Kaybedilmis,1,0.926,Yüksek
+17916,Kaybedilmis,1,0.9383,Yüksek
+16349,Kaybedilmis,1,0.7904,Yüksek
+13391,Potansiyel,1,0.7124,Yüksek
+16459,Kaybedilmis,1,0.9595,Yüksek
+14613,Kaybedilmis,1,0.9414,Yüksek
+17336,Kaybedilmis,1,0.8741,Yüksek
+14347,Kaybedilmis,1,0.9541,Yüksek
+12774,Kaybedilmis,1,0.9141,Yüksek
+17328,Kaybedilmis,1,0.9369,Yüksek
+15779,Kaybedilmis,1,0.8452,Yüksek
+17847,Kaybedilmis,1,0.8649,Yüksek
+13586,Kaybedilmis,1,0.879,Yüksek
+17826,Kaybedilmis,1,0.7886,Yüksek
+15283,Risk Altinda,1,0.7738,Yüksek
+17390,Kaybedilmis,1,0.8144,Yüksek
+17946,Potansiyel,1,0.6365,Orta
+12959,Kaybedilmis,1,0.8555,Yüksek
+15226,Kaybedilmis,1,0.7214,Yüksek
+17698,Kaybedilmis,1,0.6866,Yüksek
+15733,Kaybedilmis,1,0.6957,Yüksek
+14536,Kaybedilmis,1,0.6848,Yüksek
+13618,Potansiyel,1,0.5989,Orta
+12686,Kaybedilmis,1,0.7708,Yüksek
+13826,Potansiyel,1,0.5796,Orta
+12927,Kaybedilmis,1,0.7777,Yüksek
+13133,Kaybedilmis,1,0.6478,Orta
+15459,Kaybedilmis,1,0.7827,Yüksek
+17670,Potansiyel,1,0.6225,Orta
+14519,Kaybedilmis,1,0.9172,Yüksek
+15925,Potansiyel,1,0.5888,Orta
+16487,Kaybedilmis,1,0.8673,Yüksek
+13423,Kaybedilmis,1,0.7971,Yüksek
+15591,Risk Altinda,1,0.8606,Yüksek
+18114,Kaybedilmis,1,0.6776,Yüksek
+14718,Kaybedilmis,1,0.7797,Yüksek
+14314,Potansiyel,1,0.4646,Orta
+18213,Potansiyel,1,0.6217,Orta
+13114,Kaybedilmis,1,0.9316,Yüksek
+13088,Kaybedilmis,1,0.7853,Yüksek
+13608,Kaybedilmis,1,0.8628,Yüksek
+13275,Kaybedilmis,1,0.7322,Yüksek
+15231,Kaybedilmis,1,0.8984,Yüksek
+16089,Kaybedilmis,1,0.7261,Yüksek
+15662,Kaybedilmis,1,0.9034,Yüksek
+13508,Potansiyel,1,0.593,Orta
+17927,Kaybedilmis,1,0.9216,Yüksek
+14835,Kaybedilmis,1,0.8234,Yüksek
+17551,Kaybedilmis,1,0.7179,Yüksek
+13932,Kaybedilmis,1,0.662,Yüksek
+15454,Kaybedilmis,1,0.6991,Yüksek
+13905,Kaybedilmis,1,0.9242,Yüksek
+18070,Kaybedilmis,1,0.9025,Yüksek
+14991,Kaybedilmis,1,0.7762,Yüksek
+16761,Potansiyel,1,0.4577,Orta
+15682,Kaybedilmis,1,0.86,Yüksek
+15869,Risk Altinda,1,0.6016,Orta
+17607,Kaybedilmis,1,0.7275,Yüksek
+17542,Risk Altinda,1,0.5886,Orta
+14989,Kaybedilmis,1,0.8972,Yüksek
+16990,Potansiyel,1,0.5434,Orta
+12715,Potansiyel,1,0.4694,Orta
+12845,Risk Altinda,1,0.5609,Orta
+15595,Kaybedilmis,1,0.811,Yüksek
+17748,Kaybedilmis,1,0.8337,Yüksek
+17536,Sampiyon,1,0.4786,Orta
+12899,Kaybedilmis,1,0.7526,Yüksek
+15477,Kaybedilmis,1,0.8977,Yüksek
+12973,Kaybedilmis,1,0.7499,Yüksek
+14706,Kaybedilmis,1,0.8824,Yüksek
+15386,Potansiyel,1,0.5282,Orta
+14358,Kaybedilmis,1,0.7001,Yüksek
+17168,Kaybedilmis,1,0.813,Yüksek
+15037,Kaybedilmis,1,0.688,Yüksek
+15342,Potansiyel,1,0.4647,Orta
+12974,Potansiyel,1,0.5031,Orta
+13686,Potansiyel,1,0.4793,Orta
+12593,Potansiyel,1,0.4087,Orta
+16541,Kaybedilmis,1,0.9177,Yüksek
+13703,Kaybedilmis,1,0.6317,Orta
+15966,Kaybedilmis,1,0.7692,Yüksek
+13413,Risk Altinda,1,0.8357,Yüksek
+15461,Kaybedilmis,1,0.7553,Yüksek
+18222,Potansiyel,1,0.4063,Orta
+14010,Kaybedilmis,1,0.836,Yüksek
+15961,Kaybedilmis,1,0.7111,Yüksek
+18284,Kaybedilmis,1,0.755,Yüksek
+13194,Potansiyel,1,0.4334,Orta
+17996,Risk Altinda,1,0.6704,Yüksek
+12443,Kaybedilmis,1,0.925,Yüksek
+13733,Kaybedilmis,1,0.7084,Yüksek
+17823,Kaybedilmis,1,0.7201,Yüksek
+16820,Potansiyel,1,0.4016,Orta
+15881,Risk Altinda,1,0.5723,Orta
+14311,Potansiyel,1,0.5317,Orta
+15891,Potansiyel,1,0.5517,Orta
+12988,Kaybedilmis,1,0.6194,Orta
+15917,Sampiyon,1,0.4814,Orta
+15588,Kaybedilmis,1,0.8915,Yüksek
+17970,Potansiyel,1,0.5403,Orta
+17745,Kaybedilmis,1,0.7476,Yüksek
+14254,Kaybedilmis,1,0.7457,Yüksek
+13008,Kaybedilmis,1,0.5845,Orta
+13493,Kaybedilmis,1,0.573,Orta
+17134,Sampiyon,1,0.3561,Orta
+13951,Potansiyel,1,0.4205,Orta
+14182,Risk Altinda,1,0.6857,Yüksek
+14563,Kaybedilmis,1,0.7687,Yüksek
+15257,Kaybedilmis,1,0.5528,Orta
+17976,Kaybedilmis,1,0.6845,Yüksek
+17834,Kaybedilmis,1,0.6788,Yüksek
+14413,Risk Altinda,1,0.5877,Orta
+13745,Potansiyel,1,0.4085,Orta
+17801,Risk Altinda,1,0.6883,Yüksek
+13720,Sampiyon,1,0.3292,Düşük
+18247,Risk Altinda,1,0.642,Orta
+16798,Risk Altinda,1,0.7749,Yüksek
+17349,Sampiyon,1,0.3737,Orta
+17358,Risk Altinda,1,0.5,Orta
+17176,Sampiyon,1,0.4241,Orta
+15180,Risk Altinda,1,0.5985,Orta
+14969,Kaybedilmis,1,0.8973,Yüksek
+12745,Kaybedilmis,1,0.7096,Yüksek
+15177,Kaybedilmis,1,0.7281,Yüksek
+12675,Kaybedilmis,1,0.776,Yüksek
+17544,Risk Altinda,1,0.6196,Orta
+13559,Kaybedilmis,1,0.7459,Yüksek
+15508,Sampiyon,1,0.3656,Orta
+15771,Risk Altinda,1,0.7967,Yüksek
+16287,Sampiyon,1,0.3504,Orta
+16435,Risk Altinda,1,0.7372,Yüksek
+17860,Risk Altinda,1,0.5641,Orta
+12652,Kaybedilmis,1,0.5958,Orta
+16787,Risk Altinda,1,0.5969,Orta
+12486,Kaybedilmis,1,0.7189,Yüksek
+16991,Kaybedilmis,1,0.7197,Yüksek
+13775,Kaybedilmis,1,0.8432,Yüksek
+12580,Potansiyel,1,0.4738,Orta
+14734,Risk Altinda,1,0.6384,Orta
+12373,Kaybedilmis,1,0.5515,Orta
+12769,Potansiyel,1,0.5262,Orta
+16306,Sampiyon,1,0.3609,Orta
+16292,Sampiyon,1,0.2904,Düşük
+15441,Risk Altinda,1,0.5879,Orta
+12402,Risk Altinda,1,0.5161,Orta
+15439,Risk Altinda,1,0.5874,Orta
+15171,Kaybedilmis,1,0.6452,Orta
+16282,Risk Altinda,1,0.5433,Orta
+12717,Potansiyel,1,0.3353,Orta
+16586,Sampiyon,1,0.4381,Orta
+18074,Kaybedilmis,1,0.5819,Orta
+17454,Sampiyon,1,0.3004,Düşük
+15149,Sampiyon,1,0.2866,Düşük
+15279,Risk Altinda,1,0.5022,Orta
+14885,Sampiyon,1,0.3205,Düşük
+16801,Sampiyon,1,0.3211,Düşük
+15167,Risk Altinda,1,0.4726,Orta
+14831,Risk Altinda,1,0.8262,Yüksek
+14643,Sampiyon,1,0.3131,Düşük
+13648,Risk Altinda,1,0.5002,Orta
+14327,Sampiyon,1,0.286,Düşük
+15885,Sampiyon,1,0.1788,Düşük
+16698,Potansiyel,1,0.4282,Orta
+16331,Risk Altinda,1,0.5683,Orta
+12975,Risk Altinda,1,0.5389,Orta
+16004,Risk Altinda,1,0.6032,Orta
+18239,Sampiyon,1,0.3274,Düşük
+13888,Sampiyon,1,0.2345,Düşük
+14414,Sampiyon,1,0.2007,Düşük
+14431,Risk Altinda,1,0.4381,Orta
+12671,Kaybedilmis,1,0.9047,Yüksek
+13330,Sampiyon,1,0.2092,Düşük
+16755,Sampiyon,1,0.2131,Düşük
+15235,Sampiyon,1,0.1967,Düşük
+15265,Sampiyon,1,0.2901,Düşük
+15222,Risk Altinda,1,0.3333,Orta
+12853,Sampiyon,1,0.1799,Düşük
+14465,Sampiyon,1,0.2616,Düşük
+12917,Sampiyon,1,0.2189,Düşük
+12510,Sampiyon,1,0.2052,Düşük
+14442,Sampiyon,1,0.2779,Düşük
+14210,Sampiyon,1,0.1197,Düşük
+18178,Sampiyon,1,0.1539,Düşük
+14855,Sampiyon,1,0.1939,Düşük
+15413,Risk Altinda,1,0.7441,Yüksek
+15581,Sampiyon,1,0.0364,Düşük
+13027,Sampiyon,1,0.0969,Düşük
+15098,Sampiyon,1,0.9387,Yüksek
+16548,Kaybedilmis,1,0.9431,Yüksek
+13120,Potansiyel,1,0.8045,Yüksek
+17533,Kaybedilmis,1,0.8865,Yüksek
+14993,Kaybedilmis,1,0.9364,Yüksek
+14266,Kaybedilmis,1,0.8852,Yüksek
+17599,Kaybedilmis,1,0.8954,Yüksek
+12496,Kaybedilmis,1,0.9421,Yüksek
+13130,Potansiyel,1,0.617,Orta
+14559,Kaybedilmis,1,0.8358,Yüksek
+14090,Kaybedilmis,1,0.7904,Yüksek
+16028,Kaybedilmis,1,0.9205,Yüksek
+17763,Risk Altinda,1,0.7113,Yüksek
+14833,Kaybedilmis,1,0.8824,Yüksek
+13011,Kaybedilmis,1,0.807,Yüksek
+13580,Kaybedilmis,1,0.8337,Yüksek
+16064,Kaybedilmis,1,0.9478,Yüksek
+17887,Potansiyel,1,0.5933,Orta
+18124,Kaybedilmis,1,0.8618,Yüksek
+14668,Kaybedilmis,1,0.8441,Yüksek
+14632,Kaybedilmis,1,0.7027,Yüksek
+14721,Kaybedilmis,1,0.8006,Yüksek
+14259,Potansiyel,1,0.5788,Orta
+13084,Kaybedilmis,1,0.8707,Yüksek
+14076,Potansiyel,1,0.5961,Orta
+16925,Kaybedilmis,1,0.8804,Yüksek
+15892,Kaybedilmis,1,0.9308,Yüksek
+12555,Kaybedilmis,1,0.939,Yüksek
+13076,Kaybedilmis,1,0.8477,Yüksek
+16483,Potansiyel,1,0.6438,Orta
+12636,Kaybedilmis,1,0.9471,Yüksek
+15902,Kaybedilmis,1,0.7877,Yüksek
+13578,Kaybedilmis,1,0.8056,Yüksek
+17751,Kaybedilmis,1,0.8039,Yüksek
+15534,Kaybedilmis,1,0.9359,Yüksek
+14955,Kaybedilmis,1,0.9448,Yüksek
+16663,Kaybedilmis,1,0.9407,Yüksek
+13903,Kaybedilmis,1,0.7868,Yüksek
+18107,Kaybedilmis,1,0.8223,Yüksek
+17983,Kaybedilmis,1,0.7877,Yüksek
+16403,Kaybedilmis,1,0.7163,Yüksek
+14812,Kaybedilmis,1,0.8993,Yüksek
+18020,Kaybedilmis,1,0.87,Yüksek
+15729,Sampiyon,1,0.5924,Orta
+16299,Kaybedilmis,1,0.8369,Yüksek
+17184,Kaybedilmis,1,0.8688,Yüksek
+12416,Kaybedilmis,1,0.9198,Yüksek
+15319,Kaybedilmis,1,0.68,Yüksek
+15212,Potansiyel,1,0.6182,Orta
+14271,Potansiyel,1,0.6026,Orta
+16562,Kaybedilmis,1,0.828,Yüksek
+17877,Potansiyel,1,0.5527,Orta
+14325,Kaybedilmis,1,0.8759,Yüksek
+13943,Kaybedilmis,1,0.8727,Yüksek
+16976,Kaybedilmis,1,0.646,Orta
+13825,Kaybedilmis,1,0.8854,Yüksek
+15019,Kaybedilmis,1,0.6488,Orta
+13080,Sampiyon,1,0.5067,Orta
+15338,Kaybedilmis,1,0.9118,Yüksek
+13909,Kaybedilmis,1,0.7607,Yüksek
+12864,Potansiyel,1,0.4747,Orta
+16050,Sampiyon,1,0.5029,Orta
+18165,Potansiyel,1,0.5474,Orta
+14783,Kaybedilmis,1,0.907,Yüksek
+13315,Kaybedilmis,1,0.9099,Yüksek
+15188,Kaybedilmis,1,0.9224,Yüksek
+12807,Kaybedilmis,1,0.7389,Yüksek
+18199,Kaybedilmis,1,0.9086,Yüksek
+12411,Kaybedilmis,1,0.7658,Yüksek
+17795,Potansiyel,1,0.5025,Orta
+16263,Kaybedilmis,1,0.7642,Yüksek
+14122,Risk Altinda,1,0.7206,Yüksek
+14200,Kaybedilmis,1,0.8756,Yüksek
+12499,Kaybedilmis,1,0.8532,Yüksek
+17617,Kaybedilmis,1,0.8448,Yüksek
+17789,Kaybedilmis,1,0.5987,Orta
+15501,Kaybedilmis,1,0.7174,Yüksek
+15446,Risk Altinda,1,0.6707,Yüksek
+16815,Kaybedilmis,1,0.7518,Yüksek
+18050,Kaybedilmis,1,0.6745,Yüksek
+17662,Kaybedilmis,1,0.8777,Yüksek
+13672,Kaybedilmis,1,0.6026,Orta
+18128,Kaybedilmis,1,0.8331,Yüksek
+17103,Kaybedilmis,1,0.9135,Yüksek
+14877,Kaybedilmis,1,0.719,Yüksek
+16481,Kaybedilmis,1,0.8985,Yüksek
+15138,Kaybedilmis,1,0.7207,Yüksek
+13885,Potansiyel,1,0.4802,Orta
+12810,Kaybedilmis,1,0.7927,Yüksek
+16935,Risk Altinda,1,0.6531,Orta
+16142,Potansiyel,1,0.5675,Orta
+16031,Potansiyel,1,0.362,Orta
+17016,Kaybedilmis,1,0.8492,Yüksek
+13677,Kaybedilmis,1,0.6904,Yüksek
+17665,Kaybedilmis,1,0.7919,Yüksek
+18039,Risk Altinda,1,0.6275,Orta
+16001,Kaybedilmis,1,0.7008,Yüksek
+15191,Risk Altinda,1,0.7201,Yüksek
+17815,Kaybedilmis,1,0.7108,Yüksek
+14417,Kaybedilmis,1,0.7062,Yüksek
+16116,Potansiyel,1,0.5229,Orta
+16844,Kaybedilmis,1,0.8174,Yüksek
+13369,Kaybedilmis,1,0.6835,Yüksek
+16193,Potansiyel,1,0.5075,Orta
+14024,Potansiyel,1,0.3731,Orta
+17963,Risk Altinda,1,0.7082,Yüksek
+16117,Sampiyon,1,0.4392,Orta
+16428,Risk Altinda,1,0.667,Yüksek
+14425,Risk Altinda,1,0.6834,Yüksek
+13864,Kaybedilmis,1,0.6912,Yüksek
+13474,Potansiyel,1,0.4863,Orta
+18121,Potansiyel,1,0.4057,Orta
+17874,Sampiyon,1,0.3949,Orta
+17935,Sampiyon,1,0.3381,Orta
+12450,Sampiyon,1,0.4195,Orta
+14398,Kaybedilmis,1,0.6719,Yüksek
+14026,Kaybedilmis,1,0.7383,Yüksek
+18163,Kaybedilmis,1,0.8459,Yüksek
+12537,Kaybedilmis,1,0.7186,Yüksek
+14302,Risk Altinda,1,0.6741,Yüksek
+16447,Sampiyon,1,0.3654,Orta
+16972,Kaybedilmis,1,0.6475,Orta
+15396,Potansiyel,1,0.3698,Orta
+13045,Potansiyel,1,0.333,Orta
+17251,Risk Altinda,1,0.5988,Orta
+14890,Sampiyon,1,0.4801,Orta
+12792,Kaybedilmis,1,0.5008,Orta
+13339,Potansiyel,1,0.4937,Orta
+14176,Risk Altinda,1,0.4887,Orta
+16975,Risk Altinda,1,0.6553,Orta
+13288,Risk Altinda,1,0.6388,Orta
+14924,Sampiyon,1,0.4659,Orta
+13465,Kaybedilmis,1,0.6974,Yüksek
+14615,Risk Altinda,1,0.5959,Orta
+16661,Risk Altinda,1,0.732,Yüksek
+15363,Kaybedilmis,1,0.6063,Orta
+14510,Risk Altinda,1,0.6033,Orta
+16572,Sampiyon,1,0.3335,Orta
+13039,Risk Altinda,1,0.7853,Yüksek
+14932,Kaybedilmis,1,0.6374,Orta
+13235,Potansiyel,1,0.5011,Orta
+14248,Risk Altinda,1,0.5249,Orta
+17869,Sampiyon,1,0.2673,Düşük
+15003,Risk Altinda,1,0.6457,Orta
+17854,Sampiyon,1,0.3517,Orta
+12801,Kaybedilmis,1,0.7953,Yüksek
+14352,Sampiyon,1,0.3494,Orta
+15546,Kaybedilmis,1,0.8158,Yüksek
+16223,Kaybedilmis,1,0.6016,Orta
+17622,Kaybedilmis,1,0.7924,Yüksek
+14375,Sampiyon,1,0.3898,Orta
+15879,Risk Altinda,1,0.5947,Orta
+15210,Sampiyon,1,0.4162,Orta
+13395,Potansiyel,1,0.3815,Orta
+15259,Risk Altinda,1,0.7147,Yüksek
+18193,Sampiyon,1,0.3589,Orta
+15377,Risk Altinda,1,0.5759,Orta
+16842,Sampiyon,1,0.3001,Düşük
+16608,Kaybedilmis,1,0.6863,Yüksek
+18286,Kaybedilmis,1,0.7063,Yüksek
+13328,Kaybedilmis,1,0.6448,Orta
+14847,Sampiyon,1,0.3447,Orta
+16854,Kaybedilmis,1,0.6498,Orta
+15223,Sampiyon,1,0.382,Orta
+15876,Kaybedilmis,1,0.6424,Orta
+18196,Sampiyon,1,0.2705,Düşük
+14136,Risk Altinda,1,0.5411,Orta
+12932,Risk Altinda,1,0.6457,Orta
+15133,Sampiyon,1,0.2716,Düşük
+13889,Sampiyon,1,0.2265,Düşük
+12585,Potansiyel,1,0.4807,Orta
+14472,Sampiyon,1,0.2056,Düşük
+16077,Kaybedilmis,1,0.8813,Yüksek
+13280,Sampiyon,1,0.2287,Düşük
+16812,Risk Altinda,1,0.5067,Orta
+16520,Sampiyon,1,0.2917,Düşük
+15797,Sampiyon,1,0.2274,Düşük
+16163,Sampiyon,1,0.3251,Düşük
+15596,Sampiyon,1,0.1787,Düşük
+13214,Risk Altinda,1,0.484,Orta
+13135,Potansiyel,1,0.4522,Orta
+12377,Risk Altinda,1,0.4619,Orta
+16503,Sampiyon,1,0.1696,Düşük
+12840,Sampiyon,1,0.2203,Düşük
+14685,Risk Altinda,1,0.6413,Orta
+17400,Sampiyon,1,0.191,Düşük
+12688,Potansiyel,1,0.7551,Yüksek
+13659,Sampiyon,1,0.1988,Düşük
+16546,Risk Altinda,1,0.3785,Orta
+13902,Risk Altinda,1,0.9312,Yüksek
+13093,Risk Altinda,1,0.0495,Düşük
+17850,Risk Altinda,1,0.0002,Düşük
+14900,Kaybedilmis,1,0.9481,Yüksek
+15575,Kaybedilmis,1,0.9529,Yüksek
+16941,Kaybedilmis,1,0.9488,Yüksek
+16219,Kaybedilmis,1,0.913,Yüksek
+15698,Kaybedilmis,1,0.9443,Yüksek
+16530,Kaybedilmis,1,0.9523,Yüksek
+16786,Kaybedilmis,1,0.8722,Yüksek
+15375,Kaybedilmis,1,0.9516,Yüksek
+13303,Kaybedilmis,1,0.851,Yüksek
+13380,Kaybedilmis,1,0.8693,Yüksek
+14906,Kaybedilmis,1,0.8707,Yüksek
+12506,Potansiyel,1,0.7238,Yüksek
+18032,Kaybedilmis,1,0.8003,Yüksek
+14190,Kaybedilmis,1,0.9452,Yüksek
+14435,Kaybedilmis,1,0.8826,Yüksek
+16831,Kaybedilmis,1,0.9065,Yüksek
+17741,Kaybedilmis,1,0.8186,Yüksek
+14787,Kaybedilmis,1,0.8586,Yüksek
+13620,Kaybedilmis,1,0.8795,Yüksek
+14874,Kaybedilmis,1,0.8858,Yüksek
+15927,Kaybedilmis,1,0.9208,Yüksek
+14187,Kaybedilmis,1,0.8543,Yüksek
+12773,Kaybedilmis,1,0.9149,Yüksek
+13912,Kaybedilmis,1,0.8247,Yüksek
+13119,Kaybedilmis,1,0.9268,Yüksek
+16114,Potansiyel,1,0.6253,Orta
+14889,Kaybedilmis,1,0.7604,Yüksek
+17583,Kaybedilmis,1,0.8896,Yüksek
+17199,Kaybedilmis,1,0.9009,Yüksek
+18137,Kaybedilmis,1,0.8831,Yüksek
+15775,Potansiyel,1,0.6736,Yüksek
+16687,Kaybedilmis,1,0.7965,Yüksek
+16113,Potansiyel,1,0.5953,Orta
+13967,Potansiyel,1,0.5636,Orta
+15515,Kaybedilmis,1,0.7751,Yüksek
+17879,Potansiyel,1,0.5904,Orta
+16277,Kaybedilmis,1,0.9347,Yüksek
+14521,Kaybedilmis,1,0.8433,Yüksek
+14782,Kaybedilmis,1,0.7132,Yüksek
+18281,Potansiyel,1,0.5556,Orta
+16965,Potansiyel,1,0.6317,Orta
+15052,Kaybedilmis,1,0.7051,Yüksek
+15554,Kaybedilmis,1,0.6694,Yüksek
+12574,Kaybedilmis,1,0.7451,Yüksek
+17619,Kaybedilmis,1,0.709,Yüksek
+15897,Potansiyel,1,0.5791,Orta
+15273,Kaybedilmis,1,0.884,Yüksek
+17136,Kaybedilmis,1,0.909,Yüksek
+13619,Kaybedilmis,1,0.8455,Yüksek
+17055,Kaybedilmis,1,0.8035,Yüksek
+13674,Kaybedilmis,1,0.7877,Yüksek
+13747,Kaybedilmis,1,0.7264,Yüksek
+15884,Kaybedilmis,1,0.7793,Yüksek
+15510,Kaybedilmis,1,0.7062,Yüksek
+13645,Potansiyel,1,0.4833,Orta
+13683,Kaybedilmis,1,0.8051,Yüksek
+18238,Kaybedilmis,1,0.8351,Yüksek
+13399,Kaybedilmis,1,0.774,Yüksek
+13581,Kaybedilmis,1,0.6544,Orta
+15041,Potansiyel,1,0.5089,Orta
+16297,Kaybedilmis,1,0.6344,Orta
+15724,Sampiyon,1,0.5362,Orta
+12529,Kaybedilmis,1,0.8438,Yüksek
+14747,Potansiyel,1,0.6091,Orta
+13981,Kaybedilmis,1,0.7603,Yüksek
+17776,Kaybedilmis,1,0.7176,Yüksek
+16585,Kaybedilmis,1,0.8649,Yüksek
+17833,Kaybedilmis,1,0.9189,Yüksek
+16382,Kaybedilmis,1,0.7305,Yüksek
+16606,Kaybedilmis,1,0.7264,Yüksek
+16259,Risk Altinda,1,0.7145,Yüksek
+14244,Kaybedilmis,1,0.895,Yüksek
+13187,Risk Altinda,1,0.6459,Orta
+13164,Kaybedilmis,1,0.8359,Yüksek
+14981,Potansiyel,1,0.5704,Orta
+16492,Kaybedilmis,1,0.8353,Yüksek
+17479,Kaybedilmis,1,0.8815,Yüksek
+13530,Kaybedilmis,1,0.8814,Yüksek
+12353,Potansiyel,1,0.5175,Orta
+15225,Potansiyel,1,0.5791,Orta
+14762,Kaybedilmis,1,0.577,Orta
+16832,Sampiyon,1,0.4581,Orta
+18152,Kaybedilmis,1,0.8853,Yüksek
+16604,Kaybedilmis,1,0.8237,Yüksek
+14238,Risk Altinda,1,0.6244,Orta
+14979,Kaybedilmis,1,0.917,Yüksek
+12564,Kaybedilmis,1,0.6138,Orta
+15387,Kaybedilmis,1,0.7983,Yüksek
+18083,Kaybedilmis,1,0.725,Yüksek
+17106,Kaybedilmis,1,0.7164,Yüksek
+17995,Risk Altinda,1,0.5641,Orta
+17335,Kaybedilmis,1,0.6775,Yüksek
+12958,Kaybedilmis,1,0.6888,Yüksek
+16927,Sampiyon,1,0.3823,Orta
+12743,Potansiyel,1,0.4126,Orta
+18212,Kaybedilmis,1,0.6136,Orta
+16641,Potansiyel,1,0.3747,Orta
+18056,Kaybedilmis,1,0.5783,Orta
+15102,Kaybedilmis,1,0.7878,Yüksek
+17265,Potansiyel,1,0.4086,Orta
+15691,Sampiyon,1,0.5076,Orta
+15160,Risk Altinda,1,0.612,Orta
+13020,Kaybedilmis,1,0.8115,Yüksek
+14115,Kaybedilmis,1,0.7613,Yüksek
+13480,Kaybedilmis,1,0.6907,Yüksek
+12734,Kaybedilmis,1,0.6239,Orta
+13217,Sampiyon,1,0.3532,Orta
+13355,Potansiyel,1,0.4426,Orta
+16646,Kaybedilmis,1,0.7525,Yüksek
+16704,Kaybedilmis,1,0.837,Yüksek
+17681,Risk Altinda,1,0.7967,Yüksek
+17005,Kaybedilmis,1,0.7203,Yüksek
+13296,Sampiyon,1,0.3341,Orta
+15921,Sampiyon,1,0.387,Orta
+12632,Kaybedilmis,1,0.7851,Yüksek
+16135,Kaybedilmis,1,0.5096,Orta
+15617,Risk Altinda,1,0.6338,Orta
+17003,Risk Altinda,1,0.6212,Orta
+16344,Sampiyon,1,0.3678,Orta
+14612,Kaybedilmis,1,0.7054,Yüksek
+17708,Sampiyon,1,0.3933,Orta
+17226,Risk Altinda,1,0.5279,Orta
+16216,Kaybedilmis,1,0.5614,Orta
+14839,Risk Altinda,1,0.648,Orta
+17143,Kaybedilmis,1,0.6726,Yüksek
+15430,Kaybedilmis,1,0.7105,Yüksek
+14255,Kaybedilmis,1,0.8201,Yüksek
+12862,Kaybedilmis,1,0.6744,Yüksek
+18142,Potansiyel,1,0.3837,Orta
+16568,Kaybedilmis,1,0.6756,Yüksek
+17980,Sampiyon,1,0.3608,Orta
+17421,Risk Altinda,1,0.5926,Orta
+16231,Risk Altinda,1,0.5825,Orta
+15254,Sampiyon,1,0.3382,Orta
+14370,Risk Altinda,1,0.6105,Orta
+16471,Risk Altinda,1,0.4617,Orta
+13492,Potansiyel,1,0.3315,Orta
+16167,Risk Altinda,1,0.5749,Orta
+18106,Risk Altinda,1,0.4826,Orta
+14246,Sampiyon,1,0.2922,Düşük
+13791,Potansiyel,1,0.3327,Orta
+13377,Kaybedilmis,1,0.6253,Orta
+17851,Risk Altinda,1,0.5596,Orta
+17649,Sampiyon,1,0.3148,Düşük
+16096,Risk Altinda,1,0.4281,Orta
+16092,Sampiyon,1,0.2597,Düşük
+14021,Sampiyon,1,0.2728,Düşük
+13531,Sampiyon,1,0.3318,Orta
+13711,Sampiyon,1,0.3115,Düşük
+17165,Risk Altinda,1,0.3966,Orta
+16214,Sampiyon,1,0.3182,Düşük
+14006,Sampiyon,1,0.2308,Düşük
+12649,Sampiyon,1,0.2039,Düşük
+12733,Sampiyon,1,0.3909,Orta
+15623,Sampiyon,1,0.2352,Düşük
+15221,Risk Altinda,1,0.5116,Orta
+12725,Risk Altinda,1,0.5277,Orta
+16467,Risk Altinda,1,0.5976,Orta
+17242,Sampiyon,1,0.2196,Düşük
+13052,Sampiyon,1,0.2896,Düşük
+14344,Sampiyon,1,0.1347,Düşük
+13786,Risk Altinda,1,0.4527,Orta
+13542,Risk Altinda,1,0.3253,Düşük
+15633,Risk Altinda,1,0.4933,Orta
+15202,Risk Altinda,1,0.6457,Orta
+17102,Kaybedilmis,1,0.8313,Yüksek
+14977,Kaybedilmis,1,0.9723,Yüksek
+17352,Kaybedilmis,1,0.9624,Yüksek
+16659,Potansiyel,1,0.7332,Yüksek
+13306,Kaybedilmis,1,0.8734,Yüksek
+15685,Kaybedilmis,1,0.8828,Yüksek
+14384,Kaybedilmis,1,0.8999,Yüksek
+14007,Kaybedilmis,1,0.8864,Yüksek
+17752,Kaybedilmis,1,0.8139,Yüksek
+13392,Kaybedilmis,1,0.9396,Yüksek
+17395,Kaybedilmis,1,0.8897,Yüksek
+17467,Kaybedilmis,1,0.8306,Yüksek
+15395,Kaybedilmis,1,0.7663,Yüksek
+17275,Kaybedilmis,1,0.8155,Yüksek
+14155,Kaybedilmis,1,0.7151,Yüksek
+17316,Kaybedilmis,1,0.8253,Yüksek
+16251,Kaybedilmis,1,0.8779,Yüksek
+14378,Kaybedilmis,1,0.9182,Yüksek
+15409,Kaybedilmis,1,0.9395,Yüksek
+16665,Kaybedilmis,1,0.7889,Yüksek
+14366,Kaybedilmis,1,0.8703,Yüksek
+13716,Kaybedilmis,1,0.7045,Yüksek
+13273,Potansiyel,1,0.533,Orta
+14773,Kaybedilmis,1,0.9029,Yüksek
+15761,Kaybedilmis,1,0.8287,Yüksek
+17327,Kaybedilmis,1,0.7932,Yüksek
+18113,Kaybedilmis,1,0.7742,Yüksek
+15263,Potansiyel,1,0.5133,Orta
+14406,Potansiyel,1,0.5481,Orta
+15742,Kaybedilmis,1,0.9044,Yüksek
+15316,Kaybedilmis,1,0.7351,Yüksek
+13547,Kaybedilmis,1,0.8007,Yüksek
+14879,Kaybedilmis,1,0.9255,Yüksek
+18013,Potansiyel,1,0.5482,Orta
+17693,Potansiyel,1,0.5485,Orta
+15020,Kaybedilmis,1,0.7638,Yüksek
+17112,Kaybedilmis,1,0.8402,Yüksek
+14278,Kaybedilmis,1,0.7864,Yüksek
+15914,Kaybedilmis,1,0.7464,Yüksek
+13621,Potansiyel,1,0.5043,Orta
+17902,Kaybedilmis,1,0.8614,Yüksek
+16035,Kaybedilmis,1,0.8734,Yüksek
+12914,Kaybedilmis,1,0.7726,Yüksek
+17151,Kaybedilmis,1,0.9381,Yüksek
+14153,Kaybedilmis,1,0.8254,Yüksek
+17868,Kaybedilmis,1,0.755,Yüksek
+12751,Kaybedilmis,1,0.8044,Yüksek
+18267,Kaybedilmis,1,0.9097,Yüksek
+18182,Kaybedilmis,1,0.8025,Yüksek
+14269,Kaybedilmis,1,0.7851,Yüksek
+18018,Sampiyon,1,0.4189,Orta
+17766,Kaybedilmis,1,0.723,Yüksek
+13625,Kaybedilmis,1,0.875,Yüksek
+16425,Kaybedilmis,1,0.6645,Yüksek
+18185,Potansiyel,1,0.6195,Orta
+13060,Potansiyel,1,0.6227,Orta
+14777,Kaybedilmis,1,0.7524,Yüksek
+16328,Kaybedilmis,1,0.8576,Yüksek
+13990,Potansiyel,1,0.5812,Orta
+13087,Kaybedilmis,1,0.9289,Yüksek
+18206,Kaybedilmis,1,0.8575,Yüksek
+17229,Potansiyel,1,0.4242,Orta
+15726,Kaybedilmis,1,0.7394,Yüksek
+13646,Kaybedilmis,1,0.7322,Yüksek
+14070,Kaybedilmis,1,0.9075,Yüksek
+14957,Potansiyel,1,0.5872,Orta
+12698,Kaybedilmis,1,0.8645,Yüksek
+16920,Kaybedilmis,1,0.7514,Yüksek
+13234,Kaybedilmis,1,0.8908,Yüksek
+13181,Kaybedilmis,1,0.7274,Yüksek
+15008,Kaybedilmis,1,0.7809,Yüksek
+15472,Potansiyel,1,0.4651,Orta
+17437,Kaybedilmis,1,0.8332,Yüksek
+17810,Kaybedilmis,1,0.8906,Yüksek
+17393,Kaybedilmis,1,0.7217,Yüksek
+12829,Kaybedilmis,1,0.6472,Orta
+13597,Kaybedilmis,1,0.7178,Yüksek
+13002,Kaybedilmis,1,0.6218,Orta
+17842,Kaybedilmis,1,0.8714,Yüksek
+14328,Kaybedilmis,1,0.7575,Yüksek
+12999,Potansiyel,1,0.4782,Orta
+14011,Kaybedilmis,1,0.7659,Yüksek
+14491,Potansiyel,1,0.4738,Orta
+14058,Kaybedilmis,1,0.7549,Yüksek
+15349,Potansiyel,1,0.4548,Orta
+16977,Risk Altinda,1,0.6677,Yüksek
+15278,Risk Altinda,1,0.8043,Yüksek
+17630,Potansiyel,1,0.4592,Orta
+14429,Kaybedilmis,1,0.7262,Yüksek
+13600,Kaybedilmis,1,0.6081,Orta
+12777,Kaybedilmis,1,0.763,Yüksek
+13605,Kaybedilmis,1,0.6792,Yüksek
+18011,Kaybedilmis,1,0.6645,Yüksek
+15433,Potansiyel,1,0.5034,Orta
+16785,Kaybedilmis,1,0.7314,Yüksek
+17514,Potansiyel,1,0.4009,Orta
+15728,Kaybedilmis,1,0.6689,Yüksek
+17291,Kaybedilmis,1,0.634,Orta
+18244,Kaybedilmis,1,0.7073,Yüksek
+13424,Kaybedilmis,1,0.7517,Yüksek
+14746,Risk Altinda,1,0.6694,Yüksek
+17270,Kaybedilmis,1,0.7381,Yüksek
+14036,Kaybedilmis,1,0.6029,Orta
+17998,Risk Altinda,1,0.637,Orta
+13237,Kaybedilmis,1,0.7019,Yüksek
+14497,Kaybedilmis,1,0.5731,Orta
+13264,Kaybedilmis,1,0.749,Yüksek
+18187,Kaybedilmis,1,0.8684,Yüksek
+13286,Kaybedilmis,1,0.8512,Yüksek
+16262,Kaybedilmis,1,0.6778,Yüksek
+16392,Risk Altinda,1,0.51,Orta
+15908,Kaybedilmis,1,0.7347,Yüksek
+14104,Sampiyon,1,0.3641,Orta
+17889,Sampiyon,1,0.3878,Orta
+17482,Kaybedilmis,1,0.731,Yüksek
+13770,Risk Altinda,1,0.6458,Orta
+17212,Sampiyon,1,0.4888,Orta
+15759,Sampiyon,1,0.4052,Orta
+12903,Kaybedilmis,1,0.7359,Yüksek
+15190,Kaybedilmis,1,0.7408,Yüksek
+14873,Potansiyel,1,0.4608,Orta
+15224,Risk Altinda,1,0.5571,Orta
+13996,Kaybedilmis,1,0.6434,Orta
+14729,Risk Altinda,1,0.5941,Orta
+12368,Kaybedilmis,1,0.8731,Yüksek
+12355,Potansiyel,1,0.4462,Orta
+12874,Kaybedilmis,1,0.6624,Yüksek
+15855,Sampiyon,1,0.3079,Düşük
+12791,Risk Altinda,1,0.5636,Orta
+15535,Sampiyon,1,0.34,Orta
+12534,Potansiyel,1,0.4109,Orta
+14199,Sampiyon,1,0.4084,Orta
+17366,Kaybedilmis,1,0.6772,Yüksek
+12503,Kaybedilmis,1,0.8471,Yüksek
+16270,Kaybedilmis,1,0.6435,Orta
+13462,Sampiyon,1,0.4239,Orta
+16838,Sampiyon,1,0.3831,Orta
+13459,Kaybedilmis,1,0.8301,Yüksek
+13388,Potansiyel,1,0.324,Düşük
+13293,Risk Altinda,1,0.5499,Orta
+15390,Kaybedilmis,1,0.6406,Orta
+12605,Risk Altinda,1,0.5941,Orta
+17478,Kaybedilmis,1,0.6262,Orta
+14478,Risk Altinda,1,0.5717,Orta
+16377,Kaybedilmis,1,0.5032,Orta
+14956,Kaybedilmis,1,0.7153,Yüksek
+15146,Potansiyel,1,0.3956,Orta
+12426,Potansiyel,1,0.444,Orta
+13382,Risk Altinda,1,0.4403,Orta
+17978,Risk Altinda,1,0.5408,Orta
+17990,Sampiyon,1,0.3649,Orta
+15325,Sampiyon,1,0.2312,Düşük
+14920,Sampiyon,1,0.3947,Orta
+14420,Sampiyon,1,0.2579,Düşük
+16010,Sampiyon,1,0.3235,Düşük
+16175,Sampiyon,1,0.226,Düşük
+12383,Sampiyon,1,0.325,Düşük
+16917,Kaybedilmis,1,0.4935,Orta
+14403,Sampiyon,1,0.2601,Düşük
+12947,Sampiyon,1,0.2621,Düşük
+15481,Kaybedilmis,1,0.7148,Yüksek
+13693,Risk Altinda,1,0.4752,Orta
+15384,Sampiyon,1,0.3028,Düşük
+14000,Sampiyon,1,0.3409,Orta
+16027,Sampiyon,1,0.1749,Düşük
+16290,Risk Altinda,1,0.621,Orta
+17126,Sampiyon,1,0.2423,Düşük
+15944,Risk Altinda,1,0.4237,Orta
+13655,Sampiyon,1,0.2272,Düşük
+18051,Risk Altinda,1,0.7198,Yüksek
+13762,Sampiyon,1,0.3361,Orta
+17465,Risk Altinda,1,0.5101,Orta
+14548,Sampiyon,1,0.2291,Düşük
+14410,Sampiyon,1,0.1764,Düşük
+14496,Risk Altinda,1,0.3872,Orta
+12806,Risk Altinda,1,0.5858,Orta
+16718,Risk Altinda,1,0.4741,Orta
+12623,Risk Altinda,1,0.3469,Orta
+18168,Sampiyon,1,0.1818,Düşük
+12653,Potansiyel,1,0.3378,Orta
+15122,Sampiyon,1,0.1657,Düşük
+17050,Sampiyon,1,0.1444,Düşük
+12378,Potansiyel,1,0.3819,Orta
+13615,Risk Altinda,1,0.3434,Orta
+15480,Sampiyon,1,0.2434,Düşük
+17230,Risk Altinda,1,0.1759,Düşük
+18052,Kaybedilmis,1,0.9883,Yüksek
+12918,Kaybedilmis,1,0.9928,Yüksek
+12980,Sampiyon,1,0.0958,Düşük
+12482,Risk Altinda,1,0.3459,Orta
+13802,Sampiyon,1,0.0887,Düşük
+18115,Kaybedilmis,1,0.9752,Yüksek
+15233,Kaybedilmis,1,0.8682,Yüksek
+13818,Kaybedilmis,1,0.8688,Yüksek
+16420,Kaybedilmis,1,0.838,Yüksek
+16610,Potansiyel,1,0.7061,Yüksek
+17008,Kaybedilmis,1,0.8545,Yüksek
+15285,Kaybedilmis,1,0.8239,Yüksek
+14371,Kaybedilmis,1,0.7476,Yüksek
+18195,Kaybedilmis,1,0.8162,Yüksek
+16581,Potansiyel,1,0.6502,Orta
+15851,Kaybedilmis,1,0.8796,Yüksek
+17304,Kaybedilmis,1,0.8825,Yüksek
+17225,Kaybedilmis,1,0.9012,Yüksek
+16055,Potansiyel,1,0.6627,Yüksek
+17149,Kaybedilmis,1,0.8282,Yüksek
+14604,Kaybedilmis,1,0.9188,Yüksek
+16598,Kaybedilmis,1,0.708,Yüksek
+14972,Potansiyel,1,0.5384,Orta
+14980,Kaybedilmis,1,0.9448,Yüksek
+15560,Kaybedilmis,1,0.7944,Yüksek
+13830,Kaybedilmis,1,0.8984,Yüksek
+16645,Kaybedilmis,1,0.9459,Yüksek
+14814,Kaybedilmis,1,0.8976,Yüksek
+15229,Kaybedilmis,1,0.8909,Yüksek
+12661,Kaybedilmis,1,0.8237,Yüksek
+16443,Kaybedilmis,1,0.8691,Yüksek
+15647,Kaybedilmis,1,0.7959,Yüksek
+14486,Kaybedilmis,1,0.8487,Yüksek
+18175,Kaybedilmis,1,0.9241,Yüksek
+15209,Kaybedilmis,1,0.9388,Yüksek
+15895,Potansiyel,1,0.5562,Orta
+15359,Risk Altinda,1,0.8936,Yüksek
+16819,Kaybedilmis,1,0.8191,Yüksek
+14983,Kaybedilmis,1,0.931,Yüksek
+18063,Kaybedilmis,1,0.7645,Yüksek
+14100,Potansiyel,1,0.5355,Orta
+14330,Kaybedilmis,1,0.9065,Yüksek
+14003,Kaybedilmis,1,0.9359,Yüksek
+13056,Kaybedilmis,1,0.8699,Yüksek
+14106,Kaybedilmis,1,0.9358,Yüksek
+15401,Kaybedilmis,1,0.8037,Yüksek
+15295,Kaybedilmis,1,0.9072,Yüksek
+13454,Kaybedilmis,1,0.9103,Yüksek
+17087,Kaybedilmis,1,0.935,Yüksek
+16346,Kaybedilmis,1,0.7612,Yüksek
+13678,Potansiyel,1,0.5343,Orta
+15776,Potansiyel,1,0.5212,Orta
+13251,Kaybedilmis,1,0.7664,Yüksek
+17210,Kaybedilmis,1,0.7595,Yüksek
+17808,Risk Altinda,1,0.8436,Yüksek
+15517,Potansiyel,1,0.6143,Orta
+12851,Potansiyel,1,0.4345,Orta
+14402,Kaybedilmis,1,0.9005,Yüksek
+15391,Kaybedilmis,1,0.8712,Yüksek
+17057,Kaybedilmis,1,0.8818,Yüksek
+17556,Potansiyel,1,0.5549,Orta
+15242,Kaybedilmis,1,0.7711,Yüksek
+15778,Kaybedilmis,1,0.7782,Yüksek
+13847,Kaybedilmis,1,0.9205,Yüksek
+12665,Kaybedilmis,1,0.6669,Yüksek
+17121,Kaybedilmis,1,0.7503,Yüksek
+13494,Kaybedilmis,1,0.6753,Yüksek
+17991,Sampiyon,1,0.5477,Orta
+16436,Risk Altinda,1,0.8884,Yüksek
+15878,Kaybedilmis,1,0.8378,Yüksek
+16273,Kaybedilmis,1,0.8805,Yüksek
+18250,Kaybedilmis,1,0.6643,Yüksek
+18090,Kaybedilmis,1,0.7619,Yüksek
+13550,Kaybedilmis,1,0.7314,Yüksek
+17912,Risk Altinda,1,0.5915,Orta
+16148,Kaybedilmis,1,0.6171,Orta
+13584,Kaybedilmis,1,0.616,Orta
+15437,Kaybedilmis,1,0.5816,Orta
+17918,Risk Altinda,1,0.7842,Yüksek
+15577,Sampiyon,1,0.4295,Orta
+16864,Kaybedilmis,1,0.7453,Yüksek
+16816,Sampiyon,1,0.3761,Orta
+13374,Kaybedilmis,1,0.7224,Yüksek
+16166,Kaybedilmis,1,0.7284,Yüksek
+14575,Kaybedilmis,1,0.7975,Yüksek
+13161,Kaybedilmis,1,0.616,Orta
+17391,Potansiyel,1,0.4449,Orta
+15689,Sampiyon,1,0.3907,Orta
+16536,Potansiyel,1,0.4384,Orta
+15200,Kaybedilmis,1,0.7934,Yüksek
+14208,Potansiyel,1,0.371,Orta
+13262,Kaybedilmis,1,0.529,Orta
+17099,Kaybedilmis,1,0.8186,Yüksek
+12521,Potansiyel,1,0.4761,Orta
+17890,Kaybedilmis,1,0.6049,Orta
+13731,Potansiyel,1,0.4982,Orta
+15232,Potansiyel,1,0.3896,Orta
+12513,Potansiyel,1,0.4094,Orta
+15258,Potansiyel,1,0.4371,Orta
+14283,Risk Altinda,1,0.7102,Yüksek
+13540,Kaybedilmis,1,0.7167,Yüksek
+17548,Sampiyon,1,0.4575,Orta
+17615,Sampiyon,1,0.337,Orta
+15045,Potansiyel,1,0.4008,Orta
+14247,Risk Altinda,1,0.4895,Orta
+13781,Potansiyel,1,0.4872,Orta
+16250,Risk Altinda,1,0.4987,Orta
+16679,Risk Altinda,1,0.6048,Orta
+13041,Risk Altinda,1,0.6867,Yüksek
+17023,Risk Altinda,1,0.6536,Orta
+13811,Potansiyel,1,0.4292,Orta
+13513,Potansiyel,1,0.3546,Orta
+13970,Kaybedilmis,1,0.6334,Orta
+13479,Sampiyon,1,0.412,Orta
+14600,Kaybedilmis,1,0.5498,Orta
+15653,Potansiyel,1,0.3377,Orta
+13166,Kaybedilmis,1,0.525,Orta
+15710,Kaybedilmis,1,0.722,Yüksek
+16643,Potansiyel,1,0.4816,Orta
+17472,Sampiyon,1,0.3946,Orta
+15723,Risk Altinda,1,0.5779,Orta
+14958,Sampiyon,1,0.3261,Düşük
+16254,Risk Altinda,1,0.5913,Orta
+15176,Kaybedilmis,1,0.8814,Yüksek
+18143,Potansiyel,1,0.3429,Orta
+13376,Potansiyel,1,0.313,Düşük
+14013,Sampiyon,1,0.2908,Düşük
+13295,Risk Altinda,1,0.553,Orta
+12648,Sampiyon,1,0.3329,Orta
+14672,Sampiyon,1,0.4153,Orta
+17871,Sampiyon,1,0.374,Orta
+16769,Risk Altinda,1,0.4506,Orta
+18025,Risk Altinda,1,0.5374,Orta
+14213,Kaybedilmis,1,0.6993,Yüksek
+16307,Risk Altinda,1,0.647,Orta
+18057,Risk Altinda,1,0.6003,Orta
+13299,Kaybedilmis,1,0.4708,Orta
+12666,Kaybedilmis,1,0.6856,Yüksek
+13300,Potansiyel,1,0.3649,Orta
+16296,Risk Altinda,1,0.801,Yüksek
+12960,Risk Altinda,1,0.5973,Orta
+16894,Risk Altinda,1,0.7054,Yüksek
+14265,Sampiyon,1,0.2862,Düşük
+13572,Potansiyel,1,0.5369,Orta
+14687,Sampiyon,1,0.3043,Düşük
+17582,Sampiyon,1,0.3797,Orta
+18268,Sampiyon,1,0.2766,Düşük
+16450,Sampiyon,1,0.3398,Orta
+14068,Risk Altinda,1,0.4737,Orta
+15798,Risk Altinda,1,0.6932,Yüksek
+15074,Sampiyon,1,0.2996,Düşük
+13337,Kaybedilmis,1,0.8331,Yüksek
+13202,Risk Altinda,1,0.5256,Orta
+13740,Sampiyon,1,0.3746,Orta
+15310,Kaybedilmis,1,0.7722,Yüksek
+16329,Risk Altinda,1,0.6031,Orta
+17259,Sampiyon,1,0.267,Düşük
+17341,Sampiyon,1,0.2953,Düşük
+16692,Risk Altinda,1,0.4067,Orta
+14905,Sampiyon,1,0.2599,Düşük
+13476,Sampiyon,1,0.3067,Düşük
+17048,Sampiyon,1,0.2283,Düşük
+15151,Kaybedilmis,1,0.6215,Orta
+17585,Sampiyon,1,0.2271,Düşük
+17305,Kaybedilmis,1,0.8992,Yüksek
+16275,Sampiyon,1,0.3456,Orta
+18009,Sampiyon,1,0.3151,Düşük
+15649,Risk Altinda,1,0.4861,Orta
+16174,Sampiyon,1,0.2293,Düşük
+15734,Sampiyon,1,0.2503,Düşük
+17505,Sampiyon,1,0.27,Düşük
+13414,Sampiyon,1,0.2481,Düşük
+14935,Kaybedilmis,1,0.5449,Orta
+17320,Sampiyon,1,0.217,Düşük
+15182,Sampiyon,1,0.2139,Düşük
+13631,Sampiyon,1,0.1618,Düşük
+15491,Sampiyon,1,0.204,Düşük
+15625,Sampiyon,1,0.1833,Düşük
+12424,Sampiyon,1,0.2811,Düşük
+17931,Sampiyon,1,0.1707,Düşük
+14770,Sampiyon,1,0.2852,Düşük
+15079,Sampiyon,1,0.2315,Düşük
+14817,Sampiyon,1,0.2668,Düşük
+12967,Kaybedilmis,1,0.5217,Orta
+16858,Risk Altinda,1,0.3898,Orta
+14249,Risk Altinda,1,0.3793,Orta
+14918,Sampiyon,1,0.1667,Düşük
+15372,Sampiyon,1,0.1792,Düşük
+16754,Risk Altinda,1,0.1758,Düşük
+12346,Risk Altinda,1,0.5657,Orta
+16738,Kaybedilmis,1,0.9298,Yüksek
+15913,Kaybedilmis,1,0.9722,Yüksek
+17319,Kaybedilmis,1,0.9617,Yüksek
+13438,Kaybedilmis,1,0.9322,Yüksek
+17494,Kaybedilmis,1,0.9058,Yüksek
+17174,Potansiyel,1,0.7157,Yüksek
+13218,Potansiyel,1,0.6511,Orta
+14576,Kaybedilmis,1,0.8304,Yüksek
+13215,Kaybedilmis,1,0.8367,Yüksek
+17606,Kaybedilmis,1,0.9532,Yüksek
+15305,Kaybedilmis,1,0.9068,Yüksek
+15905,Kaybedilmis,1,0.8962,Yüksek
+13241,Kaybedilmis,1,0.8218,Yüksek
+14453,Potansiyel,1,0.6581,Orta
+17543,Kaybedilmis,1,0.8965,Yüksek
+12969,Kaybedilmis,1,0.9147,Yüksek
+13312,Kaybedilmis,1,0.8353,Yüksek
+15926,Kaybedilmis,1,0.8877,Yüksek
+15702,Kaybedilmis,1,0.8489,Yüksek
+12565,Kaybedilmis,1,0.7185,Yüksek
+14066,Kaybedilmis,1,0.6933,Yüksek
+17517,Kaybedilmis,1,0.7373,Yüksek
+14207,Kaybedilmis,1,0.9278,Yüksek
+15166,Kaybedilmis,1,0.8403,Yüksek
+17586,Kaybedilmis,1,0.9086,Yüksek
+17331,Potansiyel,1,0.5296,Orta
+12858,Kaybedilmis,1,0.7757,Yüksek
+16822,Kaybedilmis,1,0.9266,Yüksek
+14405,Kaybedilmis,1,0.7713,Yüksek
+14992,Kaybedilmis,1,0.8055,Yüksek
+15490,Kaybedilmis,1,0.7956,Yüksek
+17217,Potansiyel,1,0.6084,Orta
+15001,Kaybedilmis,1,0.7516,Yüksek
+14523,Potansiyel,1,0.4865,Orta
+13551,Kaybedilmis,1,0.6815,Yüksek
+14694,Kaybedilmis,1,0.8937,Yüksek
+18002,Risk Altinda,1,0.7174,Yüksek
+14166,Kaybedilmis,1,0.8253,Yüksek
+15852,Sampiyon,1,0.5336,Orta
+13227,Potansiyel,1,0.5785,Orta
+15536,Kaybedilmis,1,0.7668,Yüksek
+15503,Kaybedilmis,1,0.7179,Yüksek
+17355,Kaybedilmis,1,0.748,Yüksek
+17497,Kaybedilmis,1,0.7314,Yüksek
+17907,Kaybedilmis,1,0.8934,Yüksek
+14927,Kaybedilmis,1,0.7494,Yüksek
+13942,Kaybedilmis,1,0.8399,Yüksek
+15213,Kaybedilmis,1,0.6499,Orta
+18186,Kaybedilmis,1,0.9227,Yüksek
+17309,Sampiyon,1,0.3995,Orta
+14241,Potansiyel,1,0.5164,Orta
+16063,Kaybedilmis,1,0.6132,Orta
+17488,Kaybedilmis,1,0.8932,Yüksek
+18269,Kaybedilmis,1,0.7195,Yüksek
+14630,Kaybedilmis,1,0.806,Yüksek
+13737,Potansiyel,1,0.562,Orta
+18047,Kaybedilmis,1,0.7096,Yüksek
+13281,Kaybedilmis,1,0.7769,Yüksek
+14252,Kaybedilmis,1,0.7286,Yüksek
+13210,Potansiyel,1,0.4244,Orta
+16323,Potansiyel,1,0.5269,Orta
+17945,Risk Altinda,1,0.8955,Yüksek
+15337,Kaybedilmis,1,0.7481,Yüksek
+14531,Kaybedilmis,1,0.7974,Yüksek
+18162,Kaybedilmis,1,0.9226,Yüksek
+13997,Kaybedilmis,1,0.792,Yüksek
+17012,Kaybedilmis,1,0.9201,Yüksek
+18024,Potansiyel,1,0.4575,Orta
+13879,Kaybedilmis,1,0.8866,Yüksek
+14348,Kaybedilmis,1,0.5979,Orta
+17601,Potansiyel,1,0.5521,Orta
+16913,Risk Altinda,1,0.5828,Orta
+18089,Kaybedilmis,1,0.7714,Yüksek
+17178,Kaybedilmis,1,0.9165,Yüksek
+17807,Risk Altinda,1,0.6895,Yüksek
+14149,Potansiyel,1,0.5636,Orta
+16095,Kaybedilmis,1,0.7757,Yüksek
+16939,Risk Altinda,1,0.7634,Yüksek
+16870,Kaybedilmis,1,0.785,Yüksek
+15802,Potansiyel,1,0.4822,Orta
+14296,Kaybedilmis,1,0.718,Yüksek
+14331,Potansiyel,1,0.4241,Orta
+17040,Potansiyel,1,0.4345,Orta
+13675,Potansiyel,1,0.4471,Orta
+18280,Kaybedilmis,1,0.5756,Orta
+12366,Kaybedilmis,1,0.8829,Yüksek
+17110,Sampiyon,1,0.4326,Orta
+14616,Sampiyon,1,0.4986,Orta
+18159,Kaybedilmis,1,0.6319,Orta
+17643,Kaybedilmis,1,0.6601,Yüksek
+13785,Risk Altinda,1,0.6812,Yüksek
+18207,Kaybedilmis,1,0.7971,Yüksek
+15655,Potansiyel,1,0.5749,Orta
+12559,Kaybedilmis,1,0.6158,Orta
+13998,Kaybedilmis,1,0.7075,Yüksek
+12800,Kaybedilmis,1,0.7235,Yüksek
+15929,Kaybedilmis,1,0.8768,Yüksek
+18183,Potansiyel,1,0.4972,Orta
+15183,Risk Altinda,1,0.7786,Yüksek
+17312,Sampiyon,1,0.3873,Orta
+16696,Sampiyon,1,0.3717,Orta
+17375,Sampiyon,1,0.4311,Orta
+12386,Kaybedilmis,1,0.6297,Orta
+16226,Sampiyon,1,0.4265,Orta
+13585,Kaybedilmis,1,0.7701,Yüksek
+13898,Kaybedilmis,1,0.5998,Orta
+13626,Potansiyel,1,0.5158,Orta
+12485,Kaybedilmis,1,0.8027,Yüksek
+16274,Kaybedilmis,1,0.6914,Yüksek
+12735,Kaybedilmis,1,0.5953,Orta
+17194,Risk Altinda,1,0.5092,Orta
+15644,Sampiyon,1,0.379,Orta
+16658,Risk Altinda,1,0.559,Orta
+17045,Sampiyon,1,0.3194,Düşük
+13221,Potansiyel,1,0.4976,Orta
+14372,Kaybedilmis,1,0.695,Yüksek
+17746,Sampiyon,1,0.4473,Orta
+16138,Risk Altinda,1,0.6116,Orta
+15364,Potansiyel,1,0.3455,Orta
+14549,Risk Altinda,1,0.5197,Orta
+14338,Sampiyon,1,0.3736,Orta
+16034,Sampiyon,1,0.3799,Orta
+17363,Risk Altinda,1,0.6127,Orta
+12942,Potansiyel,1,0.3433,Orta
+17955,Sampiyon,1,0.3771,Orta
+12505,Kaybedilmis,1,0.7107,Yüksek
+13439,Kaybedilmis,1,0.4634,Orta
+16699,Risk Altinda,1,0.5676,Orta
+13857,Risk Altinda,1,0.5896,Orta
+13613,Risk Altinda,1,0.6468,Orta
+15639,Sampiyon,1,0.3365,Orta
+12972,Risk Altinda,1,0.6034,Orta
+13270,Kaybedilmis,1,0.6692,Yüksek
+17539,Risk Altinda,1,0.7774,Yüksek
+16501,Kaybedilmis,1,0.7034,Yüksek
+15064,Risk Altinda,1,0.598,Orta
+17635,Risk Altinda,1,0.6378,Orta
+13916,Risk Altinda,1,0.6621,Yüksek
+16951,Sampiyon,1,0.3347,Orta
+16943,Sampiyon,1,0.3728,Orta
+16723,Sampiyon,1,0.2745,Düşük
+14973,Sampiyon,1,0.3041,Düşük
+13497,Risk Altinda,1,0.4261,Orta
+15580,Risk Altinda,1,0.5077,Orta
+12765,Risk Altinda,1,0.6548,Orta
+17908,Risk Altinda,1,0.5313,Orta
+13402,Sampiyon,1,0.2858,Düşük
+17028,Risk Altinda,1,0.7692,Yüksek
+18062,Sampiyon,1,0.3082,Düşük
+13554,Risk Altinda,1,0.5073,Orta
+15013,Risk Altinda,1,0.5642,Orta
+13294,Potansiyel,1,0.3527,Orta
+14692,Sampiyon,1,0.2218,Düşük
+12369,Kaybedilmis,1,0.6098,Orta
+15972,Risk Altinda,1,0.5854,Orta
+16032,Risk Altinda,1,0.5853,Orta
+15192,Sampiyon,1,0.2594,Düşük
+14276,Sampiyon,1,0.2186,Düşük
+16054,Sampiyon,1,0.2879,Düşük
+12687,Kaybedilmis,1,0.7211,Yüksek
+16716,Risk Altinda,1,0.4366,Orta
+14745,Sampiyon,1,0.1696,Düşük
+16244,Potansiyel,1,0.4372,Orta
+17787,Sampiyon,1,0.2965,Düşük
+14564,Kaybedilmis,1,0.6465,Orta
+14195,Sampiyon,1,0.2874,Düşük
+16276,Sampiyon,1,0.3492,Orta
+15389,Sampiyon,1,0.2876,Düşük
+17444,Sampiyon,1,0.2989,Düşük
+16736,Risk Altinda,1,0.5962,Orta
+17353,Sampiyon,1,0.2557,Düşük
+16351,Risk Altinda,1,0.332,Orta
+15538,Risk Altinda,1,0.6038,Orta
+16067,Risk Altinda,1,0.7303,Yüksek
+14532,Sampiyon,1,0.2429,Düşük
+15823,Risk Altinda,1,0.5104,Orta
+14740,Sampiyon,1,0.2105,Düşük
+16118,Kaybedilmis,1,0.9277,Yüksek
+15245,Sampiyon,1,0.1967,Düşük
+13958,Risk Altinda,1,0.3895,Orta
+15379,Sampiyon,1,0.2077,Düşük
+16919,Sampiyon,1,0.0934,Düşük
+17146,Sampiyon,1,0.1328,Düşük
+13734,Risk Altinda,1,0.6501,Orta
+14160,Risk Altinda,1,0.6559,Orta
+13162,Sampiyon,1,0.1216,Düşük
+13112,Kaybedilmis,1,0.9457,Yüksek
+12606,Kaybedilmis,1,0.9709,Yüksek
+14351,Potansiyel,1,0.6823,Yüksek
+17775,Potansiyel,1,0.7685,Yüksek
+12466,Kaybedilmis,1,0.9629,Yüksek
+15371,Kaybedilmis,1,0.9466,Yüksek
+13682,Potansiyel,1,0.6985,Yüksek
+15470,Kaybedilmis,1,0.9175,Yüksek
+14393,Potansiyel,1,0.7145,Yüksek
+13219,Kaybedilmis,1,0.9304,Yüksek
+15668,Potansiyel,1,0.7289,Yüksek
+12570,Kaybedilmis,1,0.9447,Yüksek
+15833,Kaybedilmis,1,0.9524,Yüksek
+14717,Kaybedilmis,1,0.9577,Yüksek
+15083,Kaybedilmis,1,0.7467,Yüksek
+14786,Kaybedilmis,1,0.9018,Yüksek
+15082,Kaybedilmis,1,0.9368,Yüksek
+12548,Potansiyel,1,0.662,Yüksek
+17493,Kaybedilmis,1,0.8257,Yüksek
+16944,Kaybedilmis,1,0.9144,Yüksek
+16375,Kaybedilmis,1,0.8545,Yüksek
+14637,Kaybedilmis,1,0.9356,Yüksek
+16082,Kaybedilmis,1,0.9391,Yüksek
+16630,Kaybedilmis,1,0.8349,Yüksek
+15846,Kaybedilmis,1,0.8028,Yüksek
+14464,Kaybedilmis,1,0.8971,Yüksek
+16547,Kaybedilmis,1,0.8986,Yüksek
+15352,Kaybedilmis,1,0.893,Yüksek
+12814,Potansiyel,1,0.6054,Orta
+17762,Kaybedilmis,1,0.8451,Yüksek
+17455,Potansiyel,1,0.6489,Orta
+14444,Kaybedilmis,1,0.841,Yüksek
+12964,Kaybedilmis,1,0.8301,Yüksek
+17972,Potansiyel,1,0.6698,Yüksek
+14041,Kaybedilmis,1,0.6896,Yüksek
+15816,Kaybedilmis,1,0.8798,Yüksek
+17118,Kaybedilmis,1,0.7305,Yüksek
+17605,Kaybedilmis,1,0.8925,Yüksek
+14516,Kaybedilmis,1,0.867,Yüksek
+17535,Kaybedilmis,1,0.695,Yüksek
+13609,Kaybedilmis,1,0.901,Yüksek
+12768,Kaybedilmis,1,0.8273,Yüksek
+15403,Kaybedilmis,1,0.8389,Yüksek
+14059,Kaybedilmis,1,0.6773,Yüksek
+14677,Kaybedilmis,1,0.8932,Yüksek
+13063,Kaybedilmis,1,0.8351,Yüksek
+18046,Kaybedilmis,1,0.9137,Yüksek
+16937,Kaybedilmis,1,0.8441,Yüksek
+15307,Potansiyel,1,0.4863,Orta
+17484,Kaybedilmis,1,0.8734,Yüksek
+16874,Kaybedilmis,1,0.7542,Yüksek
+16760,Kaybedilmis,1,0.7968,Yüksek
+17066,Kaybedilmis,1,0.9323,Yüksek
+12561,Kaybedilmis,1,0.6883,Yüksek
+15931,Kaybedilmis,1,0.7893,Yüksek
+17915,Kaybedilmis,1,0.8609,Yüksek
+15118,Potansiyel,1,0.5238,Orta
+17303,Kaybedilmis,1,0.7342,Yüksek
+14483,Kaybedilmis,1,0.6348,Orta
+14526,Kaybedilmis,1,0.7547,Yüksek
+12892,Kaybedilmis,1,0.7592,Yüksek
+18254,Kaybedilmis,1,0.8703,Yüksek
+15445,Kaybedilmis,1,0.621,Orta
+12487,Kaybedilmis,1,0.9251,Yüksek
+16890,Risk Altinda,1,0.7959,Yüksek
+16897,Kaybedilmis,1,0.642,Orta
+17627,Kaybedilmis,1,0.8145,Yüksek
+17207,Kaybedilmis,1,0.9007,Yüksek
+14990,Kaybedilmis,1,0.8683,Yüksek
+13289,Kaybedilmis,1,0.922,Yüksek
+16524,Kaybedilmis,1,0.7754,Yüksek
+15616,Kaybedilmis,1,0.7803,Yüksek
+17267,Potansiyel,1,0.4567,Orta
+12946,Kaybedilmis,1,0.779,Yüksek
+17439,Kaybedilmis,1,0.8962,Yüksek
+15979,Kaybedilmis,1,0.8734,Yüksek
+16452,Kaybedilmis,1,0.8786,Yüksek
+16850,Kaybedilmis,1,0.6886,Yüksek
+17821,Kaybedilmis,1,0.7525,Yüksek
+17697,Potansiyel,1,0.5937,Orta
+16476,Kaybedilmis,1,0.7687,Yüksek
+16192,Kaybedilmis,1,0.9219,Yüksek
+15120,Potansiyel,1,0.4783,Orta
+18091,Kaybedilmis,1,0.866,Yüksek
+16378,Sampiyon,1,0.5592,Orta
+15029,Kaybedilmis,1,0.8811,Yüksek
+14168,Kaybedilmis,1,0.7407,Yüksek
+15765,Kaybedilmis,1,0.8971,Yüksek
+13688,Kaybedilmis,1,0.8873,Yüksek
+14353,Sampiyon,1,0.5156,Orta
+17753,Risk Altinda,1,0.7436,Yüksek
+17094,Kaybedilmis,1,0.6407,Orta
+17431,Kaybedilmis,1,0.6569,Orta
+12922,Potansiyel,1,0.5089,Orta
+12608,Kaybedilmis,1,0.7383,Yüksek
+16356,Sampiyon,1,0.4447,Orta
+15011,Kaybedilmis,1,0.7044,Yüksek
+13096,Kaybedilmis,1,0.7284,Yüksek
+16084,Kaybedilmis,1,0.6403,Orta
+12672,Kaybedilmis,1,0.6462,Orta
+13738,Kaybedilmis,1,0.7244,Yüksek
+15418,Kaybedilmis,1,0.7269,Yüksek
+12459,Kaybedilmis,1,0.8714,Yüksek
+17067,Risk Altinda,1,0.9004,Yüksek
+18031,Kaybedilmis,1,0.71,Yüksek
+14627,Kaybedilmis,1,0.7127,Yüksek
+17187,Potansiyel,1,0.527,Orta
+14369,Kaybedilmis,1,0.8759,Yüksek
+12376,Kaybedilmis,1,0.7172,Yüksek
+18243,Kaybedilmis,1,0.7369,Yüksek
+17765,Sampiyon,1,0.4109,Orta
+13961,Kaybedilmis,1,0.7131,Yüksek
+15169,Kaybedilmis,1,0.6686,Yüksek
+14742,Kaybedilmis,1,0.7474,Yüksek
+12790,Potansiyel,1,0.4582,Orta
+17473,Kaybedilmis,1,0.6928,Yüksek
+17325,Risk Altinda,1,0.5399,Orta
+15956,Kaybedilmis,1,0.8043,Yüksek
+15147,Potansiyel,1,0.5674,Orta
+15405,Potansiyel,1,0.4533,Orta
+15643,Sampiyon,1,0.4376,Orta
+14809,Kaybedilmis,1,0.8359,Yüksek
+17962,Sampiyon,1,0.3701,Orta
+14324,Kaybedilmis,1,0.6769,Yüksek
+16997,Risk Altinda,1,0.5392,Orta
+16449,Potansiyel,1,0.4543,Orta
+17374,Sampiyon,1,0.4602,Orta
+13921,Risk Altinda,1,0.6329,Orta
+14228,Risk Altinda,1,0.6851,Yüksek
+14048,Kaybedilmis,1,0.5522,Orta
+13699,Potansiyel,1,0.4049,Orta
+15794,Kaybedilmis,1,0.9003,Yüksek
+15246,Sampiyon,1,0.4758,Orta
+13453,Potansiyel,1,0.3942,Orta
+15309,Risk Altinda,1,0.8082,Yüksek
+17683,Risk Altinda,1,0.6239,Orta
+17638,Kaybedilmis,1,0.8379,Yüksek
+14922,Kaybedilmis,1,0.6537,Orta
+17161,Kaybedilmis,1,0.7307,Yüksek
+13922,Kaybedilmis,1,0.5878,Orta
+13768,Kaybedilmis,1,0.8928,Yüksek
+13937,Potansiyel,1,0.4211,Orta
+18141,Kaybedilmis,1,0.6586,Orta
+15542,Risk Altinda,1,0.7435,Yüksek
+14568,Kaybedilmis,1,0.754,Yüksek
+13122,Potansiyel,1,0.3366,Orta
+13936,Potansiyel,1,0.399,Orta
+17356,Risk Altinda,1,0.5006,Orta
+15247,Sampiyon,1,0.3318,Orta
+16130,Risk Altinda,1,0.634,Orta
+14223,Sampiyon,1,0.3009,Düşük
+13965,Kaybedilmis,1,0.6916,Yüksek
+15713,Sampiyon,1,0.3404,Orta
+15333,Potansiyel,1,0.5174,Orta
+13873,Sampiyon,1,0.2822,Düşük
+15912,Sampiyon,1,0.3177,Düşük
+16805,Sampiyon,1,0.3475,Orta
+14917,Kaybedilmis,1,0.8022,Yüksek
+14671,Kaybedilmis,1,0.7733,Yüksek
+17477,Kaybedilmis,1,0.802,Yüksek
+16766,Kaybedilmis,1,0.4945,Orta
+16521,Risk Altinda,1,0.6251,Orta
+14275,Risk Altinda,1,0.5551,Orta
+13140,Sampiyon,1,0.2782,Düşük
+14490,Kaybedilmis,1,0.6433,Orta
+17150,Risk Altinda,1,0.5236,Orta
+15141,Risk Altinda,1,0.5893,Orta
+16835,Sampiyon,1,0.2719,Düşük
+13783,Risk Altinda,1,0.6437,Orta
+13042,Kaybedilmis,1,0.768,Yüksek
+12549,Risk Altinda,1,0.7203,Yüksek
+13900,Sampiyon,1,0.3103,Düşük
+13649,Risk Altinda,1,0.3809,Orta
+16902,Potansiyel,1,0.4627,Orta
+15607,Risk Altinda,1,0.4484,Orta
+16087,Risk Altinda,1,0.5458,Orta
+12908,Sampiyon,1,0.3169,Düşük
+14850,Risk Altinda,1,0.4253,Orta
+13561,Sampiyon,1,0.2731,Düşük
+16152,Kaybedilmis,1,0.5999,Orta
+12507,Sampiyon,1,0.2904,Düşük
+16172,Sampiyon,1,0.2146,Düşük
+16788,Sampiyon,1,0.2603,Düşük
+12582,Sampiyon,1,0.4036,Orta
+14301,Sampiyon,1,0.2759,Düşük
+14225,Risk Altinda,1,0.5864,Orta
+17742,Sampiyon,1,0.2029,Düşük
+16317,Sampiyon,1,0.2565,Düşük
+12868,Sampiyon,1,0.268,Düşük
+14481,Sampiyon,1,0.2912,Düşük
+12423,Sampiyon,1,0.2026,Düşük
+12592,Sampiyon,1,0.2389,Düşük
+17241,Risk Altinda,1,0.4079,Orta
+14758,Sampiyon,1,0.2382,Düşük
+17597,Sampiyon,1,0.2942,Düşük
+13357,Risk Altinda,1,0.3295,Düşük
+18064,Sampiyon,1,0.1686,Düşük
+13931,Sampiyon,1,0.1496,Düşük
+17204,Sampiyon,1,0.2099,Düşük
+13722,Sampiyon,1,0.1671,Düşük
+12643,Sampiyon,1,0.1454,Düşük
+15260,Sampiyon,1,0.0605,Düşük
+14028,Kaybedilmis,1,0.8418,Yüksek
+15808,Risk Altinda,1,0.1657,Düşük
+15749,Sampiyon,1,0.9801,Yüksek
+13788,Kaybedilmis,1,0.9612,Yüksek
+14610,Kaybedilmis,1,0.889,Yüksek
+15693,Kaybedilmis,1,0.9608,Yüksek
+14086,Kaybedilmis,1,0.8999,Yüksek
+15672,Kaybedilmis,1,0.963,Yüksek
+16257,Potansiyel,1,0.7055,Yüksek
+14380,Kaybedilmis,1,0.9508,Yüksek
+17747,Potansiyel,1,0.6002,Orta
+15131,Kaybedilmis,1,0.8353,Yüksek
+15686,Kaybedilmis,1,0.8416,Yüksek
+15642,Kaybedilmis,1,0.9496,Yüksek
+18103,Kaybedilmis,1,0.8966,Yüksek
+16047,Kaybedilmis,1,0.9359,Yüksek
+15875,Kaybedilmis,1,0.926,Yüksek
+15899,Kaybedilmis,1,0.7881,Yüksek
+16821,Kaybedilmis,1,0.8051,Yüksek
+18148,Kaybedilmis,1,0.9274,Yüksek
+16247,Potansiyel,1,0.6146,Orta
+17654,Kaybedilmis,1,0.7252,Yüksek
+16291,Kaybedilmis,1,0.9412,Yüksek
+17280,Kaybedilmis,1,0.8369,Yüksek
+15161,Kaybedilmis,1,0.7979,Yüksek
+16073,Kaybedilmis,1,0.7276,Yüksek
+14165,Kaybedilmis,1,0.7148,Yüksek
+16397,Kaybedilmis,1,0.9222,Yüksek
+16886,Kaybedilmis,1,0.8478,Yüksek
+15663,Potansiyel,1,0.5355,Orta
+14707,Kaybedilmis,1,0.8163,Yüksek
+17938,Kaybedilmis,1,0.8145,Yüksek
+15496,Kaybedilmis,1,0.9176,Yüksek
+18076,Kaybedilmis,1,0.7927,Yüksek
+16617,Potansiyel,1,0.6551,Orta
+15438,Potansiyel,1,0.5605,Orta
+17128,Kaybedilmis,1,0.74,Yüksek
+13302,Potansiyel,1,0.5661,Orta
+17487,Kaybedilmis,1,0.9442,Yüksek
+17971,Kaybedilmis,1,0.8823,Yüksek
+16662,Kaybedilmis,1,0.79,Yüksek
+17875,Kaybedilmis,1,0.9293,Yüksek
+16731,Kaybedilmis,1,0.9115,Yüksek
+17108,Kaybedilmis,1,0.9163,Yüksek
+13007,Kaybedilmis,1,0.8848,Yüksek
+12934,Kaybedilmis,1,0.9371,Yüksek
+16559,Kaybedilmis,1,0.7842,Yüksek
+12641,Potansiyel,1,0.5304,Orta
+14131,Kaybedilmis,1,0.9107,Yüksek
+13568,Potansiyel,1,0.5733,Orta
+13671,Kaybedilmis,1,0.7725,Yüksek
+15746,Potansiyel,1,0.5474,Orta
+14892,Kaybedilmis,1,0.9247,Yüksek
+17394,Potansiyel,1,0.6297,Orta
+13099,Potansiyel,1,0.5051,Orta
+13290,Kaybedilmis,1,0.8034,Yüksek
+15112,Kaybedilmis,1,0.892,Yüksek
+18157,Kaybedilmis,1,0.882,Yüksek
+15451,Kaybedilmis,1,0.786,Yüksek
+13009,Kaybedilmis,1,0.9114,Yüksek
+16427,Kaybedilmis,1,0.6228,Orta
+13445,Kaybedilmis,1,0.8934,Yüksek
+13676,Kaybedilmis,1,0.8425,Yüksek
+15378,Kaybedilmis,1,0.8024,Yüksek
+18072,Potansiyel,1,0.565,Orta
+12746,Kaybedilmis,1,0.8516,Yüksek
+16733,Kaybedilmis,1,0.8449,Yüksek
+12655,Kaybedilmis,1,0.8098,Yüksek
+13331,Kaybedilmis,1,0.7636,Yüksek
+16074,Kaybedilmis,1,0.7542,Yüksek
+13837,Potansiyel,1,0.5592,Orta
+17264,Kaybedilmis,1,0.7772,Yüksek
+16543,Kaybedilmis,1,0.8759,Yüksek
+16721,Kaybedilmis,1,0.636,Orta
+14985,Potansiyel,1,0.5358,Orta
+17124,Potansiyel,1,0.5564,Orta
+14043,Kaybedilmis,1,0.8043,Yüksek
+16217,Potansiyel,1,0.5736,Orta
+13660,Kaybedilmis,1,0.752,Yüksek
+12614,Kaybedilmis,1,0.6413,Orta
+17471,Kaybedilmis,1,0.8036,Yüksek
+17326,Kaybedilmis,1,0.7388,Yüksek
+15670,Kaybedilmis,1,0.6294,Orta
+17843,Kaybedilmis,1,0.6359,Orta
+17518,Kaybedilmis,1,0.7537,Yüksek
+13010,Kaybedilmis,1,0.7079,Yüksek
+14633,Kaybedilmis,1,0.6222,Orta
+13062,Potansiyel,1,0.5433,Orta
+17660,Potansiyel,1,0.4675,Orta
+17792,Kaybedilmis,1,0.7691,Yüksek
+13545,Kaybedilmis,1,0.7106,Yüksek
+12941,Kaybedilmis,1,0.9165,Yüksek
+16577,Kaybedilmis,1,0.8961,Yüksek
+14826,Kaybedilmis,1,0.847,Yüksek
+17116,Kaybedilmis,1,0.8957,Yüksek
+16827,Risk Altinda,1,0.6637,Yüksek
+14471,Kaybedilmis,1,0.8464,Yüksek
+16998,Sampiyon,1,0.4209,Orta
+14172,Risk Altinda,1,0.8429,Yüksek
+16752,Kaybedilmis,1,0.7103,Yüksek
+16355,Kaybedilmis,1,0.7148,Yüksek
+15894,Potansiyel,1,0.5657,Orta
+14288,Potansiyel,1,0.5548,Orta
+17285,Kaybedilmis,1,0.8619,Yüksek
+18029,Kaybedilmis,1,0.8832,Yüksek
+17729,Kaybedilmis,1,0.8613,Yüksek
+13964,Kaybedilmis,1,0.6916,Yüksek
+13489,Sampiyon,1,0.3798,Orta
+15585,Potansiyel,1,0.512,Orta
+13957,Kaybedilmis,1,0.7057,Yüksek
+14118,Kaybedilmis,1,0.7527,Yüksek
+13698,Kaybedilmis,1,0.8405,Yüksek
+14727,Risk Altinda,1,0.5626,Orta
+12897,Sampiyon,1,0.465,Orta
+13553,Kaybedilmis,1,0.8889,Yüksek
+12819,Kaybedilmis,1,0.7691,Yüksek
+13955,Potansiyel,1,0.4183,Orta
+17195,Kaybedilmis,1,0.885,Yüksek
+15442,Potansiyel,1,0.5731,Orta
+15717,Sampiyon,1,0.469,Orta
+17392,Risk Altinda,1,0.5686,Orta
+14455,Risk Altinda,1,0.682,Yüksek
+16022,Kaybedilmis,1,0.5721,Orta
+13706,Kaybedilmis,1,0.5754,Orta
+17398,Sampiyon,1,0.3633,Orta
+16862,Risk Altinda,1,0.7752,Yüksek
+15562,Risk Altinda,1,0.604,Orta
+17782,Kaybedilmis,1,0.6541,Orta
+17141,Risk Altinda,1,0.6529,Orta
+15331,Risk Altinda,1,0.7445,Yüksek
+13893,Kaybedilmis,1,0.596,Orta
+16494,Kaybedilmis,1,0.5947,Orta
+14202,Risk Altinda,1,0.6203,Orta
+12878,Potansiyel,1,0.4787,Orta
+16228,Risk Altinda,1,0.6238,Orta
+18133,Potansiyel,1,0.5122,Orta
+14326,Sampiyon,1,0.4653,Orta
+12767,Kaybedilmis,1,0.706,Yüksek
+12414,Sampiyon,1,0.3848,Orta
+16947,Sampiyon,1,0.426,Orta
+14437,Risk Altinda,1,0.5561,Orta
+15084,Kaybedilmis,1,0.6162,Orta
+15973,Risk Altinda,1,0.5951,Orta
+17987,Sampiyon,1,0.3699,Orta
+16623,Sampiyon,1,0.442,Orta
+17749,Sampiyon,1,0.3811,Orta
+17474,Kaybedilmis,1,0.8485,Yüksek
+12785,Kaybedilmis,1,0.5948,Orta
+15828,Kaybedilmis,1,0.693,Yüksek
+13856,Sampiyon,1,0.2994,Düşük
+12439,Kaybedilmis,1,0.8522,Yüksek
+17525,Risk Altinda,1,0.5747,Orta
+12915,Sampiyon,1,0.3349,Orta
+17984,Sampiyon,1,0.3151,Düşük
+15661,Risk Altinda,1,0.4535,Orta
+16159,Risk Altinda,1,0.4535,Orta
+14479,Sampiyon,1,0.4319,Orta
+12711,Kaybedilmis,1,0.8211,Yüksek
+15076,Sampiyon,1,0.3539,Orta
+15590,Risk Altinda,1,0.5507,Orta
+14802,Kaybedilmis,1,0.6466,Orta
+12926,Risk Altinda,1,0.5674,Orta
+14489,Sampiyon,1,0.3567,Orta
+12514,Kaybedilmis,1,0.5149,Orta
+16860,Risk Altinda,1,0.651,Orta
+17814,Kaybedilmis,1,0.6083,Orta
+14078,Sampiyon,1,0.2216,Düşük
+17694,Sampiyon,1,0.3137,Düşük
+15911,Risk Altinda,1,0.7342,Yüksek
+14400,Sampiyon,1,0.3336,Orta
+15777,Sampiyon,1,0.3552,Orta
+14130,Risk Altinda,1,0.4761,Orta
+18220,Sampiyon,1,0.3422,Orta
+15789,Risk Altinda,1,0.4809,Orta
+15795,Sampiyon,1,0.2563,Düşük
+17337,Sampiyon,1,0.3009,Düşük
+13874,Risk Altinda,1,0.4493,Orta
+15934,Kaybedilmis,1,0.6497,Orta
+15629,Risk Altinda,1,0.603,Orta
+16105,Sampiyon,1,0.349,Orta
+12802,Sampiyon,1,0.288,Düşük
+15077,Kaybedilmis,1,0.7215,Yüksek
+17732,Risk Altinda,1,0.4446,Orta
+13501,Kaybedilmis,1,0.4394,Orta
+14590,Risk Altinda,1,0.3683,Orta
+12469,Kaybedilmis,1,0.7579,Yüksek
+12872,Risk Altinda,1,0.3271,Düşük
+12502,Sampiyon,1,0.2062,Düşük
+18073,Sampiyon,1,0.1605,Düşük
+13037,Sampiyon,1,0.1755,Düşük
+16072,Risk Altinda,1,0.3813,Orta
+17508,Risk Altinda,1,0.3063,Düşük
+15812,Sampiyon,1,0.1505,Düşük
+18231,Sampiyon,1,0.1135,Düşük
+18087,Sampiyon,1,0.0928,Düşük
+13564,Sampiyon,1,0.0336,Düşük
+17378,Kaybedilmis,1,0.9143,Yüksek
+14580,Kaybedilmis,1,0.94,Yüksek
+12846,Kaybedilmis,1,0.9738,Yüksek
+15178,Kaybedilmis,1,0.7881,Yüksek
+16605,Kaybedilmis,1,0.9579,Yüksek
+12568,Kaybedilmis,1,0.9425,Yüksek
+15564,Kaybedilmis,1,0.8831,Yüksek
+13915,Kaybedilmis,1,0.8401,Yüksek
+13469,Kaybedilmis,1,0.9364,Yüksek
+16498,Potansiyel,1,0.6021,Orta
+18068,Kaybedilmis,1,0.7594,Yüksek
+16301,Kaybedilmis,1,0.9469,Yüksek
+15537,Potansiyel,1,0.6273,Orta
+14750,Kaybedilmis,1,0.9499,Yüksek
+17401,Kaybedilmis,1,0.8843,Yüksek
+18012,Kaybedilmis,1,0.9466,Yüksek
+15843,Kaybedilmis,1,0.741,Yüksek
+13244,Potansiyel,1,0.5231,Orta
+14751,Kaybedilmis,1,0.9341,Yüksek
+13053,Kaybedilmis,1,0.92,Yüksek
+17089,Kaybedilmis,1,0.8001,Yüksek
+13071,Kaybedilmis,1,0.9166,Yüksek
+17818,Kaybedilmis,1,0.9472,Yüksek
+17881,Kaybedilmis,1,0.7368,Yüksek
+14391,Kaybedilmis,1,0.8961,Yüksek
+13257,Kaybedilmis,1,0.8224,Yüksek
+14084,Kaybedilmis,1,0.8595,Yüksek
+15991,Kaybedilmis,1,0.8797,Yüksek
+15431,Kaybedilmis,1,0.8591,Yüksek
+13779,Kaybedilmis,1,0.8581,Yüksek
+17417,Kaybedilmis,1,0.8823,Yüksek
+12551,Kaybedilmis,1,0.7734,Yüksek
+17367,Potansiyel,1,0.6675,Yüksek
+14674,Kaybedilmis,1,0.8516,Yüksek
+18010,Kaybedilmis,1,0.6725,Yüksek
+17036,Kaybedilmis,1,0.7755,Yüksek
+14705,Potansiyel,1,0.615,Orta
+14858,Kaybedilmis,1,0.8562,Yüksek
+15292,Potansiyel,1,0.6098,Orta
+14119,Kaybedilmis,1,0.7634,Yüksek
+17803,Kaybedilmis,1,0.7743,Yüksek
+16097,Potansiyel,1,0.6526,Orta
+17781,Potansiyel,1,0.5631,Orta
+13387,Kaybedilmis,1,0.7976,Yüksek
+15688,Kaybedilmis,1,0.8014,Yüksek
+18028,Kaybedilmis,1,0.8893,Yüksek
+13757,Kaybedilmis,1,0.9179,Yüksek
+16090,Kaybedilmis,1,0.8991,Yüksek
+15820,Kaybedilmis,1,0.7198,Yüksek
+16457,Potansiyel,1,0.609,Orta
+17026,Sampiyon,1,0.5558,Orta
+12961,Kaybedilmis,1,0.7609,Yüksek
+13724,Kaybedilmis,1,0.9058,Yüksek
+14376,Kaybedilmis,1,0.9251,Yüksek
+16622,Kaybedilmis,1,0.8628,Yüksek
+18132,Kaybedilmis,1,0.8445,Yüksek
+15866,Potansiyel,1,0.4922,Orta
+16302,Potansiyel,1,0.5206,Orta
+17060,Kaybedilmis,1,0.6489,Orta
+15495,Kaybedilmis,1,0.7502,Yüksek
+17992,Kaybedilmis,1,0.7568,Yüksek
+13250,Kaybedilmis,1,0.7872,Yüksek
+14876,Kaybedilmis,1,0.827,Yüksek
+16381,Kaybedilmis,1,0.748,Yüksek
+15119,Potansiyel,1,0.6212,Orta
+15964,Kaybedilmis,1,0.9061,Yüksek
+16334,Kaybedilmis,1,0.822,Yüksek
+14303,Kaybedilmis,1,0.751,Yüksek
+13616,Kaybedilmis,1,0.8535,Yüksek
+14192,Kaybedilmis,1,0.7431,Yüksek
+17688,Kaybedilmis,1,0.7483,Yüksek
+13383,Kaybedilmis,1,0.8498,Yüksek
+17120,Potansiyel,1,0.6026,Orta
+17408,Sampiyon,1,0.4776,Orta
+16195,Kaybedilmis,1,0.9201,Yüksek
+15982,Kaybedilmis,1,0.875,Yüksek
+13498,Kaybedilmis,1,0.922,Yüksek
+12850,Kaybedilmis,1,0.7833,Yüksek
+12489,Kaybedilmis,1,0.7279,Yüksek
+17577,Kaybedilmis,1,0.8781,Yüksek
+16974,Kaybedilmis,1,0.8141,Yüksek
+14962,Risk Altinda,1,0.5734,Orta
+14888,Potansiyel,1,0.5556,Orta
+17563,Kaybedilmis,1,0.8501,Yüksek
+18048,Sampiyon,1,0.4989,Orta
+16957,Potansiyel,1,0.5482,Orta
+17258,Kaybedilmis,1,0.7076,Yüksek
+13073,Kaybedilmis,1,0.7237,Yüksek
+13574,Kaybedilmis,1,0.7398,Yüksek
+16137,Kaybedilmis,1,0.8976,Yüksek
+14097,Kaybedilmis,1,0.7724,Yüksek
+15488,Sampiyon,1,0.3555,Orta
+14042,Kaybedilmis,1,0.9131,Yüksek
+16522,Kaybedilmis,1,0.7384,Yüksek
+12493,Potansiyel,1,0.4903,Orta
+15323,Risk Altinda,1,0.8135,Yüksek
+18134,Kaybedilmis,1,0.8444,Yüksek
+13150,Kaybedilmis,1,0.7602,Yüksek
+16765,Kaybedilmis,1,0.5996,Orta
+16473,Sampiyon,1,0.4342,Orta
+16635,Kaybedilmis,1,0.7327,Yüksek
+17925,Kaybedilmis,1,0.7042,Yüksek
+12983,Kaybedilmis,1,0.8555,Yüksek
+17923,Risk Altinda,1,0.5603,Orta
+17256,Sampiyon,1,0.3548,Orta
+13123,Kaybedilmis,1,0.752,Yüksek
+17276,Kaybedilmis,1,0.7259,Yüksek
+12979,Kaybedilmis,1,0.9115,Yüksek
+14940,Kaybedilmis,1,0.7049,Yüksek
+18140,Kaybedilmis,1,0.8016,Yüksek
+17248,Potansiyel,1,0.4041,Orta
+15080,Kaybedilmis,1,0.7182,Yüksek
+13024,Kaybedilmis,1,0.7543,Yüksek
+18264,Kaybedilmis,1,0.7856,Yüksek
+14237,Kaybedilmis,1,0.6529,Orta
+12699,Kaybedilmis,1,0.7322,Yüksek
+12624,Potansiyel,1,0.3624,Orta
+16431,Sampiyon,1,0.4664,Orta
+14558,Risk Altinda,1,0.8449,Yüksek
+14603,Kaybedilmis,1,0.5827,Orta
+13820,Kaybedilmis,1,0.6768,Yüksek
+17105,Potansiyel,1,0.4253,Orta
+14222,Potansiyel,1,0.4849,Orta
+15700,Potansiyel,1,0.4396,Orta
+13512,Risk Altinda,1,0.4907,Orta
+16526,Potansiyel,1,0.4321,Orta
+13604,Kaybedilmis,1,0.873,Yüksek
+13452,Kaybedilmis,1,0.4983,Orta
+15938,Sampiyon,1,0.2764,Düşük
+16465,Kaybedilmis,1,0.6874,Yüksek
+13712,Potansiyel,1,0.4988,Orta
+18248,Potansiyel,1,0.3678,Orta
+14656,Sampiyon,1,0.3724,Orta
+12461,Potansiyel,1,0.3669,Orta
+14037,Sampiyon,1,0.3688,Orta
+16264,Kaybedilmis,1,0.6832,Yüksek
+15784,Kaybedilmis,1,0.708,Yüksek
+15792,Kaybedilmis,1,0.6503,Orta
+14994,Risk Altinda,1,0.5741,Orta
+15268,Risk Altinda,1,0.6957,Yüksek
+13204,Kaybedilmis,1,0.9075,Yüksek
+15970,Kaybedilmis,1,0.549,Orta
+17616,Sampiyon,1,0.3594,Orta
+13567,Risk Altinda,1,0.6182,Orta
+16391,Risk Altinda,1,0.6024,Orta
+15559,Kaybedilmis,1,0.8301,Yüksek
+16278,Sampiyon,1,0.3118,Düşük
+15695,Risk Altinda,1,0.4544,Orta
+12616,Potansiyel,1,0.2996,Düşük
+14308,Kaybedilmis,1,0.7779,Yüksek
+17127,Risk Altinda,1,0.6232,Orta
+16614,Sampiyon,1,0.3729,Orta
+13443,Risk Altinda,1,0.6015,Orta
+13440,Risk Altinda,1,0.5667,Orta
+17499,Kaybedilmis,1,0.5237,Orta
+12875,Sampiyon,1,0.3051,Düşük
+16588,Risk Altinda,1,0.5535,Orta
+13074,Risk Altinda,1,0.684,Yüksek
+15751,Risk Altinda,1,0.5621,Orta
+16129,Risk Altinda,1,0.6104,Orta
+13370,Kaybedilmis,1,0.6877,Yüksek
+16461,Sampiyon,1,0.3443,Orta
+14695,Risk Altinda,1,0.7155,Yüksek
+12813,Kaybedilmis,1,0.6812,Yüksek
+15976,Sampiyon,1,0.2929,Düşük
+17560,Sampiyon,1,0.2149,Düşük
+17046,Sampiyon,1,0.2957,Düşük
+17039,Kaybedilmis,1,0.8754,Yüksek
+16551,Sampiyon,1,0.2123,Düşük
+17282,Sampiyon,1,0.2623,Düşük
+16499,Risk Altinda,1,0.4346,Orta
+17588,Sampiyon,1,0.2021,Düşük
+17692,Sampiyon,1,0.1894,Düşük
+15716,Sampiyon,1,0.2025,Düşük
+12511,Kaybedilmis,1,0.8068,Yüksek
+15057,Risk Altinda,1,0.3773,Orta
+13031,Risk Altinda,1,0.5123,Orta
+16772,Risk Altinda,1,0.6022,Orta
+17083,Sampiyon,1,0.1705,Düşük
+14566,Sampiyon,1,0.2643,Düşük
+17308,Kaybedilmis,1,0.647,Orta
+14081,Risk Altinda,1,0.2879,Düşük
+14459,Potansiyel,1,0.419,Orta
+15332,Risk Altinda,1,0.4565,Orta
+14439,Risk Altinda,1,0.4138,Orta
+16180,Sampiyon,1,0.1104,Düşük
+14063,Risk Altinda,1,0.4507,Orta
+13163,Kaybedilmis,1,0.9556,Yüksek
+14743,Kaybedilmis,1,0.9373,Yüksek
+17532,Kaybedilmis,1,0.8412,Yüksek
+13185,Kaybedilmis,1,0.7517,Yüksek
+16970,Kaybedilmis,1,0.9391,Yüksek
+16867,Kaybedilmis,1,0.9507,Yüksek
+13222,Kaybedilmis,1,0.9187,Yüksek
+17570,Kaybedilmis,1,0.8113,Yüksek
+14943,Kaybedilmis,1,0.9318,Yüksek
+16068,Kaybedilmis,1,0.9027,Yüksek
+17240,Kaybedilmis,1,0.9106,Yüksek
+16865,Kaybedilmis,1,0.8095,Yüksek
+17565,Kaybedilmis,1,0.9066,Yüksek
+14438,Kaybedilmis,1,0.7355,Yüksek
+14772,Potansiyel,1,0.5529,Orta
+17794,Kaybedilmis,1,0.9323,Yüksek
+13003,Potansiyel,1,0.4911,Orta
+15007,Potansiyel,1,0.5983,Orta
+13701,Kaybedilmis,1,0.8239,Yüksek
+14571,Kaybedilmis,1,0.8052,Yüksek
+15474,Kaybedilmis,1,0.8989,Yüksek
+16691,Kaybedilmis,1,0.7964,Yüksek
+14945,Kaybedilmis,1,0.8024,Yüksek
+17840,Kaybedilmis,1,0.8169,Yüksek
+16388,Kaybedilmis,1,0.9113,Yüksek
+14279,Kaybedilmis,1,0.849,Yüksek
+17065,Kaybedilmis,1,0.8964,Yüksek
+17891,Potansiyel,1,0.5725,Orta
+16866,Sampiyon,1,0.5017,Orta
+16964,Kaybedilmis,1,0.9362,Yüksek
+15741,Kaybedilmis,1,0.8105,Yüksek
+13691,Kaybedilmis,1,0.7731,Yüksek
+14361,Kaybedilmis,1,0.8821,Yüksek
+14635,Kaybedilmis,1,0.8127,Yüksek
+15460,Kaybedilmis,1,0.7345,Yüksek
+12799,Kaybedilmis,1,0.8508,Yüksek
+15788,Kaybedilmis,1,0.8424,Yüksek
+18197,Kaybedilmis,1,0.8813,Yüksek
+17872,Kaybedilmis,1,0.7547,Yüksek
+13570,Potansiyel,1,0.628,Orta
+15543,Kaybedilmis,1,0.6521,Orta
+15404,Kaybedilmis,1,0.7474,Yüksek
+13861,Kaybedilmis,1,0.7693,Yüksek
+14242,Potansiyel,1,0.5863,Orta
+14433,Kaybedilmis,1,0.8068,Yüksek
+16615,Kaybedilmis,1,0.8955,Yüksek
+17710,Kaybedilmis,1,0.7703,Yüksek
+16252,Kaybedilmis,1,0.7409,Yüksek
+12881,Kaybedilmis,1,0.6463,Orta
+15135,Potansiyel,1,0.5808,Orta
+15087,Kaybedilmis,1,0.6498,Orta
+13036,Kaybedilmis,1,0.916,Yüksek
+15196,Kaybedilmis,1,0.7592,Yüksek
+15204,Kaybedilmis,1,0.7139,Yüksek
+13111,Kaybedilmis,1,0.9259,Yüksek
+14263,Kaybedilmis,1,0.7691,Yüksek
+17296,Kaybedilmis,1,0.9285,Yüksek
+12760,Kaybedilmis,1,0.7935,Yüksek
+13343,Potansiyel,1,0.5353,Orta
+16305,Potansiyel,1,0.4725,Orta
+18119,Kaybedilmis,1,0.7148,Yüksek
+14018,Kaybedilmis,1,0.8962,Yüksek
+17245,Potansiyel,1,0.5275,Orta
+17903,Kaybedilmis,1,0.7348,Yüksek
+12515,Kaybedilmis,1,0.7021,Yüksek
+17804,Risk Altinda,1,0.6791,Yüksek
+12889,Risk Altinda,1,0.6738,Yüksek
+12690,Potansiyel,1,0.5751,Orta
+14197,Kaybedilmis,1,0.7452,Yüksek
+16319,Potansiyel,1,0.5595,Orta
+13640,Kaybedilmis,1,0.8695,Yüksek
+13143,Kaybedilmis,1,0.8561,Yüksek
+17598,Kaybedilmis,1,0.7195,Yüksek
+17701,Potansiyel,1,0.5941,Orta
+17687,Kaybedilmis,1,0.7497,Yüksek
+14123,Kaybedilmis,1,0.9155,Yüksek
+16888,Risk Altinda,1,0.6892,Yüksek
+14996,Kaybedilmis,1,0.7689,Yüksek
+12729,Potansiyel,1,0.4283,Orta
+16310,Kaybedilmis,1,0.7115,Yüksek
+13624,Kaybedilmis,1,0.7179,Yüksek
+17140,Potansiyel,1,0.5803,Orta
+14310,Kaybedilmis,1,0.7468,Yüksek
+15507,Potansiyel,1,0.5072,Orta
+14319,Kaybedilmis,1,0.74,Yüksek
+17053,Potansiyel,1,0.453,Orta
+14171,Potansiyel,1,0.3889,Orta
+13043,Kaybedilmis,1,0.6054,Orta
+14807,Kaybedilmis,1,0.6824,Yüksek
+14647,Potansiyel,1,0.4931,Orta
+15825,Potansiyel,1,0.4819,Orta
+13385,Kaybedilmis,1,0.6512,Orta
+13807,Kaybedilmis,1,0.6397,Orta
