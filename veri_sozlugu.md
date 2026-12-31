@@ -95,3 +95,14 @@ r_skor, f_skor ve m_skor `ntile(4)` ile hesaplanır. Eşit değerlerde sıralama
 | churn_flag | Gerçek durum: 1 = 90 günde geri dönmedi, 0 = döndü |
 | churn_olasiligi | Modelin verdiği kayıp olasılığı (0 ile 1 arası) |
 | risk_grubu | Düşük (0.33'e kadar), Orta (0.66'ya kadar), Yüksek (üstü) |
+
+## Yeni dbt tabloları (Bölüm 2)
+
+| Tablo | Her satır | Başlıca sütunlar |
+|---|---|---|
+| stg_hava | bir gün | tarih, sicaklik (°C), yagis_mm, hava_durumu (1 mm ve üstü yağışlı) |
+| int_fatura | bir fatura | fatura_no, musteri_id, ulke, fatura_tarihi, toplam_adet, fatura_tutari |
+| mart_hava_satis | bir satış günü (İngiltere) | tarih, hava_durumu, fatura_sayisi, musteri_sayisi, ciro |
+| mart_hava_segment | segment ve hava durumu | fatura_sayisi, gun_sayisi, gunluk_ortalama_fatura |
+| mart_urun_satis | bir ürün | urun_kodu, urun_adi, toplam_adet, musteri_sayisi, ciro |
+| mart_ulke_satis | bir ülke | ulke, fatura_sayisi, musteri_sayisi, ciro, ortalama_fatura |
