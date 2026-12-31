@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: stg_hava
+    description: "Londra gunluk hava durumu (dis kaynak: Open-Meteo)"
+    columns:
+      - name: tarih
+        data_tests: [unique, not_null]
+  - name: int_fatura
+    description: "Fatura basina 1 satir"
+    columns:
+      - name: fatura_no
+        data_tests: [unique, not_null]
+  - name: mart_hava_satis
+    description: "Ingiltere gunluk satislari ve o gunun havasi"
+    columns:
+      - name: tarih
+        data_tests: [unique, not_null]
+  - name: mart_hava_segment
+    description: "Segment ve hava durumuna gore gunluk ortalama fatura"
+    columns:
+      - name: segment
+        data_tests: [not_null]
+  - name: mart_urun_satis
+    description: "Urun basina satis ozeti"
+    columns:
+      - name: urun_kodu
+        data_tests: [unique, not_null]
+  - name: mart_ulke_satis
+    description: "Ulke basina satis ozeti"
+    columns:
+      - name: ulke
+        data_tests: [unique, not_null]
