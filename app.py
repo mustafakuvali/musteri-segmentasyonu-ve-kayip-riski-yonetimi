@@ -97,7 +97,7 @@ df = veri_yukle()
 st.markdown('<div class="baslik"><h1>Müşteri Kayıp Riski</h1>'
             '<p>Hangi müşteriyi kaybetmek üzere olduğunuzu önceden görün.</p></div>', unsafe_allow_html=True)
 
-tahmin_s, pano_s, liste_s = st.tabs(["Tahmin al", "Dashboard", "Müşteri listesi"])
+tahmin_s, pano_s, hava_s, liste_s = st.tabs(["Tahmin al", "Dashboard", "Hava durumu", "Müşteri listesi"])
 
 with tahmin_s:
     sol, sag = st.columns(2, gap="large")
@@ -182,6 +182,31 @@ with pano_s:
                                labels={"churn_olasiligi": "Olasılık"}, color_discrete_sequence=[MAVI])
             fig.update_layout(yaxis_title="Müşteri", bargap=0.08)
             ciz(fig)
+
+with hava_s:
+    try:
+        gunler = pd.read_parquet("data/mart_hava_satis.parquet")
+        hava_seg = pd.read_parquet("data/mart_hava_segment.parquet")
+    except FileNotFoundError:
+        st.info("Hava durumu verisi henüz eklenmedi.")
+    else:
+        for tablo in (gunler, hava_seg):
+            tablo["hava_durumu"] = tablo["hava_durumu"].replace({"Yagisli": "Yağışlı", "Yagissiz": "Yağışsız"})
+        ort = gunler.groupby("hava_durumu")["fatura_sayisi"].mean()
+        kartlar([(f"{durum}: günlük ortalama fatura", f"{deger:.1f}") for durum, deger in ort.items()])
+        hava_seg["segment"] = hava_seg["segment"].replace(SEGMENT_AD)
+        h1, h2 = st.columns(2)
+        with h1:
+            ciz(px.bar(hava_seg, x="segment", y="gunluk_ortalama_fatura", color="hava_durumu", barmode="group",
+                       title="Segmente göre günlük fatura",
+                       category_orders={"segment": list(SEGMENT_RENK)},
+                       labels={"segment": "", "gunluk_ortalama_fatura": "", "hava_durumu": "Hava"}))
+        with h2:
+            ciz(px.scatter(gunler, x="sicaklik", y="fatura_sayisi", color="hava_durumu",
+                           title="Sıcaklık ve fatura sayısı",
+                           labels={"sicaklik": "Sıcaklık (°C)", "fatura_sayisi": "Fatura", "hava_durumu": "Hava"}))
+        st.caption("Hava verisi Londra'ya aittir, satışlar İngiltere müşterilerinindir. "
+                   "Grafikler ilişki gösterir, havanın satışa sebep olduğunu kanıtlamaz.")
 
 with liste_s:
     f1, f2, f3 = st.columns(3)
