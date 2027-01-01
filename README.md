@@ -196,7 +196,7 @@ Proje Google Meet üzerinden ortak yürütülmüştür. Üç üye de hattın ad�
 | Üye | Öğrenci No | GitHub | Sorumluluk alanı |
 |---|---|---|---|
 | Mustafa Selim Kuvali | 030424021 | [mustafakuvali](https://github.com/mustafakuvali) | dbt hattı (7 model, 22 test, dbt docs), Power BI dashboard, repo yönetimi |
-| Alperen Dinç | 030424037 | [alperendinc1453-collab](https://github.com/alperendinc1453-collab) | Model çalışması (`model/churn_model.py`, Bölüm 2 başlangıcı), README ve veri sözlüğü |
+| Alperen Dinç | 030424037 | [alpeerendnc](https://github.com/alpeerendnc) | Model çalışması (`model/churn_model.py`, Bölüm 2 başlangıcı), README ve veri sözlüğü |
 | Yunus Emre Deniz | 030424038 | [yunusedeniz3403](https://github.com/yunusedeniz3403) | Veri toplama ve hazırlama (Online Retail II, UK tatil takvimi), EDA notebook, temiz kurulum testi ve sorun giderme dokümantasyonu |
 
 ## Bölüm 2
