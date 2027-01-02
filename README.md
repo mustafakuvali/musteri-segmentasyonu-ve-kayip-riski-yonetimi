@@ -73,6 +73,7 @@ Projede 13 model ve toplam 33 test var:
 ## Web uygulaması
 - **Tahmin al:** müşteri bilgisi girilir, kayıp olasılığı ve önerilen aksiyon gösterilir.
 - **Dashboard:** segment ve ülke filtresiyle değişen etkileşimli grafikler.
+- **Hava durumu:** yağışlı ve yağışsız günlerde fatura sayıları, segment ve sıcaklık grafikleri.
 - **Müşteri listesi:** riske göre sıralı, aranabilir ve CSV olarak indirilebilir liste.
 
 ## Model sonuçları
